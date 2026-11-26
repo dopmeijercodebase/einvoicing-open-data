@@ -37,6 +37,54 @@
     "scope_tags": []
   },
   {
+    "slug": "aland-islands",
+    "name": "Åland Islands",
+    "region": "Europe",
+    "status": "announced",
+    "status_scope": null,
+    "labels": [
+      "Live (B2G only)"
+    ],
+    "statusLabel": "Announced — dated · Live (B2G only)",
+    "keyDate": "B2B from 1 July 2030",
+    "model": "Decentralised operator network",
+    "format": "Finvoice 3.0, TEAPPSXML 3.0, Peppol BIS Billing 3.0 (EN 16931-compliant)",
+    "authority": "Finnish Tax Administration (Verohallinto) and State Treasury (Valtiokonttori) as Peppol Authority",
+    "summary": "Åland applies Finland’s Act on electronic invoicing (241/2019) through Landskapslag (2019:87), which entered into force on 1 November 2019. Contracting authorities must receive and process electronic invoices for covered public procurement; that duty applied to the provincial government and its authorities from entry into force and to other contracting entities from 1 April 2020, when Finnish Act §4 (buyer right to request a structured e-invoice) also became applicable on Åland. Åland is outside the EU VAT and excise territory, so EU ViDA e-invoicing calendars must not be assumed to bind Åland without a clear Åland or EU source.",
+    "hasDossier": true,
+    "flows": {
+      "b2b": {
+        "einvoicing": {
+          "status": "voluntary",
+          "next_date": "2030-07-01",
+          "since_date": "2021-04-01",
+          "date_precision": "day",
+          "since_precision": "day",
+          "trust": null
+        },
+        "digital_reporting": null
+      },
+      "b2g": {
+        "einvoicing": {
+          "status": "live",
+          "next_date": null,
+          "since_date": "2019-04-01",
+          "date_precision": "day",
+          "since_precision": "day",
+          "trust": null
+        },
+        "digital_reporting": null
+      },
+      "b2c": {
+        "einvoicing": null,
+        "digital_reporting": null
+      }
+    },
+    "scope_tags": [
+      "e-invoicing"
+    ]
+  },
+  {
     "slug": "albania",
     "name": "Albania",
     "region": "Europe",
@@ -222,8 +270,8 @@
     "labels": null,
     "statusLabel": "Rollout underway",
     "keyDate": "B2B since 1 January 2026",
-    "model": "Post-clearance via AGT-certified software",
-    "format": "JSON (AGT) + QR on human-readable copy",
+    "model": "Post-clearance — invoices generated via AGT-certified software, transmitted to AGT for registration then content validation; rejected/invalid invoices are treated as not issued",
+    "format": "JSON (for AGT data exchange); human-readable versions (e.g. PDF) must include a specified QR code",
     "authority": "Administração Geral Tributária (AGT) — General Tax Administration",
     "summary": "Angola is implementing a phased mandatory e-invoicing system under Presidential Decree No. 71/25 (20 March 2025), with detailed technical rules set out in Executive Decree 683/25. The Decree became effective mid-September 2025 (six months after publication), followed by a \"soft landing\" transition period (1 October-31 December 2025) during which businesses could use old invoice formats without penalty while the General Tax Administration (AGT) finalised software certification. Phase 1 became mandatory from 1 January 2026, applying to large taxpayers (annual turnover ≥ Kz 350 million), government suppliers (B2G), and any invoice of very high value (≥ Kz 25 million) regardless of issuer size. Phase 2 runs September 2026-January 2027, extending the mandate to all remaining VAT-registered businesses under the General or Simplified VAT regimes by 1 January 2027. The system operates a post-clearance model: invoices are generated via AGT-certified software in JSON format, transmitted to AGT for registration and then content validation, with rejected or invalid invoices treated as not issued at all.",
     "hasDossier": true,
@@ -837,8 +885,8 @@
     "labels": null,
     "statusLabel": "Mandate live",
     "keyDate": "B2B since 1 January 2026",
-    "model": "Peppol 4-corner (Mercurius mailroom)",
-    "format": "Peppol BIS Billing 3.0 (EN 16931)",
+    "model": "Peppol interoperability (Mercurius)",
+    "format": "EN 16931; Peppol BIS Billing 3.0",
     "authority": "FPS Finance (Federal Public Service Finance)",
     "summary": "Structured B2B e-invoicing via the Peppol network became mandatory for all VAT-registered businesses established in Belgium on 1 January 2026, following legislation published in the Belgian Official Gazette on 20 February 2024. Invoices must comply with EN 16931, with Peppol BIS 3.0 as the default format, though other EN 16931-compliant formats are permitted by mutual agreement. A near-real-time e-reporting layer using a Peppol 5-corner model is planned for January 2028, and cross-border intra-EU B2B e-invoicing is expected to follow in January 2030 under the EU ViDA initiative.",
     "hasDossier": true,
@@ -846,7 +894,7 @@
       "b2b": {
         "einvoicing": {
           "status": "live",
-          "next_date": "2030-01-01",
+          "next_date": "2030-07-01",
           "since_date": "2026-01-01",
           "date_precision": "year",
           "since_precision": "day",
@@ -2114,6 +2162,59 @@
     ]
   },
   {
+    "slug": "ivory-coast",
+    "name": "Côte d’Ivoire",
+    "region": "Africa",
+    "status": "live",
+    "status_scope": null,
+    "labels": null,
+    "statusLabel": "Mandate live",
+    "keyDate": "B2B issue since 1 September 2025",
+    "model": "Clearance",
+    "format": "National FNE/RNE",
+    "authority": "DGI",
+    "summary": "Côte d'Ivoire launched the Facture Normalisée Électronique (FNE) clearance platform on 21 July 2025, with nationwide mandatory use for VAT registered taxpayers from 1 September 2025. Invoices (FNE) and retail receipts (RNE) must be prevalidated by the Direction Générale des Impôts before delivery to the customer. By February 2026 more than 52,000 businesses were registered on the platform.",
+    "hasDossier": true,
+    "flows": {
+      "b2b": {
+        "einvoicing": {
+          "status": "live",
+          "next_date": null,
+          "since_date": "2025-09-01",
+          "date_precision": "day",
+          "since_precision": "day",
+          "trust": null
+        },
+        "digital_reporting": null
+      },
+      "b2g": {
+        "einvoicing": {
+          "status": "live",
+          "next_date": null,
+          "since_date": "2025-09-01",
+          "date_precision": "day",
+          "since_precision": "day",
+          "trust": null
+        },
+        "digital_reporting": null
+      },
+      "b2c": {
+        "einvoicing": {
+          "status": "live",
+          "next_date": null,
+          "since_date": "2025-09-01",
+          "date_precision": "day",
+          "since_precision": "day",
+          "trust": null
+        },
+        "digital_reporting": null
+      }
+    },
+    "scope_tags": [
+      "e-invoicing"
+    ]
+  },
+  {
     "slug": "croatia",
     "name": "Croatia",
     "region": "Europe",
@@ -2336,98 +2437,6 @@
     ]
   },
   {
-    "slug": "ivory-coast",
-    "name": "Côte d’Ivoire",
-    "region": "Africa",
-    "status": "live",
-    "status_scope": null,
-    "labels": null,
-    "statusLabel": "Mandate live",
-    "keyDate": "B2B issue since 1 September 2025",
-    "model": "Clearance",
-    "format": "National FNE XML",
-    "authority": "DGI",
-    "summary": "Côte d'Ivoire launched the Facture Normalisée Électronique (FNE) clearance platform on 21 July 2025, with nationwide mandatory use for VAT registered taxpayers from 1 September 2025. Invoices (FNE) and retail receipts (RNE) must be prevalidated by the Direction Générale des Impôts before delivery to the customer. By February 2026 more than 52,000 businesses were registered on the platform.",
-    "hasDossier": true,
-    "flows": {
-      "b2b": {
-        "einvoicing": {
-          "status": "live",
-          "next_date": null,
-          "since_date": "2025-09-01",
-          "date_precision": "day",
-          "since_precision": "day",
-          "trust": null
-        },
-        "digital_reporting": null
-      },
-      "b2g": {
-        "einvoicing": {
-          "status": "live",
-          "next_date": null,
-          "since_date": "2025-09-01",
-          "date_precision": "day",
-          "since_precision": "day",
-          "trust": null
-        },
-        "digital_reporting": null
-      },
-      "b2c": {
-        "einvoicing": {
-          "status": "live",
-          "next_date": null,
-          "since_date": "2025-09-01",
-          "date_precision": "day",
-          "since_precision": "day",
-          "trust": null
-        },
-        "digital_reporting": null
-      }
-    },
-    "scope_tags": [
-      "e-invoicing"
-    ]
-  },
-  {
-    "slug": "dr-congo",
-    "name": "DR Congo",
-    "region": "Africa",
-    "status": "live",
-    "status_scope": null,
-    "labels": null,
-    "statusLabel": "Mandate live",
-    "keyDate": "B2B issue since 15 May 2026",
-    "model": "Fiscal devices (e-UF / e-MCF) with DGI transmission",
-    "format": "Facture Normalisée (fiscal device, QR)",
-    "authority": "DGI",
-    "summary": "The Democratic Republic of Congo fully enforces standardized invoicing (facture normalisée) from 15 May 2026. Taxable persons must issue invoices through DGI connected electronic fiscal devices or approved software, using e-UF where there is no billing system and e-MCF where software already exists, with transmission to the DGI and an official QR code on each validated invoice. VAT may be deducted only against a compliant standardized invoice; sector derogations and case by case relief still exist for some taxpayers.",
-    "hasDossier": true,
-    "flows": {
-      "b2b": {
-        "einvoicing": {
-          "status": "live",
-          "next_date": null,
-          "since_date": "2026-05-15",
-          "date_precision": "day",
-          "since_precision": "day",
-          "trust": null
-        },
-        "digital_reporting": null
-      },
-      "b2g": {
-        "einvoicing": null,
-        "digital_reporting": null
-      },
-      "b2c": {
-        "einvoicing": null,
-        "digital_reporting": null
-      }
-    },
-    "scope_tags": [
-      "e-invoicing"
-    ]
-  },
-  {
     "slug": "denmark",
     "name": "Denmark",
     "region": "Europe",
@@ -2569,6 +2578,45 @@
           "status": "live",
           "next_date": null,
           "since_date": "2023-05-01",
+          "date_precision": "day",
+          "since_precision": "day",
+          "trust": null
+        },
+        "digital_reporting": null
+      },
+      "b2g": {
+        "einvoicing": null,
+        "digital_reporting": null
+      },
+      "b2c": {
+        "einvoicing": null,
+        "digital_reporting": null
+      }
+    },
+    "scope_tags": [
+      "e-invoicing"
+    ]
+  },
+  {
+    "slug": "dr-congo",
+    "name": "DR Congo",
+    "region": "Africa",
+    "status": "live",
+    "status_scope": null,
+    "labels": null,
+    "statusLabel": "Mandate live",
+    "keyDate": "B2B issue since 15 May 2026",
+    "model": "Fiscal devices (e-UF / e-MCF) with DGI transmission",
+    "format": "Facture Normalisée (fiscal device, QR)",
+    "authority": "DGI",
+    "summary": "The Democratic Republic of Congo fully enforces standardized invoicing (facture normalisée) from 15 May 2026. Taxable persons must issue invoices through DGI connected electronic fiscal devices or approved software, using e-UF where there is no billing system and e-MCF where software already exists, with transmission to the DGI and an official QR code on each validated invoice. VAT may be deducted only against a compliant standardized invoice; sector derogations and case by case relief still exist for some taxpayers.",
+    "hasDossier": true,
+    "flows": {
+      "b2b": {
+        "einvoicing": {
+          "status": "live",
+          "next_date": null,
+          "since_date": "2026-05-15",
           "date_precision": "day",
           "since_precision": "day",
           "trust": null
@@ -3076,8 +3124,8 @@
     ],
     "statusLabel": "Announced — dated · Live (B2G only)",
     "keyDate": "B2B from 1 July 2030",
-    "model": "Interoperability with centralised government processing",
-    "format": "EN 16931 (UBL 2.1 / CII); Finvoice 3.0; TEAPPSXML 3.0; Peppol BIS Billing 3.0",
+    "model": "Interoperability",
+    "format": "EN 16931",
     "authority": "State Treasury (Valtiokonttori)",
     "summary": "Finland enforces mandatory e-invoicing for B2G transactions as of April 2021, under the e-Invoicing Act 241/2019 implementing EU Directive 2014/55/EU. Business buyers with annual turnover above EUR 10,000 may demand structured EN-compliant e-invoices from their suppliers, but there is no general B2B issuance mandate and no B2C mandate. The EU ViDA reform is expected to introduce mandatory cross-border B2B e-invoicing and digital reporting from 1 July 2030.",
     "hasDossier": true,
@@ -3104,7 +3152,7 @@
         "einvoicing": {
           "status": "live",
           "next_date": null,
-          "since_date": "2021-04-01",
+          "since_date": "2019-04-01",
           "date_precision": "day",
           "since_precision": "day",
           "trust": null
@@ -3533,7 +3581,7 @@
     "model": "Peppol four-corner (GSIS Corner 3 AP)",
     "format": "Peppol BIS Billing CIUS 3.0",
     "authority": "IAPR (AADE)",
-    "summary": "Greece enacted Law 5222/2025 in July 2025, establishing mandatory structured B2B e-invoicing via the myDATA clearance platform. Phase A, covering large enterprises with 2023 revenues above EUR 1 million, became mandatory on 2 March 2026 following a one month postponement from 2 February 2026, with enforcement from 3 May 2026. Phase B, covering all remaining entities subject to Greek Accounting Standards, begins 1 October 2026 with a transition period to 31 December 2026.",
+    "summary": "Greece enacted Law 5222/2025 in July 2025, establishing mandatory structured B2B e-invoicing via the myDATA clearance platform. Phase A, covering large enterprises with 2023 revenues above EUR 1 million, became mandatory on 2 March 2026 following a one month postponement from 2 February 2026, with enforcement from 3 May 2026. Phase B, covering all remaining entities subject to Greek Accounting Standards (2023 gross revenue up to EUR 1 million), started on 2 November 2026 under Decision A.1197/2026, with a transition period to 31 January 2027; from 1 February 2027 these invoices must be issued only through certified providers or the AADE timologio and myDATAapp apps.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -5157,7 +5205,7 @@
     ],
     "statusLabel": "Proposed · Live (B2G only) · E-reporting live",
     "keyDate": "B2B from 1 January 2028 per government plans",
-    "model": "Centralised platform (SABIS from 1 Jul 2024, replacing eSąskaita) + Peppol network",
+    "model": "Centralised platform (SABIS from 1 Jul 2024)",
     "format": "Peppol BIS Billing 3.0 / UBL 2.1 / CII (EN 16931)",
     "authority": "Ministry of the Economy; State Tax Inspectorate (VMI)",
     "summary": "Lithuania has operated a mandatory B2G e-invoicing regime since 1 July 2017, delivered through the SABIS platform (which replaced eSąskaita from mid-2024) via the Peppol network and EN 16931-compliant formats. B2B e-invoicing remains voluntary, with no enacted legislation; the government has signalled an intention to introduce a B2B mandate targeting 2028, reusing the SABIS and Peppol infrastructure, but no statute has been published. The i.MAS system (comprising i.SAF, i.VAZ and i.SAF-T) operates as a separate, live digital reporting obligation for VAT and transport data.",
@@ -6659,6 +6707,43 @@
     "scope_tags": []
   },
   {
+    "slug": "northern-mariana-islands",
+    "name": "Northern Mariana Islands",
+    "region": "Asia-Pacific",
+    "status": "none",
+    "status_scope": null,
+    "labels": null,
+    "statusLabel": "No mandate",
+    "keyDate": "No mandate",
+    "model": "—",
+    "format": "—",
+    "authority": "Division of Revenue and Taxation, Commonwealth of the Northern Mariana Islands",
+    "summary": "The Commonwealth of the Northern Mariana Islands (CNMI) operates its own tax administration through the Division of Revenue and Taxation, with an income tax system based partly on the US Internal Revenue Code and partly on local CNMI law. No e-invoicing mandate, platform, pilot programme, or credible legislative proposal has been identified in any available official source. The CNMI profile therefore remains at status none as of August 2026.",
+    "hasDossier": true,
+    "flows": {
+      "b2b": {
+        "einvoicing": {
+          "status": "none",
+          "next_date": null,
+          "since_date": null,
+          "date_precision": null,
+          "since_precision": null,
+          "trust": null
+        },
+        "digital_reporting": null
+      },
+      "b2g": {
+        "einvoicing": null,
+        "digital_reporting": null
+      },
+      "b2c": {
+        "einvoicing": null,
+        "digital_reporting": null
+      }
+    },
+    "scope_tags": []
+  },
+  {
     "slug": "north-korea",
     "name": "North Korea",
     "region": "Asia-Pacific",
@@ -6742,43 +6827,6 @@
     ]
   },
   {
-    "slug": "northern-mariana-islands",
-    "name": "Northern Mariana Islands",
-    "region": "Asia-Pacific",
-    "status": "none",
-    "status_scope": null,
-    "labels": null,
-    "statusLabel": "No mandate",
-    "keyDate": "No mandate",
-    "model": "—",
-    "format": "—",
-    "authority": "Division of Revenue and Taxation, Commonwealth of the Northern Mariana Islands",
-    "summary": "The Commonwealth of the Northern Mariana Islands (CNMI) operates its own tax administration through the Division of Revenue and Taxation, with an income tax system based partly on the US Internal Revenue Code and partly on local CNMI law. No e-invoicing mandate, platform, pilot programme, or credible legislative proposal has been identified in any available official source. The CNMI profile therefore remains at status none as of August 2026.",
-    "hasDossier": true,
-    "flows": {
-      "b2b": {
-        "einvoicing": {
-          "status": "none",
-          "next_date": null,
-          "since_date": null,
-          "date_precision": null,
-          "since_precision": null,
-          "trust": null
-        },
-        "digital_reporting": null
-      },
-      "b2g": {
-        "einvoicing": null,
-        "digital_reporting": null
-      },
-      "b2c": {
-        "einvoicing": null,
-        "digital_reporting": null
-      }
-    },
-    "scope_tags": []
-  },
-  {
     "slug": "norway",
     "name": "Norway",
     "region": "Europe",
@@ -6836,7 +6884,7 @@
     "statusLabel": "Announced — dated",
     "keyDate": "B2B issue from 1 April 2027",
     "model": "5-corner (Peppol)",
-    "format": "XML",
+    "format": "XML (Peppol PINT OM)",
     "authority": "Oman Tax Authority",
     "summary": "The Fawtara programme is the Oman Tax Authority VAT e-invoicing regime, announced with a phased rollout from late 2026 into 2027 starting with large taxpayers. Decision No. 189/2026 sets mandatory electronic tax invoices from 1 April 2027 for VAT taxable persons with annual supplies above OMR 5 million, and from 1 October 2027 for those at or below that threshold, after a voluntary pilot of 100 selected companies from the end of August 2026. Exchange is planned on a Peppol five corner model through licensed service providers; specifications and accreditation remain in development.",
     "hasDossier": true,
@@ -7527,6 +7575,43 @@
     ]
   },
   {
+    "slug": "reunion",
+    "name": "Réunion",
+    "region": "Africa",
+    "status": "none",
+    "status_scope": null,
+    "labels": null,
+    "statusLabel": "No mandate",
+    "keyDate": "Follows France's tax regime — no separate territorial mandate",
+    "model": "—",
+    "format": "—",
+    "authority": "Same as France (france)",
+    "summary": "Réunion does not run its own independent tax administration for e-invoicing purposes; it follows France's regime directly. Réunion is a full French département/région (DROM), fiscally integrated into France. French tax law, including the national e-invoicing/e-reporting reform, applies directly. See the France dossier for the applicable e-invoicing rules. (Added 10 August 2026 as part of an ISO 3166-1 territory-coverage audit — confirmed case-by-case, not assumed from constitutional status alone.)",
+    "hasDossier": false,
+    "flows": {
+      "b2b": {
+        "einvoicing": {
+          "status": "none",
+          "next_date": null,
+          "since_date": null,
+          "date_precision": null,
+          "since_precision": null,
+          "trust": null
+        },
+        "digital_reporting": null
+      },
+      "b2g": {
+        "einvoicing": null,
+        "digital_reporting": null
+      },
+      "b2c": {
+        "einvoicing": null,
+        "digital_reporting": null
+      }
+    },
+    "scope_tags": []
+  },
+  {
     "slug": "romania",
     "name": "Romania",
     "region": "Europe",
@@ -7670,43 +7755,6 @@
     "scope_tags": [
       "e-invoicing"
     ]
-  },
-  {
-    "slug": "reunion",
-    "name": "Réunion",
-    "region": "Africa",
-    "status": "none",
-    "status_scope": null,
-    "labels": null,
-    "statusLabel": "No mandate",
-    "keyDate": "Follows France's tax regime — no separate territorial mandate",
-    "model": "—",
-    "format": "—",
-    "authority": "Same as France (france)",
-    "summary": "Réunion does not run its own independent tax administration for e-invoicing purposes; it follows France's regime directly. Réunion is a full French département/région (DROM), fiscally integrated into France. French tax law, including the national e-invoicing/e-reporting reform, applies directly. See the France dossier for the applicable e-invoicing rules. (Added 10 August 2026 as part of an ISO 3166-1 territory-coverage audit — confirmed case-by-case, not assumed from constitutional status alone.)",
-    "hasDossier": false,
-    "flows": {
-      "b2b": {
-        "einvoicing": {
-          "status": "none",
-          "next_date": null,
-          "since_date": null,
-          "date_precision": null,
-          "since_precision": null,
-          "trust": null
-        },
-        "digital_reporting": null
-      },
-      "b2g": {
-        "einvoicing": null,
-        "digital_reporting": null
-      },
-      "b2c": {
-        "einvoicing": null,
-        "digital_reporting": null
-      }
-    },
-    "scope_tags": []
   },
   {
     "slug": "st-barthelemy",
@@ -7933,6 +7981,43 @@
     ]
   },
   {
+    "slug": "sao-tome",
+    "name": "São Tomé & Príncipe",
+    "region": "Africa",
+    "status": "none",
+    "status_scope": null,
+    "labels": null,
+    "statusLabel": "No mandate",
+    "keyDate": "No evidence of an e-invoicing mandate, platform, or specific legislative proposal was found in the sources reviewed",
+    "model": "Not confirmed in sources reviewed",
+    "format": "Not confirmed in sources reviewed",
+    "authority": "Direção Geral das Contribuições e Impostos, São Tomé & Príncipe",
+    "summary": "No evidence of a concrete e-invoicing mandate, platform, or specific legislative proposal was found for São Tomé & Príncipe in the sources reviewed. No government-confirmed mandate, law, or proposal was found; sources include an unrelated US development-aid program page and generic vendor content.",
+    "hasDossier": true,
+    "flows": {
+      "b2b": {
+        "einvoicing": null,
+        "digital_reporting": null
+      },
+      "b2g": {
+        "einvoicing": {
+          "status": "none",
+          "next_date": null,
+          "since_date": null,
+          "date_precision": null,
+          "since_precision": null,
+          "trust": null
+        },
+        "digital_reporting": null
+      },
+      "b2c": {
+        "einvoicing": null,
+        "digital_reporting": null
+      }
+    },
+    "scope_tags": []
+  },
+  {
     "slug": "saudi-arabia",
     "name": "Saudi Arabia",
     "region": "Middle East",
@@ -7943,7 +8028,7 @@
     ],
     "statusLabel": "Mandate live · E-reporting live",
     "keyDate": "B2C issue since 4 December 2021",
-    "model": "Generation of simplified tax invoices with TLV QR",
+    "model": "Generation (structured e-invoice; no Fatoora clearance in Phase 1)",
     "format": "UBL 2.1 XML with ZATCA-specific extensions",
     "authority": "ZATCA",
     "summary": "Saudi Arabia FATOORA e-invoicing is fully operational under ZATCA. Phase 1 has required all resident VAT registered taxpayers to generate structured electronic invoices since December 2021 (4 December 2021). Phase 2, live from 1 January 2023 in over 24 revenue based waves, adds mandatory API integration with the FATOORA platform for real time B2B/B2G clearance and 24 hour B2C reporting; Wave 24 used a SAR 375,000 threshold, and Wave 25 requires integration by 1 February 2027 for VAT subject revenue above SAR 187,500 in any of 2022 to 2025.",
@@ -8883,7 +8968,7 @@
     "statusLabel": "Voluntary / partial · Live (B2G only)",
     "keyDate": "B2G issue since 1 April 2019",
     "model": "Peppol (decentralised, no central platform)",
-    "format": "EN 16931 (Peppol BIS Billing 3.0 preferred)",
+    "format": "Peppol BIS Billing 3.0 / EN 16931",
     "authority": "Skatteverket / DIGG (Peppol authority transferring to Upphandlingsmyndigheten from Jul 2026)",
     "summary": "Sweden has a live B2G e-invoicing mandate covering central government agencies since 2008, and all public procurement contracts since 2019, with suppliers required to issue EN 16931-compliant invoices and all contracting authorities required to receive them via the Peppol network. B2B e-invoicing remains voluntary but is widely practised. A formal government inquiry launched in February 2026 will assess whether domestic B2B e-invoicing and digital reporting requirements should be introduced, with findings due no later than November 2027.",
     "hasDossier": true,
@@ -8998,43 +9083,6 @@
     "scope_tags": [
       "e-invoicing"
     ]
-  },
-  {
-    "slug": "sao-tome",
-    "name": "São Tomé & Príncipe",
-    "region": "Africa",
-    "status": "none",
-    "status_scope": null,
-    "labels": null,
-    "statusLabel": "No mandate",
-    "keyDate": "No evidence of an e-invoicing mandate, platform, or specific legislative proposal was found in the sources reviewed",
-    "model": "Not confirmed in sources reviewed",
-    "format": "Not confirmed in sources reviewed",
-    "authority": "Direção Geral das Contribuições e Impostos, São Tomé & Príncipe",
-    "summary": "No evidence of a concrete e-invoicing mandate, platform, or specific legislative proposal was found for São Tomé & Príncipe in the sources reviewed. No government-confirmed mandate, law, or proposal was found; sources include an unrelated US development-aid program page and generic vendor content.",
-    "hasDossier": true,
-    "flows": {
-      "b2b": {
-        "einvoicing": null,
-        "digital_reporting": null
-      },
-      "b2g": {
-        "einvoicing": {
-          "status": "none",
-          "next_date": null,
-          "since_date": null,
-          "date_precision": null,
-          "since_precision": null,
-          "trust": null
-        },
-        "digital_reporting": null
-      },
-      "b2c": {
-        "einvoicing": null,
-        "digital_reporting": null
-      }
-    },
-    "scope_tags": []
   },
   {
     "slug": "taiwan",
@@ -9440,6 +9488,69 @@
     ]
   },
   {
+    "slug": "turkey",
+    "name": "Türkiye",
+    "region": "Europe",
+    "status": "phasing",
+    "status_scope": null,
+    "labels": [
+      "E-reporting live"
+    ],
+    "statusLabel": "Rollout underway · E-reporting live",
+    "keyDate": "B2B since 2014",
+    "model": "Clearance (e-Fatura)",
+    "format": "UBL-TR XML",
+    "authority": "Turkish Revenue Administration (GİB — Gelir İdaresi Başkanlığı)",
+    "summary": "Türkiye operates one of the world's most mature continuous transaction control regimes, with e-Fatura (clearance) covering B2B and B2G transactions and e-Arşiv (quasi real time reporting) covering B2C and smaller B2B transactions. Both systems are administered by GİB and use the UBL-TR XML format with mandatory digital signatures. Thresholds have been progressively lowered since 2014, with the general e-Fatura threshold standing at TRY 3 million annual gross sales from 1 January 2026 and sector specific thresholds as low as TRY 500,000 for e-commerce, real estate, motor vehicles, construction, and intermediary sectors.",
+    "hasDossier": true,
+    "flows": {
+      "b2b": {
+        "einvoicing": {
+          "status": "live",
+          "next_date": null,
+          "since_date": "2014-01-01",
+          "date_precision": "year",
+          "since_precision": "year",
+          "trust": null
+        },
+        "digital_reporting": {
+          "status": "live",
+          "next_date": null,
+          "since_date": "2013-01-01",
+          "date_precision": "year",
+          "since_precision": "year",
+          "trust": null
+        }
+      },
+      "b2g": {
+        "einvoicing": {
+          "status": "live",
+          "next_date": null,
+          "since_date": "2014-01-01",
+          "date_precision": "year",
+          "since_precision": "year",
+          "trust": null
+        },
+        "digital_reporting": null
+      },
+      "b2c": {
+        "einvoicing": null,
+        "digital_reporting": {
+          "status": "live",
+          "next_date": null,
+          "since_date": "2013-01-01",
+          "date_precision": "year",
+          "since_precision": "year",
+          "trust": null
+        }
+      }
+    },
+    "scope_tags": [
+      "e-invoicing",
+      "digital-reporting"
+    ]
+  },
+  {
     "slug": "turkmenistan",
     "name": "Turkmenistan",
     "region": "Asia-Pacific",
@@ -9527,106 +9638,6 @@
     "authority": "Ministry of Finance, Tuvalu",
     "summary": "No evidence of a concrete e-invoicing mandate, platform, or specific legislative proposal was found for Tuvalu in the sources reviewed. Only one source was found for this country, a directory stub with no substantive content. No evidence of a mandate, platform, or proposal exists.",
     "hasDossier": true,
-    "flows": {
-      "b2b": {
-        "einvoicing": {
-          "status": "none",
-          "next_date": null,
-          "since_date": null,
-          "date_precision": null,
-          "since_precision": null,
-          "trust": null
-        },
-        "digital_reporting": null
-      },
-      "b2g": {
-        "einvoicing": null,
-        "digital_reporting": null
-      },
-      "b2c": {
-        "einvoicing": null,
-        "digital_reporting": null
-      }
-    },
-    "scope_tags": []
-  },
-  {
-    "slug": "turkey",
-    "name": "Türkiye",
-    "region": "Europe",
-    "status": "phasing",
-    "status_scope": null,
-    "labels": [
-      "E-reporting live"
-    ],
-    "statusLabel": "Rollout underway · E-reporting live",
-    "keyDate": "B2B since 2014",
-    "model": "Clearance (e-Fatura)",
-    "format": "UBL-TR XML",
-    "authority": "Turkish Revenue Administration (GİB — Gelir İdaresi Başkanlığı)",
-    "summary": "Türkiye operates one of the world's most mature continuous transaction control regimes, with e-Fatura (clearance) covering B2B and B2G transactions and e-Arşiv (quasi real time reporting) covering B2C and smaller B2B transactions. Both systems are administered by GİB and use the UBL-TR XML format with mandatory digital signatures. Thresholds have been progressively lowered since 2014, with the general e-Fatura threshold standing at TRY 3 million annual gross sales from 1 January 2026 and sector specific thresholds as low as TRY 500,000 for e-commerce, real estate, motor vehicles, construction, and intermediary sectors.",
-    "hasDossier": true,
-    "flows": {
-      "b2b": {
-        "einvoicing": {
-          "status": "live",
-          "next_date": null,
-          "since_date": "2014-01-01",
-          "date_precision": "year",
-          "since_precision": "year",
-          "trust": null
-        },
-        "digital_reporting": {
-          "status": "live",
-          "next_date": null,
-          "since_date": "2013-01-01",
-          "date_precision": "year",
-          "since_precision": "year",
-          "trust": null
-        }
-      },
-      "b2g": {
-        "einvoicing": {
-          "status": "live",
-          "next_date": null,
-          "since_date": "2014-01-01",
-          "date_precision": "year",
-          "since_precision": "year",
-          "trust": null
-        },
-        "digital_reporting": null
-      },
-      "b2c": {
-        "einvoicing": null,
-        "digital_reporting": {
-          "status": "live",
-          "next_date": null,
-          "since_date": "2013-01-01",
-          "date_precision": "year",
-          "since_precision": "year",
-          "trust": null
-        }
-      }
-    },
-    "scope_tags": [
-      "e-invoicing",
-      "digital-reporting"
-    ]
-  },
-  {
-    "slug": "us-virgin-islands",
-    "name": "U.S. Virgin Islands",
-    "region": "Americas",
-    "status": "none",
-    "status_scope": null,
-    "labels": null,
-    "statusLabel": "No mandate",
-    "keyDate": "No mandate",
-    "model": "—",
-    "format": "—",
-    "authority": "Virgin Islands Bureau of Internal Revenue",
-    "summary": "U.S. Virgin Islands operates its own independent tax administration, distinct from any parent/host state, but no e-invoicing mandate, platform, or credible programme has been found. A \"mirror Code\" US territory — the US Internal Revenue Code is mirrored as its own internal tax law, administered locally by the VI Bureau of Internal Revenue. No e-invoicing mandate found. (Added 10 August 2026 as part of an ISO 3166-1 territory-coverage audit — confirmed case-by-case, not assumed from constitutional status alone.)",
-    "hasDossier": false,
     "flows": {
       "b2b": {
         "einvoicing": {
@@ -9878,7 +9889,7 @@
     "statusLabel": "Mandate live",
     "keyDate": "B2C issue since 1 January 2025",
     "model": "Clearance (DGI)",
-    "format": "e-CFE XML (e-Ticket and related CFE types)",
+    "format": "e-CFE XML (Comprobante Fiscal Electrónico)",
     "authority": "DGI (Dirección General Impositiva)",
     "summary": "Uruguay was an early Latin American mover on e-invoicing: DGI's e-CFE (Comprobante Fiscal Electrónico) system began with the largest taxpayers on 1 August 2012 and phased in over more than a decade, reaching roughly 98% of invoices nationwide by late 2024. Rather than a grace period after the start date, Uruguay managed the rollout through gradual phased deadlines and extensions, with the final push to the end of 2024 acting as a de facto grace period; full enforcement for all VAT payers, including small businesses (IVA mínimo) and independent professionals, began 1 January 2025. Every e-CFE must be digitally signed and authorised by DGI in real time via a unique CAE code before it carries legal effect.",
     "hasDossier": true,
@@ -9920,6 +9931,43 @@
     "scope_tags": [
       "e-invoicing"
     ]
+  },
+  {
+    "slug": "us-virgin-islands",
+    "name": "U.S. Virgin Islands",
+    "region": "Americas",
+    "status": "none",
+    "status_scope": null,
+    "labels": null,
+    "statusLabel": "No mandate",
+    "keyDate": "No mandate",
+    "model": "—",
+    "format": "—",
+    "authority": "Virgin Islands Bureau of Internal Revenue",
+    "summary": "U.S. Virgin Islands operates its own independent tax administration, distinct from any parent/host state, but no e-invoicing mandate, platform, or credible programme has been found. A \"mirror Code\" US territory — the US Internal Revenue Code is mirrored as its own internal tax law, administered locally by the VI Bureau of Internal Revenue. No e-invoicing mandate found. (Added 10 August 2026 as part of an ISO 3166-1 territory-coverage audit — confirmed case-by-case, not assumed from constitutional status alone.)",
+    "hasDossier": false,
+    "flows": {
+      "b2b": {
+        "einvoicing": {
+          "status": "none",
+          "next_date": null,
+          "since_date": null,
+          "date_precision": null,
+          "since_precision": null,
+          "trust": null
+        },
+        "digital_reporting": null
+      },
+      "b2g": {
+        "einvoicing": null,
+        "digital_reporting": null
+      },
+      "b2c": {
+        "einvoicing": null,
+        "digital_reporting": null
+      }
+    },
+    "scope_tags": []
   },
   {
     "slug": "uzbekistan",
@@ -10301,8 +10349,8 @@
     "labels": null,
     "statusLabel": "Mandate live",
     "keyDate": "B2B issue since 2022",
-    "model": "Fiscalisation clearance",
-    "format": "FDMS clearance via approved fiscal device or API",
+    "model": "Fiscalisation clearance (real-time transmission to ZIMRA FDMS at point of sale)",
+    "format": "No prescribed inter-party format; FDMS clearance via hardware device or API; QR code required on output invoice",
     "authority": "ZIMRA",
     "summary": "Zimbabwe operates a mandatory fiscalisation regime under which all VAT-registered operators and, more broadly, all taxpayers must transmit invoice data to ZIMRA's Fiscalisation Data Management System in real time via approved hardware devices or a virtual API. Invoices are cleared through the FDMS portal and must carry a verifiable QR code; only fiscalised invoices that comply with Section 20(4) of the VAT Act are accepted for input tax claims. A May 2025 directive extended the obligation to include mandatory transmission of buyer details such as name, address, TIN and VAT registration number.",
     "hasDossier": true,
@@ -10325,54 +10373,6 @@
           "since_date": "2022-01-01",
           "date_precision": "year",
           "since_precision": "year",
-          "trust": null
-        },
-        "digital_reporting": null
-      },
-      "b2c": {
-        "einvoicing": null,
-        "digital_reporting": null
-      }
-    },
-    "scope_tags": [
-      "e-invoicing"
-    ]
-  },
-  {
-    "slug": "aland-islands",
-    "name": "Åland Islands",
-    "region": "Europe",
-    "status": "announced",
-    "status_scope": null,
-    "labels": [
-      "Live (B2G only)"
-    ],
-    "statusLabel": "Announced — dated · Live (B2G only)",
-    "keyDate": "B2B from 1 July 2030",
-    "model": "Decentralised operator network",
-    "format": "Finvoice 3.0, TEAPPSXML 3.0, Peppol BIS Billing 3.0 (EN 16931-compliant)",
-    "authority": "Finnish Tax Administration (Verohallinto) and State Treasury (Valtiokonttori) as Peppol Authority",
-    "summary": "Åland applies Finland’s Act on electronic invoicing (241/2019) through Landskapslag (2019:87), which entered into force on 1 November 2019. Contracting authorities must receive and process electronic invoices for covered public procurement; that duty applied to the provincial government and its authorities from entry into force and to other contracting entities from 1 April 2020, when Finnish Act §4 (buyer right to request a structured e-invoice) also became applicable on Åland. Åland is outside the EU VAT and excise territory, so EU ViDA e-invoicing calendars must not be assumed to bind Åland without a clear Åland or EU source.",
-    "hasDossier": true,
-    "flows": {
-      "b2b": {
-        "einvoicing": {
-          "status": "voluntary",
-          "next_date": "2030-07-01",
-          "since_date": "2021-04-01",
-          "date_precision": "day",
-          "since_precision": "day",
-          "trust": null
-        },
-        "digital_reporting": null
-      },
-      "b2g": {
-        "einvoicing": {
-          "status": "live",
-          "next_date": null,
-          "since_date": "2019-04-01",
-          "date_precision": "day",
-          "since_precision": "day",
           "trust": null
         },
         "digital_reporting": null
