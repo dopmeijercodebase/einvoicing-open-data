@@ -18,6 +18,24 @@
     "r18": false
   },
   {
+    "country": "australia",
+    "name": "Australia",
+    "slug": "australia",
+    "scope": null,
+    "flow": null,
+    "date": "2026-12-01",
+    "date_precision": "month",
+    "date_label": "December 2026",
+    "status": "voluntary",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
     "country": "brazil",
     "name": "Brazil",
     "slug": "brazil",
@@ -54,6 +72,24 @@
     "r18": false
   },
   {
+    "country": "germany",
+    "name": "Germany",
+    "slug": "germany",
+    "scope": null,
+    "flow": null,
+    "date": "2026-12-31",
+    "date_precision": "day",
+    "date_label": "31 December 2026",
+    "status": "live",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
     "country": "philippines",
     "name": "Philippines",
     "slug": "philippines",
@@ -69,7 +105,7 @@
     "sources": [],
     "source_url": null,
     "source_checked_at": null,
-    "r18": false
+    "r18": true
   },
   {
     "country": "philippines",
@@ -105,7 +141,7 @@
     "sources": [],
     "source_url": null,
     "source_checked_at": null,
-    "r18": true
+    "r18": false
   },
   {
     "country": "saudi-arabia",
@@ -468,24 +504,6 @@
     "r18": false
   },
   {
-    "country": "monaco",
-    "name": "Monaco",
-    "slug": "monaco",
-    "scope": null,
-    "flow": null,
-    "date": "2026-01-01",
-    "date_precision": "year",
-    "date_label": "2026",
-    "status": "voluntary",
-    "requirement": null,
-    "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
-    "r18": false
-  },
-  {
     "country": "montenegro",
     "name": "Montenegro",
     "slug": "montenegro",
@@ -835,6 +853,24 @@
     "r18": true
   },
   {
+    "country": "india",
+    "name": "India",
+    "slug": "india",
+    "scope": "other",
+    "flow": "b2b",
+    "date": "2027-01-01",
+    "date_precision": "day",
+    "date_label": "From 1 January 2027",
+    "status": "announced",
+    "requirement": "other",
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": true
+  },
+  {
     "country": "new-zealand",
     "name": "New Zealand",
     "slug": "new-zealand",
@@ -893,6 +929,24 @@
     "country": "poland",
     "name": "Poland",
     "slug": "poland",
+    "scope": "other",
+    "flow": "b2b",
+    "date": "2027-01-01",
+    "date_precision": "day",
+    "date_label": "1 January 2027 — KSeF number on payments",
+    "status": "announced",
+    "requirement": "other",
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": true
+  },
+  {
+    "country": "poland",
+    "name": "Poland",
+    "slug": "poland",
     "scope": "e-invoicing",
     "flow": "b2b",
     "date": "2027-01-01",
@@ -905,31 +959,6 @@
     "sources": [],
     "source_url": null,
     "source_checked_at": null,
-    "r18": true
-  },
-  {
-    "country": "poland",
-    "name": "Poland",
-    "slug": "poland",
-    "scope": "other",
-    "flow": "b2b",
-    "date": "2027-01-01",
-    "date_precision": "day",
-    "date_label": "1 January 2027 — KSeF monetary penalties (current law)",
-    "status": "announced",
-    "requirement": "other",
-    "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://www.gov.pl/web/kas/przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-10-08"
-      }
-    ],
-    "source_url": "https://www.gov.pl/web/kas/przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r",
-    "source_checked_at": "2026-10-08",
     "r18": false
   },
   {
@@ -991,7 +1020,7 @@
     "sources": [],
     "source_url": null,
     "source_checked_at": null,
-    "r18": false
+    "r18": true
   },
   {
     "country": "slovakia",
@@ -1027,7 +1056,7 @@
     "sources": [],
     "source_url": null,
     "source_checked_at": null,
-    "r18": true
+    "r18": false
   },
   {
     "country": "sweden",
@@ -1081,7 +1110,7 @@
     "sources": [],
     "source_url": null,
     "source_checked_at": null,
-    "r18": true
+    "r18": false
   },
   {
     "country": "uae",
@@ -1106,7 +1135,7 @@
     ],
     "source_url": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Ministerial%20Decision%20No.%20244%20of%202025%20on%20The%20Implementation%20of%20the%20Electronic%20Invoicing%20System%20-%20publishing%20-%2007%202026.pdf",
     "source_checked_at": "2026-10-08",
-    "r18": false
+    "r18": true
   },
   {
     "country": "greece",
@@ -1158,6 +1187,24 @@
     "r18": true
   },
   {
+    "country": "belize",
+    "name": "Belize",
+    "slug": "belize",
+    "scope": "e-invoicing",
+    "flow": "b2b",
+    "date": "2027-03-01",
+    "date_precision": "month",
+    "date_label": "March 2027 (expected; BTS FAQ gives no exact day)",
+    "status": "announced",
+    "requirement": "einvoicing",
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
     "country": "nigeria",
     "name": "Nigeria",
     "slug": "nigeria",
@@ -1205,23 +1252,10 @@
     "status": "announced",
     "requirement": "other",
     "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://mof.gov.ae/en/news/ministry-of-finance-announces-targeted-amendments-to-einvoicing-system-decisions",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Ministerial%20Decision%20No.%20244%20of%202025%20on%20The%20Implementation%20of%20the%20Electronic%20Invoicing%20System%20-%20publishing%20-%2007%202026.pdf",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-10-08"
-      }
-    ],
-    "source_url": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Ministerial%20Decision%20No.%20244%20of%202025%20on%20The%20Implementation%20of%20the%20Electronic%20Invoicing%20System%20-%20publishing%20-%2007%202026.pdf",
-    "source_checked_at": "2026-10-08",
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
     "r18": false
   },
   {
@@ -1289,7 +1323,7 @@
     ],
     "source_url": "https://dailynews.gov.bw/news-detail/77665",
     "source_checked_at": null,
-    "r18": true
+    "r18": false
   },
   {
     "country": "botswana",
@@ -1356,7 +1390,7 @@
     ],
     "source_url": "https://dailynews.gov.bw/news-detail/77665",
     "source_checked_at": null,
-    "r18": false
+    "r18": true
   },
   {
     "country": "north-macedonia",
@@ -1405,7 +1439,7 @@
     "sources": [],
     "source_url": null,
     "source_checked_at": null,
-    "r18": false
+    "r18": true
   },
   {
     "country": "oman",
@@ -1423,7 +1457,7 @@
     "sources": [],
     "source_url": null,
     "source_checked_at": null,
-    "r18": true
+    "r18": false
   },
   {
     "country": "nigeria",
@@ -1441,7 +1475,7 @@
     "sources": [],
     "source_url": null,
     "source_checked_at": null,
-    "r18": true
+    "r18": false
   },
   {
     "country": "nigeria",
@@ -1477,7 +1511,7 @@
     "sources": [],
     "source_url": null,
     "source_checked_at": null,
-    "r18": false
+    "r18": true
   },
   {
     "country": "north-macedonia",
@@ -1514,13 +1548,13 @@
     "country": "uae",
     "name": "United Arab Emirates",
     "slug": "uae",
-    "scope": "e-invoicing",
+    "scope": "other",
     "flow": "b2b",
     "date": "2027-07-01",
     "date_precision": "day",
-    "date_label": "1 July 2027",
+    "date_label": "Implement by 1 July 2027; ASP by 31 March 2027",
     "status": "announced",
-    "requirement": "einvoicing",
+    "requirement": "other",
     "jurisdiction_code": null,
     "trust_label": "unclassified",
     "sources": [],
@@ -1532,13 +1566,13 @@
     "country": "uae",
     "name": "United Arab Emirates",
     "slug": "uae",
-    "scope": "other",
+    "scope": "e-invoicing",
     "flow": "b2b",
     "date": "2027-07-01",
     "date_precision": "day",
-    "date_label": "Implement by 1 July 2027; ASP by 31 March 2027",
+    "date_label": "1 July 2027",
     "status": "announced",
-    "requirement": "other",
+    "requirement": "einvoicing",
     "jurisdiction_code": null,
     "trust_label": "unclassified",
     "sources": [],
@@ -1730,24 +1764,6 @@
     "r18": true
   },
   {
-    "country": "monaco",
-    "name": "Monaco",
-    "slug": "monaco",
-    "scope": null,
-    "flow": null,
-    "date": "2027-09-01",
-    "date_precision": "day",
-    "date_label": "1 September 2027",
-    "status": "voluntary",
-    "requirement": null,
-    "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
-    "r18": false
-  },
-  {
     "country": "north-macedonia",
     "name": "North Macedonia",
     "slug": "north-macedonia",
@@ -1836,13 +1852,13 @@
     "country": "spain",
     "name": "Spain",
     "slug": "spain",
-    "scope": "digital-reporting",
+    "scope": "e-invoicing",
     "flow": "b2b",
     "date": "2027-10-06",
     "date_precision": "day",
     "date_label": "6 October 2027",
     "status": "announced",
-    "requirement": "ereporting",
+    "requirement": "einvoicing",
     "jurisdiction_code": null,
     "trust_label": "unclassified",
     "sources": [],
@@ -1854,13 +1870,13 @@
     "country": "spain",
     "name": "Spain",
     "slug": "spain",
-    "scope": "e-invoicing",
+    "scope": "digital-reporting",
     "flow": "b2b",
     "date": "2027-10-06",
     "date_precision": "day",
     "date_label": "6 October 2027",
     "status": "announced",
-    "requirement": "einvoicing",
+    "requirement": "ereporting",
     "jurisdiction_code": null,
     "trust_label": "unclassified",
     "sources": [],
@@ -1980,54 +1996,17 @@
     "country": "belize",
     "name": "Belize",
     "slug": "belize",
-    "scope": "e-invoicing",
-    "flow": "b2b",
+    "scope": null,
+    "flow": null,
     "date": "2027-01-01",
     "date_precision": "year",
-    "date_label": "2027 for large taxpayers; broader rollout timeline not yet published",
+    "date_label": "2027",
     "status": "announced",
-    "requirement": "einvoicing",
+    "requirement": null,
     "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://www.pressoffice.gov.bz/government-of-belize-reaffirms-facts-on-sara-transition-amid-misleading-claims/",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.comarch.com/trade-and-services/data-management/legal-regulation-changes/belize-advances-mandatory-e-invoicing-under-gst-regime",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.vatupdate.com/2026/06/20/briefing-document-podcast-e-invoicing-e-reporting-in-belize",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.vatupdate.com/2026/03/17/belize-to-mandate-e-invoicing-and-reform-tax-authority-in-2026-2027-budget",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.vatupdate.com/2026/03/15/belize-approves-mandatory-e-invoicing-and-e-receipts-transition-by-2027/",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.vatupdate.com/2026/06/15/e-invoicing-e-reporting-developments-in-the-news-in-week-24-2026/",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      }
-    ],
-    "source_url": "https://www.pressoffice.gov.bz/government-of-belize-reaffirms-facts-on-sara-transition-amid-misleading-claims/",
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
     "source_checked_at": null,
     "r18": false
   },
@@ -2078,24 +2057,6 @@
     "date_label": "2027",
     "status": "voluntary",
     "requirement": null,
-    "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
-    "r18": false
-  },
-  {
-    "country": "estonia",
-    "name": "Estonia",
-    "slug": "estonia",
-    "scope": "e-invoicing",
-    "flow": "b2b",
-    "date": "2027-01-01",
-    "date_precision": "year",
-    "date_label": "2027 (planned, pending legislation)",
-    "status": "proposed",
-    "requirement": "einvoicing",
     "jurisdiction_code": null,
     "trust_label": "unclassified",
     "sources": [],
@@ -2340,7 +2301,7 @@
     "flow": "b2b",
     "date": "2028-01-01",
     "date_precision": "day",
-    "date_label": "1 January 2028 — KSeF monetary penalties deferred (draft UD477)",
+    "date_label": "1 January 2028 — KSeF monetary penalties deferred (Sejm print 3245; passed Sejm 6 Nov and Senate 26 Nov 2026, awaiting President)",
     "status": "proposed",
     "requirement": "other",
     "jurisdiction_code": null,
@@ -2351,12 +2312,6 @@
         "tier": 1,
         "source_date": null,
         "checked_at": "2026-10-08"
-      },
-      {
-        "url": "https://www.gov.pl/web/premier/projekt-ustawy-o-zmianie-ustawy-o-podatku-od-towarow-i-uslug-oraz-ustawy-o-zmianie-ustawy-o-podatku-od-towarow-i-uslug-oraz-niektorych-innych-ustaw",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": null
       }
     ],
     "source_url": "https://www.gov.pl/web/kas/przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r",
@@ -2421,13 +2376,13 @@
     "country": "spain",
     "name": "Spain",
     "slug": "spain",
-    "scope": "digital-reporting",
+    "scope": "other",
     "flow": "b2b",
     "date": "2028-10-06",
     "date_precision": "day",
-    "date_label": "6 October 2028",
+    "date_label": "Before 6 October 2028",
     "status": "announced",
-    "requirement": "ereporting",
+    "requirement": "other",
     "jurisdiction_code": null,
     "trust_label": "unclassified",
     "sources": [],
@@ -2446,6 +2401,24 @@
     "date_label": "6 October 2028",
     "status": "announced",
     "requirement": "einvoicing",
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
+    "country": "spain",
+    "name": "Spain",
+    "slug": "spain",
+    "scope": "digital-reporting",
+    "flow": "b2b",
+    "date": "2028-10-06",
+    "date_precision": "day",
+    "date_label": "6 October 2028",
+    "status": "announced",
+    "requirement": "ereporting",
     "jurisdiction_code": null,
     "trust_label": "unclassified",
     "sources": [],
@@ -2559,7 +2532,7 @@
     "sources": [],
     "source_url": null,
     "source_checked_at": null,
-    "r18": true
+    "r18": false
   },
   {
     "country": "united-kingdom",
@@ -2577,7 +2550,7 @@
     "sources": [],
     "source_url": null,
     "source_checked_at": null,
-    "r18": false
+    "r18": true
   },
   {
     "country": "spain",
@@ -2813,24 +2786,6 @@
     "country": "finland",
     "name": "Finland",
     "slug": "finland",
-    "scope": "e-invoicing",
-    "flow": "b2b",
-    "date": "2030-07-01",
-    "date_precision": "day",
-    "date_label": "1 July 2030",
-    "status": "announced",
-    "requirement": "einvoicing",
-    "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
-    "r18": true
-  },
-  {
-    "country": "finland",
-    "name": "Finland",
-    "slug": "finland",
     "scope": "digital-reporting",
     "flow": "b2b",
     "date": "2030-07-01",
@@ -2844,6 +2799,24 @@
     "source_url": null,
     "source_checked_at": null,
     "r18": false
+  },
+  {
+    "country": "finland",
+    "name": "Finland",
+    "slug": "finland",
+    "scope": "e-invoicing",
+    "flow": "b2b",
+    "date": "2030-07-01",
+    "date_precision": "day",
+    "date_label": "1 July 2030",
+    "status": "announced",
+    "requirement": "einvoicing",
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": true
   },
   {
     "country": "germany",
@@ -2935,24 +2908,6 @@
     "country": "netherlands",
     "name": "Netherlands",
     "slug": "netherlands",
-    "scope": "digital-reporting",
-    "flow": "b2b",
-    "date": "2030-07-01",
-    "date_precision": "day",
-    "date_label": "1 July 2030",
-    "status": "announced",
-    "requirement": "ereporting",
-    "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
-    "r18": false
-  },
-  {
-    "country": "netherlands",
-    "name": "Netherlands",
-    "slug": "netherlands",
     "scope": "e-invoicing",
     "flow": "b2b",
     "date": "2030-07-01",
@@ -2966,6 +2921,24 @@
     "source_url": null,
     "source_checked_at": null,
     "r18": true
+  },
+  {
+    "country": "netherlands",
+    "name": "Netherlands",
+    "slug": "netherlands",
+    "scope": "digital-reporting",
+    "flow": "b2b",
+    "date": "2030-07-01",
+    "date_precision": "day",
+    "date_label": "1 July 2030",
+    "status": "announced",
+    "requirement": "ereporting",
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
   },
   {
     "country": "slovakia",
