@@ -1,23 +1,5 @@
 [
   {
-    "country": "costa-rica",
-    "name": "Costa Rica",
-    "slug": "costa-rica",
-    "scope": null,
-    "flow": null,
-    "date": "2026-11-01",
-    "date_precision": "month",
-    "date_label": "November 2026",
-    "status": "live",
-    "requirement": null,
-    "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
-    "r18": false
-  },
-  {
     "country": "australia",
     "name": "Australia",
     "slug": "australia",
