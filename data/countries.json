@@ -590,7 +590,7 @@
     "model": "Portal submission via USP / e-Rechnung.gv.at or Peppol eDelivery network",
     "format": "ebInterface XML",
     "authority": "Bundesministerium für Finanzen (BMF)",
-    "summary": "Austria mandated e-invoicing for federal government suppliers from 1 January 2014 under the IKT-Konsolidierungsgesetz, extended to all sub-central public authorities by 18 April 2020 in line with EU Directive 2014/55/EU. Invoices must be submitted via the USP portal or e-Rechnung.gv.at in ebInterface or Peppol BIS 3.0 format. B2B and B2C e-invoicing remain entirely voluntary, with no domestic mandate date announced; the EU ViDA package introduces cross-border digital reporting from 1 July 2030.",
+    "summary": "B2G e-invoicing is live from 1 January 2014 (federal) and 18 April 2020 (broader public authorities); domestic B2B e-invoicing remains voluntary; CESOP is PSP reporting, not general B2B digital reporting; ViDA cross-border digital reporting remains 1 July 2030.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -644,7 +644,7 @@
     "model": "Centralised portal (e-taxes.gov.az)",
     "format": "Local XML (e-qaimə / e-VHF)",
     "authority": "State Tax Service (STS) under the Ministry of Economy",
-    "summary": "Azerbaijan operates a fully live mandatory e-invoicing regime for all VAT-registered businesses across B2B and B2G transactions (B2C is out of scope for e-invoices, handled instead by real-time cash registers). Electronic tax invoices, known locally as e-qaimə or e-VHF, must be issued and submitted through the State Tax Service portal at e-taxes.gov.az, authenticated with an enhanced electronic signature (Asan İmza / SIMA Token), and are governed by Tax Code Article 218.1.2 (issuers) and Article 58 (financial sanctions). A VAT deposit-account split-payment mechanism (Cabinet of Ministers Decision No. 219/2007) requires the VAT portion of B2B payments to reach a Treasury-held account within one business day as a condition of input-VAT credit, backed by a 50% penalty for non-compliance. Non-resident B2C e-service providers face mandatory VAT registration from 23 August 2026 but do not issue Azerbaijani e-invoices themselves.",
+    "summary": "B2C e-invoicing is out of scope; mandatory e-qaimə/e-VHF applies to B2B/B2G via the State Tax Service portal, not B2C live since 2017-04-01.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -1394,7 +1394,7 @@
     "model": "Post-audit (current); Clearance model under consultation for B2B",
     "format": "EN 16931 / UBL 2.1 (B2G); SAF-T BG (reporting); B2B format TBC",
     "authority": "NRA (National Revenue Agency); Ministry of Transport, Information Technology and Communications",
-    "summary": "Bulgaria has no mandatory B2G, B2B, or B2C e-invoicing requirement for suppliers, though all public contracting authorities must receive and process EN 16931-compliant e-invoices since 1 November 2019. The National Revenue Agency is introducing phased SAF-T reporting obligations beginning with large taxpayers on 1 January 2026, with full rollout expected by 2030. A public consultation on a mandatory clearance-model B2B e-invoicing regime is underway, but no binding mandate or implementation date has yet been legislated.",
+    "summary": "Public contracting authorities must receive and process EN 16931 e-invoices since 1 November 2019; supplier B2B e-invoicing remains without a legislated mandate.",
     "hasDossier": true,
     "flows": {
       "b2b": {
