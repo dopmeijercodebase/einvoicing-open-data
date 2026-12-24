@@ -590,7 +590,7 @@
     "model": "Portal submission via USP / e-Rechnung.gv.at or Peppol eDelivery network",
     "format": "ebInterface XML",
     "authority": "Bundesministerium für Finanzen (BMF)",
-    "summary": "B2G e-invoicing is live from 1 January 2014 (federal) and 18 April 2020 (broader public authorities); domestic B2B e-invoicing remains voluntary; CESOP is PSP reporting, not general B2B digital reporting; ViDA cross-border digital reporting remains 1 July 2030.",
+    "summary": "B2G e-invoicing is partial: since 18 April 2020 suppliers must send structured e-invoices to central government; sub-central authorities have no legal obligation to receive e-invoices; B2B and B2C e-invoicing are not mandated.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -644,7 +644,7 @@
     "model": "Centralised portal (e-taxes.gov.az)",
     "format": "Local XML (e-qaimə / e-VHF)",
     "authority": "State Tax Service (STS) under the Ministry of Economy",
-    "summary": "B2C e-invoicing is out of scope; mandatory e-qaimə/e-VHF applies to B2B/B2G via the State Tax Service portal, not B2C live since 2017-04-01.",
+    "summary": "B2C e-invoicing cannot be both out of scope in the summary and live from 1 April 2017 in the B2C flow and mandate rows; those fields must match.",
     "hasDossier": true,
     "flows": {
       "b2b": {
