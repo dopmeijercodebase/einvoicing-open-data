@@ -644,7 +644,7 @@
     "model": "Centralised portal (e-taxes.gov.az)",
     "format": "Local XML (e-qaimə / e-VHF)",
     "authority": "State Tax Service (STS) under the Ministry of Economy",
-    "summary": "B2C e-invoicing cannot be both out of scope in the summary and live from 1 April 2017 in the B2C flow and mandate rows; those fields must match.",
+    "summary": "B2C e-invoicing is out of scope; mandatory e-qaimə/e-VHF applies to B2B/B2G via the State Tax Service portal, not B2C live since 2017-04-01.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -1394,7 +1394,7 @@
     "model": "Post-audit (current); Clearance model under consultation for B2B",
     "format": "EN 16931 / UBL 2.1 (B2G); SAF-T BG (reporting); B2B format TBC",
     "authority": "NRA (National Revenue Agency); Ministry of Transport, Information Technology and Communications",
-    "summary": "The live summary should match the key date and flow rows on SAF-T large-taxpayer reporting from January 2026 and on-demand SAF-T from 1 July 2026, or those dates should be removed if the official source no longer supports them.",
+    "summary": "Bulgaria is planning mandatory e-invoicing and digital reporting via consultation, with legislative adoption targeted by end of 2026, national e-invoicing operational by end of 2029, and ViDA compliance by 1 July 2030.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -4328,7 +4328,7 @@
     "model": "Clearance (Moadian)",
     "format": "National Moadian schema",
     "authority": "INTA",
-    "summary": "HOLD: Moadian / Store Terminals regime appears live, but no stable INTA primary URL locked on 2 Dec 2026 — do not publish source backfill yet.",
+    "summary": "Under the Store Terminals and Taxpayers System law, invoices must be issued through the Moadian tax system, a broad CTC regime. The Iranian National Tax Administration (INTA) treats electronic invoicing as a tool for better taxpayer service and voluntary compliance, tackling evasion, economic transparency, tax reporting, and value added tax collection. An INTA journal review still flags B2C control gaps, taxpayer cost and implementation burden, and irregular transactions as challenges.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -6898,7 +6898,7 @@
     "model": "5-corner via accredited service providers",
     "format": "XML (approved secure electronic format)",
     "authority": "Oman Tax Authority",
-    "summary": "HOLD: OTA FAQ still mentions a “third phase” for SMEs while Decision 189/2026 encodes only two mandatory dates (1 Apr / 1 Oct 2027). Prefer the Decision for deadlines; resolve FAQ wording before publishing a third wave.",
+    "summary": "The Fawtara programme is the Oman Tax Authority VAT e-invoicing regime, announced with a phased rollout from late 2026 into 2027 starting with large taxpayers. Decision No. 189/2026 sets mandatory electronic tax invoices from 1 April 2027 for VAT taxable persons with annual supplies above OMR 5 million, and from 1 October 2027 for those at or below that threshold, after a voluntary pilot of 100 selected companies from the end of August 2026. Exchange is planned on a Peppol five corner model through licensed service providers; specifications and accreditation remain in development.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -8654,7 +8654,7 @@
     "model": "Central platform (FACe)",
     "format": "Facturae (qualified certificate electronic signature); EN 16931 accepted by public authorities",
     "authority": "AEAT",
-    "summary": "HOLD: RDL 43/2026 SIF delay remains pending Congress / Diputación Permanente convalidation — do not treat secondary “already deferred” copy as final until the vote.",
+    "summary": "Spain has required structured Facturae invoices for supplies to public administrations, through FACe, since 15 January 2015. Orden HAC/1028/2026 of 2 October was published in the BOE on 5 October 2026 and entered into force on 6 October 2026. From that date the periods in Royal Decree 238/2026 run: businesses and professionals whose article 121 turnover exceeded EUR 8 million in the preceding calendar year must issue, send and receive electronic invoices, and report invoice states and payments, from 6 October 2027. Every other in-scope business and professional must issue, send and receive electronic invoices from 6 October 2028. Natural persons and income-attribution entities at or below that turnover threshold report invoice states and payments from 6 October 2029. Separately, Real Decreto-ley 43/2026 of 24 November 2026 extended the deadline for adapting invoicing computer systems (SIF, VERI*FACTU) to the billing-system regulation: taxpayers must have them adapted before 6 October 2028 (AEAT note of 25 November 2026). A decreto-ley must be validated by Congress within 30 days. The B2B e-invoicing dates above are unchanged.",
     "hasDossier": true,
     "flows": {
       "b2b": {
