@@ -350,82 +350,6 @@
   {
     "country": "albania",
     "alpha2": "AL",
-    "flow": "b2g",
-    "direction": "both",
-    "requirement": "einvoicing",
-    "segment": "All VAT-registered taxable persons supplying government entities",
-    "jurisdiction_code": null,
-    "status": "live",
-    "effective_date": "2021-01-01",
-    "date_precision": "year",
-    "date_label": "Mandatory since 2021",
-    "legal_basis": "Law No. 92/2014 on Value Added Tax",
-    "format": "National XML (central invoicing platform)",
-    "model": "Clearance (fiscalisation)",
-    "source_url": null,
-    "source_checked_at": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://www.tatime.gov.al/eng/c/4/96/110/value-added-tax",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.tatime.gov.al/eng/c/320/321/key-points-on-fiscalization",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.fiscal-requirements.com/countries/17",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.fiscal-requirements.com/news/5656",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://digtechs.com/albania-e-invoicing/",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.banqup.com/resources/compliance-pulse/albania",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.basware.com/en/compliance-map/albania",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://invoicedataextraction.com/blog/albania-fiscalization-requirements",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://invoicedataextraction.com/blog/albania-reverse-charge-invoice-requirements",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      }
-    ],
-    "verified_at": "2026-07-17"
-  },
-  {
-    "country": "albania",
-    "alpha2": "AL",
     "flow": "b2c",
     "direction": "issue",
     "requirement": "einvoicing",
@@ -526,6 +450,82 @@
       }
     ],
     "verified_at": "2026-10-21"
+  },
+  {
+    "country": "albania",
+    "alpha2": "AL",
+    "flow": "b2g",
+    "direction": "both",
+    "requirement": "einvoicing",
+    "segment": "All VAT-registered taxable persons supplying government entities",
+    "jurisdiction_code": null,
+    "status": "live",
+    "effective_date": "2021-01-01",
+    "date_precision": "year",
+    "date_label": "Mandatory since 2021",
+    "legal_basis": "Law No. 92/2014 on Value Added Tax",
+    "format": "National XML (central invoicing platform)",
+    "model": "Clearance (fiscalisation)",
+    "source_url": null,
+    "source_checked_at": null,
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://www.tatime.gov.al/eng/c/4/96/110/value-added-tax",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": null
+      },
+      {
+        "url": "https://www.tatime.gov.al/eng/c/320/321/key-points-on-fiscalization",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": null
+      },
+      {
+        "url": "https://www.fiscal-requirements.com/countries/17",
+        "tier": 3,
+        "source_date": null,
+        "checked_at": null
+      },
+      {
+        "url": "https://www.fiscal-requirements.com/news/5656",
+        "tier": 3,
+        "source_date": null,
+        "checked_at": null
+      },
+      {
+        "url": "https://digtechs.com/albania-e-invoicing/",
+        "tier": 3,
+        "source_date": null,
+        "checked_at": null
+      },
+      {
+        "url": "https://www.banqup.com/resources/compliance-pulse/albania",
+        "tier": 3,
+        "source_date": null,
+        "checked_at": null
+      },
+      {
+        "url": "https://www.basware.com/en/compliance-map/albania",
+        "tier": 3,
+        "source_date": null,
+        "checked_at": null
+      },
+      {
+        "url": "https://invoicedataextraction.com/blog/albania-fiscalization-requirements",
+        "tier": 3,
+        "source_date": null,
+        "checked_at": null
+      },
+      {
+        "url": "https://invoicedataextraction.com/blog/albania-reverse-charge-invoice-requirements",
+        "tier": 3,
+        "source_date": null,
+        "checked_at": null
+      }
+    ],
+    "verified_at": "2026-07-17"
   },
   {
     "country": "algeria",
@@ -1081,7 +1081,7 @@
   {
     "country": "armenia",
     "alpha2": "AM",
-    "flow": "b2b",
+    "flow": "b2g",
     "direction": "both",
     "requirement": "einvoicing",
     "segment": "All businesses",
@@ -1145,7 +1145,7 @@
   {
     "country": "armenia",
     "alpha2": "AM",
-    "flow": "b2g",
+    "flow": "b2b",
     "direction": "both",
     "requirement": "einvoicing",
     "segment": "All businesses",
@@ -1877,70 +1877,6 @@
   {
     "country": "azerbaijan",
     "alpha2": "AZ",
-    "flow": "b2c",
-    "direction": "issue",
-    "requirement": "einvoicing",
-    "segment": "VAT-registered businesses in certain B2C transactions; non-resident digital service providers excluded",
-    "jurisdiction_code": null,
-    "status": "live",
-    "effective_date": "2017-04-01",
-    "date_precision": "day",
-    "date_label": "In force since 1 April 2017 for applicable transactions",
-    "legal_basis": "Tax Code of the Republic of Azerbaijan, Article 218.1.2",
-    "format": "Local XML (e-qaimə / e-VHF)",
-    "model": "Centralised portal (e-taxes.gov.az)",
-    "source_url": null,
-    "source_checked_at": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://complyance.io/solutions/countries/azerbaijan",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.taxes.gov.az/en/page/elektron-qaime-faktura",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.taxes.gov.az/en",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.vatupdate.com/2026/07/26/azerbaijan-e-invoicing-e-reporting-country-booklet/",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.vatupdate.com/2025/05/17/e-invoicing-in-azerbaijan/",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://get-flowie.com/e-invoicing/azerbaijan",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.invopop.com/invoicing-guides/azerbaijan",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      }
-    ],
-    "verified_at": "2026-07-17"
-  },
-  {
-    "country": "azerbaijan",
-    "alpha2": "AZ",
     "flow": "b2g",
     "direction": "both",
     "requirement": "einvoicing",
@@ -2053,6 +1989,70 @@
       },
       {
         "url": "https://complyance.io/solutions/countries/azerbaijan",
+        "tier": 3,
+        "source_date": null,
+        "checked_at": null
+      },
+      {
+        "url": "https://www.invopop.com/invoicing-guides/azerbaijan",
+        "tier": 3,
+        "source_date": null,
+        "checked_at": null
+      }
+    ],
+    "verified_at": "2026-07-17"
+  },
+  {
+    "country": "azerbaijan",
+    "alpha2": "AZ",
+    "flow": "b2c",
+    "direction": "issue",
+    "requirement": "einvoicing",
+    "segment": "VAT-registered businesses in certain B2C transactions; non-resident digital service providers excluded",
+    "jurisdiction_code": null,
+    "status": "live",
+    "effective_date": "2017-04-01",
+    "date_precision": "day",
+    "date_label": "In force since 1 April 2017 for applicable transactions",
+    "legal_basis": "Tax Code of the Republic of Azerbaijan, Article 218.1.2",
+    "format": "Local XML (e-qaimə / e-VHF)",
+    "model": "Centralised portal (e-taxes.gov.az)",
+    "source_url": null,
+    "source_checked_at": null,
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://complyance.io/solutions/countries/azerbaijan",
+        "tier": 3,
+        "source_date": null,
+        "checked_at": null
+      },
+      {
+        "url": "https://www.taxes.gov.az/en/page/elektron-qaime-faktura",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": null
+      },
+      {
+        "url": "https://www.taxes.gov.az/en",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": null
+      },
+      {
+        "url": "https://www.vatupdate.com/2026/07/26/azerbaijan-e-invoicing-e-reporting-country-booklet/",
+        "tier": 3,
+        "source_date": null,
+        "checked_at": null
+      },
+      {
+        "url": "https://www.vatupdate.com/2025/05/17/e-invoicing-in-azerbaijan/",
+        "tier": 3,
+        "source_date": null,
+        "checked_at": null
+      },
+      {
+        "url": "https://get-flowie.com/e-invoicing/azerbaijan",
         "tier": 3,
         "source_date": null,
         "checked_at": null
@@ -2264,17 +2264,17 @@
     "format": "EN 16931; Peppol BIS Billing 3.0",
     "model": "Peppol interoperability (Mercurius)",
     "source_url": "https://efacture.belgium.be/fr/a-propos/obligation",
-    "source_checked_at": "2026-12-02",
+    "source_checked_at": "2026-12-24",
     "trust_label": "Reported",
     "sources": [
       {
         "url": "https://efacture.belgium.be/fr/a-propos/obligation",
         "tier": 3,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-24"
       }
     ],
-    "verified_at": "2026-12-02"
+    "verified_at": "2026-12-25"
   },
   {
     "country": "belgium",
@@ -2292,17 +2292,17 @@
     "format": "EN compliant e-invoice; Peppol BIS Billing 3.0",
     "model": "Peppol interoperability (Mercurius supported)",
     "source_url": "https://efacture.belgium.be/fr/a-propos/obligation",
-    "source_checked_at": "2026-12-02",
+    "source_checked_at": "2026-12-24",
     "trust_label": "Reported",
     "sources": [
       {
         "url": "https://efacture.belgium.be/fr/a-propos/obligation",
         "tier": 3,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-24"
       }
     ],
-    "verified_at": "2026-12-02"
+    "verified_at": "2026-12-25"
   },
   {
     "country": "belgium",
@@ -2320,17 +2320,17 @@
     "format": "Peppol BIS / EN 16931 structured e-invoice",
     "model": "Peppol four corner (decentralised)",
     "source_url": "https://efacture.belgium.be/fr/a-propos/obligation",
-    "source_checked_at": "2026-12-02",
+    "source_checked_at": "2026-12-24",
     "trust_label": "Reported",
     "sources": [
       {
         "url": "https://efacture.belgium.be/fr/a-propos/obligation",
         "tier": 3,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-24"
       }
     ],
-    "verified_at": "2026-12-02"
+    "verified_at": "2026-12-25"
   },
   {
     "country": "belgium",
@@ -2340,25 +2340,25 @@
     "requirement": "ereporting",
     "segment": "Planned domestic invoice-data reporting (Peppol 5-corner CTC)",
     "jurisdiction_code": null,
-    "status": "proposed",
+    "status": "announced",
     "effective_date": "2028-01-01",
-    "date_precision": "month",
-    "date_label": "January 2028",
-    "legal_basis": null,
+    "date_precision": "day",
+    "date_label": "1 January 2028",
+    "legal_basis": "Law of 10 December 2026 (Moniteur belge 21 December 2026, 2026/009271)",
     "format": null,
     "model": "Peppol 5-corner CTC",
-    "source_url": "https://efacture.belgium.be/fr/a-propos/obligation",
-    "source_checked_at": "2026-12-02",
-    "trust_label": "Reported",
+    "source_url": "https://www.ejustice.just.fgov.be/cgi/article_body.pl?language=fr&caller=summary&pub_date=2026-12-21&numac=2026009271",
+    "source_checked_at": "2026-12-24",
+    "trust_label": "Official",
     "sources": [
       {
-        "url": "https://efacture.belgium.be/fr/a-propos/obligation",
-        "tier": 3,
+        "url": "https://www.ejustice.just.fgov.be/cgi/article_body.pl?language=fr&caller=summary&pub_date=2026-12-21&numac=2026009271",
+        "tier": 1,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-24"
       }
     ],
-    "verified_at": "2026-12-02"
+    "verified_at": "2026-12-25"
   },
   {
     "country": "belgium",
@@ -2376,17 +2376,17 @@
     "format": null,
     "model": null,
     "source_url": "https://efacture.belgium.be/fr/a-propos/obligation",
-    "source_checked_at": "2026-12-02",
+    "source_checked_at": "2026-12-24",
     "trust_label": "Reported",
     "sources": [
       {
         "url": "https://efacture.belgium.be/fr/a-propos/obligation",
         "tier": 3,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-24"
       }
     ],
-    "verified_at": "2026-12-02"
+    "verified_at": "2026-12-25"
   },
   {
     "country": "belize",
@@ -2726,10 +2726,10 @@
   {
     "country": "bosnia-and-herzegovina",
     "alpha2": "BA",
-    "flow": "b2g",
+    "flow": "b2b",
     "direction": "issue",
     "requirement": "einvoicing",
-    "segment": "FBiH fiscalization taxpayers issuing to public authorities and local government bodies",
+    "segment": "FBiH fiscalization taxpayers (companies, entrepreneurs, foreign units, public bodies; limited exemptions)",
     "jurisdiction_code": "BA-BIH",
     "status": "announced",
     "effective_date": "2027-08-31",
@@ -2805,10 +2805,10 @@
   {
     "country": "bosnia-and-herzegovina",
     "alpha2": "BA",
-    "flow": "b2b",
+    "flow": "b2g",
     "direction": "issue",
     "requirement": "einvoicing",
-    "segment": "FBiH fiscalization taxpayers (companies, entrepreneurs, foreign units, public bodies; limited exemptions)",
+    "segment": "FBiH fiscalization taxpayers issuing to public authorities and local government bodies",
     "jurisdiction_code": "BA-BIH",
     "status": "announced",
     "effective_date": "2027-08-31",
@@ -3254,17 +3254,17 @@
     "format": "EN 16931 (UBL 2.1 XML)",
     "model": "Post-audit (decentralised via CAIS EPP)",
     "source_url": "https://ec.europa.eu/digital-building-blocks/sites/spaces/DIGITAL/pages/467108878/eInvoicing+in+Bulgaria",
-    "source_checked_at": "2026-10-21",
+    "source_checked_at": "2026-12-24",
     "trust_label": "Official",
     "sources": [
       {
         "url": "https://ec.europa.eu/digital-building-blocks/sites/spaces/DIGITAL/pages/467108878/eInvoicing+in+Bulgaria",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-10-21"
+        "checked_at": "2026-12-24"
       }
     ],
-    "verified_at": "2026-10-21"
+    "verified_at": "2026-12-25"
   },
   {
     "country": "bulgaria",
@@ -3282,59 +3282,66 @@
     "format": "SAF-T BG (NRA technical specifications)",
     "model": "Periodic SAF-T reporting (post-audit)",
     "source_url": null,
-    "source_checked_at": null,
-    "trust_label": "Official",
+    "source_checked_at": "2026-12-24",
+    "trust_label": "unclassified",
+    "sources": [],
+    "verified_at": "2026-12-25"
+  },
+  {
+    "country": "bulgaria",
+    "alpha2": "BG",
+    "flow": "b2g",
+    "direction": "issue",
+    "requirement": "einvoicing",
+    "segment": "Supplies to state / municipal bodies — structured e-invoice",
+    "jurisdiction_code": null,
+    "status": "announced",
+    "effective_date": "2028-07-01",
+    "date_precision": "day",
+    "date_label": "1 July 2028",
+    "legal_basis": "VAT Act amendment, State Gazette No. 110 of 8 December 2026",
+    "format": "EN 16931 UBL 2.1 / CII",
+    "model": "CEF eDelivery AS4 / NRA portal + NRA data feed",
+    "source_url": "https://exlege.bg/darzhaven-vestnik/57/document/616",
+    "source_checked_at": "2026-12-24",
+    "trust_label": "Reported",
     "sources": [
       {
-        "url": "https://ec.europa.eu/digital-building-blocks/sites/spaces/DIGITAL/pages/467108878/eInvoicing+in+Bulgaria",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.banqup.com/resources/compliance-pulse/bulgaria",
+        "url": "https://exlege.bg/darzhaven-vestnik/57/document/616",
         "tier": 3,
         "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.comarch.com/trade-and-services/data-management/e-invoicing/e-invoicing-in-bulgaria/",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.basware.com/en/compliance-map/bulgaria",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://get-flowie.com/e-invoicing/bulgaria",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://dddinvoices.com/learn/e-invoicing-bulgaria",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.storecove.com/blog/en/guide-to-e-invoicing-in-bulgaria/",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://rtcsuite.com/bulgaria-introduces-saf-t-new-e-invoicing-and-reporting-mandate-for-tax-compliance/",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
+        "checked_at": "2026-12-24"
       }
     ],
-    "verified_at": "2026-07-20"
+    "verified_at": "2026-12-25"
+  },
+  {
+    "country": "bulgaria",
+    "alpha2": "BG",
+    "flow": "b2b",
+    "direction": "issue",
+    "requirement": "einvoicing",
+    "segment": "Established BG VAT-registered suppliers — domestic structured e-invoice",
+    "jurisdiction_code": null,
+    "status": "announced",
+    "effective_date": "2028-07-01",
+    "date_precision": "day",
+    "date_label": "1 July 2028",
+    "legal_basis": "VAT Act amendment, State Gazette No. 110 of 8 December 2026 (Chapter 11a)",
+    "format": "EN 16931 UBL 2.1 / CII",
+    "model": "CEF eDelivery AS4 / NRA portal + NRA data feed",
+    "source_url": "https://exlege.bg/darzhaven-vestnik/57/document/616",
+    "source_checked_at": "2026-12-24",
+    "trust_label": "Reported",
+    "sources": [
+      {
+        "url": "https://exlege.bg/darzhaven-vestnik/57/document/616",
+        "tier": 3,
+        "source_date": null,
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "verified_at": "2026-12-25"
   },
   {
     "country": "bulgaria",
@@ -3352,17 +3359,17 @@
     "format": "UBL 2.1 / Peppol BIS aligned with EN 16931 (consulted; not yet enacted)",
     "model": "Clearance model (proposed; not yet enacted)",
     "source_url": "https://ec.europa.eu/digital-building-blocks/sites/spaces/DIGITAL/pages/467108878/eInvoicing+in+Bulgaria",
-    "source_checked_at": "2026-10-21",
+    "source_checked_at": "2026-12-24",
     "trust_label": "Official",
     "sources": [
       {
         "url": "https://ec.europa.eu/digital-building-blocks/sites/spaces/DIGITAL/pages/467108878/eInvoicing+in+Bulgaria",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-10-21"
+        "checked_at": "2026-12-24"
       }
     ],
-    "verified_at": "2026-10-21"
+    "verified_at": "2026-12-25"
   },
   {
     "country": "bulgaria",
@@ -3380,64 +3387,15 @@
     "format": "Original format (electronic archiving permitted)",
     "model": null,
     "source_url": null,
-    "source_checked_at": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://ec.europa.eu/digital-building-blocks/sites/spaces/DIGITAL/pages/467108878/eInvoicing+in+Bulgaria",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.banqup.com/resources/compliance-pulse/bulgaria",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.comarch.com/trade-and-services/data-management/e-invoicing/e-invoicing-in-bulgaria/",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.basware.com/en/compliance-map/bulgaria",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://get-flowie.com/e-invoicing/bulgaria",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://dddinvoices.com/learn/e-invoicing-bulgaria",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.storecove.com/blog/en/guide-to-e-invoicing-in-bulgaria/",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://rtcsuite.com/bulgaria-introduces-saf-t-new-e-invoicing-and-reporting-mandate-for-tax-compliance/",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      }
-    ],
-    "verified_at": "2026-07-20"
+    "source_checked_at": "2026-12-24",
+    "trust_label": "unclassified",
+    "sources": [],
+    "verified_at": "2026-12-25"
   },
   {
     "country": "burkina-faso",
     "alpha2": "BF",
-    "flow": "b2c",
+    "flow": "b2b",
     "direction": "issue",
     "requirement": "einvoicing",
     "segment": "Domestic RNI taxpayers with annual turnover excluding tax of at least XOF 50 million",
@@ -3501,7 +3459,7 @@
   {
     "country": "burkina-faso",
     "alpha2": "BF",
-    "flow": "b2b",
+    "flow": "b2c",
     "direction": "issue",
     "requirement": "einvoicing",
     "segment": "Domestic RNI taxpayers with annual turnover excluding tax of at least XOF 50 million",
@@ -3915,7 +3873,7 @@
   {
     "country": "cameroon",
     "alpha2": "CM",
-    "flow": "b2b",
+    "flow": "b2c",
     "direction": "issue",
     "requirement": "einvoicing",
     "segment": "all taxable persons",
@@ -3931,12 +3889,6 @@
     "source_checked_at": null,
     "trust_label": "Official",
     "sources": [
-      {
-        "url": "https://vatabout.com/cameroon-2026-mandatory-e-invoicing-reform",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
       {
         "url": "https://www.impots.cm/en/node/88",
         "tier": 1,
@@ -3957,6 +3909,12 @@
       },
       {
         "url": "https://www.vatupdate.com/2026/03/11/cameroon-announces-plans-to-implement-obligatory-real-time-e-invoicing/",
+        "tier": 3,
+        "source_date": null,
+        "checked_at": null
+      },
+      {
+        "url": "https://vatabout.com/cameroon-2026-mandatory-e-invoicing-reform",
         "tier": 3,
         "source_date": null,
         "checked_at": null
@@ -4043,7 +4001,7 @@
   {
     "country": "cameroon",
     "alpha2": "CM",
-    "flow": "b2c",
+    "flow": "b2b",
     "direction": "issue",
     "requirement": "einvoicing",
     "segment": "all taxable persons",
@@ -4059,6 +4017,12 @@
     "source_checked_at": null,
     "trust_label": "Official",
     "sources": [
+      {
+        "url": "https://vatabout.com/cameroon-2026-mandatory-e-invoicing-reform",
+        "tier": 3,
+        "source_date": null,
+        "checked_at": null
+      },
       {
         "url": "https://www.impots.cm/en/node/88",
         "tier": 1,
@@ -4079,12 +4043,6 @@
       },
       {
         "url": "https://www.vatupdate.com/2026/03/11/cameroon-announces-plans-to-implement-obligatory-real-time-e-invoicing/",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://vatabout.com/cameroon-2026-mandatory-e-invoicing-reform",
         "tier": 3,
         "source_date": null,
         "checked_at": null
@@ -5150,34 +5108,6 @@
   {
     "country": "ivory-coast",
     "alpha2": "CI",
-    "flow": "b2b",
-    "direction": "issue",
-    "requirement": "einvoicing",
-    "segment": "all VAT registered taxpayers",
-    "jurisdiction_code": null,
-    "status": "live",
-    "effective_date": "2025-09-01",
-    "date_precision": "day",
-    "date_label": "1 September 2025, phased by tax regime during 2025",
-    "legal_basis": "Annexe fiscale 2025; Arrêté n°0337 of 9 May 2025",
-    "format": "National FNE XML",
-    "model": "Clearance",
-    "source_url": "https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf",
-    "source_checked_at": "2026-10-21",
-    "trust_label": "Reported",
-    "sources": [
-      {
-        "url": "https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": "2026-10-21"
-      }
-    ],
-    "verified_at": "2026-10-21"
-  },
-  {
-    "country": "ivory-coast",
-    "alpha2": "CI",
     "flow": "b2g",
     "direction": "issue",
     "requirement": "einvoicing",
@@ -5246,88 +5176,32 @@
     "verified_at": "2026-08-30"
   },
   {
-    "country": "croatia",
-    "alpha2": "HR",
-    "flow": "b2c",
+    "country": "ivory-coast",
+    "alpha2": "CI",
+    "flow": "b2b",
     "direction": "issue",
-    "requirement": "ereporting",
-    "segment": "Obligors of fiscalisation of invoices in final consumption under the Fiscalization Act",
-    "jurisdiction_code": null,
-    "status": "live",
-    "effective_date": "2026-01-01",
-    "date_precision": "day",
-    "date_label": null,
-    "legal_basis": "Zakon o fiskalizaciji (NN 89/25); Pravilnik o fiskalizaciji računa u krajnjoj potrošnji (NN 153/25)",
-    "format": null,
-    "model": "Real-time B2C fiscalisation (JIR path under the ordinance)",
-    "source_url": "https://www.porezna.gov.hr/hr/e-racun",
-    "source_checked_at": "2026-12-02",
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://www.porezna.gov.hr/hr/e-racun",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-02"
-      }
-    ],
-    "verified_at": "2026-12-02"
-  },
-  {
-    "country": "croatia",
-    "alpha2": "HR",
-    "flow": "b2b",
-    "direction": "receive",
     "requirement": "einvoicing",
-    "segment": "Non-VAT taxpayers in scope (income tax on self-employment or corporate profit tax; Croatia establishment or residence)",
+    "segment": "all VAT registered taxpayers",
     "jurisdiction_code": null,
     "status": "live",
-    "effective_date": "2026-01-01",
+    "effective_date": "2025-09-01",
     "date_precision": "day",
-    "date_label": null,
-    "legal_basis": "Zakon o fiskalizaciji (NN 89/25)",
-    "format": "eRačun (structured)",
-    "model": "Access-point exchange",
-    "source_url": "https://www.porezna.gov.hr/hr/e-racun",
-    "source_checked_at": "2026-12-02",
-    "trust_label": "Official",
+    "date_label": "1 September 2025, phased by tax regime during 2025",
+    "legal_basis": "Annexe fiscale 2025; Arrêté n°0337 of 9 May 2025",
+    "format": "National FNE XML",
+    "model": "Clearance",
+    "source_url": "https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf",
+    "source_checked_at": "2026-10-21",
+    "trust_label": "Reported",
     "sources": [
       {
-        "url": "https://www.porezna.gov.hr/hr/e-racun",
-        "tier": 1,
+        "url": "https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf",
+        "tier": 3,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-10-21"
       }
     ],
-    "verified_at": "2026-12-02"
-  },
-  {
-    "country": "croatia",
-    "alpha2": "HR",
-    "flow": "b2b",
-    "direction": "both",
-    "requirement": "ereporting",
-    "segment": "eRačun issuers and recipients for covered domestic invoices",
-    "jurisdiction_code": null,
-    "status": "live",
-    "effective_date": "2026-01-01",
-    "date_precision": "day",
-    "date_label": null,
-    "legal_basis": "Zakon o fiskalizaciji (NN 89/25), Art. 48 and related FAQ",
-    "format": null,
-    "model": "Dual-sided fiscalisation messages to Porezna uprava",
-    "source_url": "https://www.porezna.gov.hr/hr/e-racun",
-    "source_checked_at": "2026-12-02",
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://www.porezna.gov.hr/hr/e-racun",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-02"
-      }
-    ],
-    "verified_at": "2026-12-02"
+    "verified_at": "2026-10-21"
   },
   {
     "country": "croatia",
@@ -5372,6 +5246,90 @@
     "legal_basis": "Zakon o fiskalizaciji (NN 89/25)",
     "format": "eRačun (structured)",
     "model": "Access-point exchange",
+    "source_url": "https://www.porezna.gov.hr/hr/e-racun",
+    "source_checked_at": "2026-12-02",
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://www.porezna.gov.hr/hr/e-racun",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-02"
+      }
+    ],
+    "verified_at": "2026-12-02"
+  },
+  {
+    "country": "croatia",
+    "alpha2": "HR",
+    "flow": "b2b",
+    "direction": "receive",
+    "requirement": "einvoicing",
+    "segment": "Non-VAT taxpayers in scope (income tax on self-employment or corporate profit tax; Croatia establishment or residence)",
+    "jurisdiction_code": null,
+    "status": "live",
+    "effective_date": "2026-01-01",
+    "date_precision": "day",
+    "date_label": null,
+    "legal_basis": "Zakon o fiskalizaciji (NN 89/25)",
+    "format": "eRačun (structured)",
+    "model": "Access-point exchange",
+    "source_url": "https://www.porezna.gov.hr/hr/e-racun",
+    "source_checked_at": "2026-12-02",
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://www.porezna.gov.hr/hr/e-racun",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-02"
+      }
+    ],
+    "verified_at": "2026-12-02"
+  },
+  {
+    "country": "croatia",
+    "alpha2": "HR",
+    "flow": "b2c",
+    "direction": "issue",
+    "requirement": "ereporting",
+    "segment": "Obligors of fiscalisation of invoices in final consumption under the Fiscalization Act",
+    "jurisdiction_code": null,
+    "status": "live",
+    "effective_date": "2026-01-01",
+    "date_precision": "day",
+    "date_label": null,
+    "legal_basis": "Zakon o fiskalizaciji (NN 89/25); Pravilnik o fiskalizaciji računa u krajnjoj potrošnji (NN 153/25)",
+    "format": null,
+    "model": "Real-time B2C fiscalisation (JIR path under the ordinance)",
+    "source_url": "https://www.porezna.gov.hr/hr/e-racun",
+    "source_checked_at": "2026-12-02",
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://www.porezna.gov.hr/hr/e-racun",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-02"
+      }
+    ],
+    "verified_at": "2026-12-02"
+  },
+  {
+    "country": "croatia",
+    "alpha2": "HR",
+    "flow": "b2b",
+    "direction": "both",
+    "requirement": "ereporting",
+    "segment": "eRačun issuers and recipients for covered domestic invoices",
+    "jurisdiction_code": null,
+    "status": "live",
+    "effective_date": "2026-01-01",
+    "date_precision": "day",
+    "date_label": null,
+    "legal_basis": "Zakon o fiskalizaciji (NN 89/25), Art. 48 and related FAQ",
+    "format": null,
+    "model": "Dual-sided fiscalisation messages to Porezna uprava",
     "source_url": "https://www.porezna.gov.hr/hr/e-racun",
     "source_checked_at": "2026-12-02",
     "trust_label": "Official",
@@ -5823,15 +5781,15 @@
   {
     "country": "ecuador",
     "alpha2": "EC",
-    "flow": "b2g",
+    "flow": "b2c",
     "direction": "issue",
     "requirement": "einvoicing",
-    "segment": "Issuers of sales receipts, including transactions with the State",
+    "segment": "Issuers obliged to issue sales receipts to consumers; RIMPE Popular Business excepted",
     "jurisdiction_code": null,
     "status": "live",
     "effective_date": "2022-11-29",
     "date_precision": "day",
-    "date_label": "Universal 29 November 2022 (State deals of USD 1,000+ already electronic from 2021)",
+    "date_label": "Universal 29 November 2022",
     "legal_basis": "Resolución NAC-DGERCGC22-00000024",
     "format": "SRI XML",
     "model": "Clearance",
@@ -5879,15 +5837,15 @@
   {
     "country": "ecuador",
     "alpha2": "EC",
-    "flow": "b2c",
+    "flow": "b2g",
     "direction": "issue",
     "requirement": "einvoicing",
-    "segment": "Issuers obliged to issue sales receipts to consumers; RIMPE Popular Business excepted",
+    "segment": "Issuers of sales receipts, including transactions with the State",
     "jurisdiction_code": null,
     "status": "live",
     "effective_date": "2022-11-29",
     "date_precision": "day",
-    "date_label": "Universal 29 November 2022",
+    "date_label": "Universal 29 November 2022 (State deals of USD 1,000+ already electronic from 2021)",
     "legal_basis": "Resolución NAC-DGERCGC22-00000024",
     "format": "SRI XML",
     "model": "Clearance",
@@ -6047,27 +6005,6 @@
   {
     "country": "el-salvador",
     "alpha2": "SV",
-    "flow": "b2b",
-    "direction": "issue",
-    "requirement": "einvoicing",
-    "segment": "all VAT-registered persons (waves: large taxpayers first)",
-    "jurisdiction_code": null,
-    "status": "live",
-    "effective_date": "2023-07-01",
-    "date_precision": "day",
-    "date_label": "waves from 1 July 2023 (large taxpayers first); full rollout across groups 2024 to 2025",
-    "legal_basis": "Legislative Decree No. 487 of 30 August 2022; DTE Compliance Regulation v1.1 (June 2024)",
-    "format": "JSON, JWS signed",
-    "model": "Clearance (Reception Seal; prior or deferred transmission)",
-    "source_url": null,
-    "source_checked_at": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "verified_at": "2026-09-24"
-  },
-  {
-    "country": "el-salvador",
-    "alpha2": "SV",
     "flow": "b2g",
     "direction": "issue",
     "requirement": "einvoicing",
@@ -6080,6 +6017,27 @@
     "legal_basis": "Legislative Decree No. 487 of 30 August 2022; DTE Compliance Regulation v1.1 (June 2024)",
     "format": "JSON, JWS signed",
     "model": "Clearance (Reception Seal); no separate B2G channel",
+    "source_url": null,
+    "source_checked_at": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "verified_at": "2026-09-24"
+  },
+  {
+    "country": "el-salvador",
+    "alpha2": "SV",
+    "flow": "b2b",
+    "direction": "issue",
+    "requirement": "einvoicing",
+    "segment": "all VAT-registered persons (waves: large taxpayers first)",
+    "jurisdiction_code": null,
+    "status": "live",
+    "effective_date": "2023-07-01",
+    "date_precision": "day",
+    "date_label": "waves from 1 July 2023 (large taxpayers first); full rollout across groups 2024 to 2025",
+    "legal_basis": "Legislative Decree No. 487 of 30 August 2022; DTE Compliance Regulation v1.1 (June 2024)",
+    "format": "JSON, JWS signed",
+    "model": "Clearance (Reception Seal; prior or deferred transmission)",
     "source_url": null,
     "source_checked_at": null,
     "trust_label": "unclassified",
@@ -6256,10 +6214,10 @@
   {
     "country": "eswatini",
     "alpha2": "SZ",
-    "flow": "b2c",
+    "flow": "b2b",
     "direction": "issue",
     "requirement": "einvoicing",
-    "segment": "Phased: wholesale and retail POS first, then other taxpayers directed to issue fiscal receipts through accredited EFDs",
+    "segment": "Phased: wholesale and retail first, then other taxable persons required to submit VAT returns as directed by ERS",
     "jurisdiction_code": null,
     "status": "phasing",
     "effective_date": "2026-07-15",
@@ -6277,10 +6235,10 @@
   {
     "country": "eswatini",
     "alpha2": "SZ",
-    "flow": "b2b",
+    "flow": "b2c",
     "direction": "issue",
     "requirement": "einvoicing",
-    "segment": "Phased: wholesale and retail first, then other taxable persons required to submit VAT returns as directed by ERS",
+    "segment": "Phased: wholesale and retail POS first, then other taxpayers directed to issue fiscal receipts through accredited EFDs",
     "jurisdiction_code": null,
     "status": "phasing",
     "effective_date": "2026-07-15",
@@ -6590,34 +6548,6 @@
     "alpha2": "FI",
     "flow": "b2b",
     "direction": "both",
-    "requirement": "ereporting",
-    "segment": "cross border intra EU B2B digital reporting under EU ViDA",
-    "jurisdiction_code": null,
-    "status": "announced",
-    "effective_date": "2030-07-01",
-    "date_precision": "day",
-    "date_label": null,
-    "legal_basis": "EU VAT in the Digital Age (ViDA)",
-    "format": null,
-    "model": null,
-    "source_url": "https://www.vero.fi/en/businesses-and-corporations/taxes-and-charges/vat/vat-in-the-digital-age/",
-    "source_checked_at": "2026-12-02",
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://www.vero.fi/en/businesses-and-corporations/taxes-and-charges/vat/vat-in-the-digital-age/",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-02"
-      }
-    ],
-    "verified_at": "2026-12-02"
-  },
-  {
-    "country": "finland",
-    "alpha2": "FI",
-    "flow": "b2b",
-    "direction": "both",
     "requirement": "einvoicing",
     "segment": "intra EU B2B supplies under EU ViDA; Cross-border",
     "jurisdiction_code": null,
@@ -6642,54 +6572,26 @@
     "verified_at": "2026-12-02"
   },
   {
-    "country": "france",
-    "alpha2": "FR",
+    "country": "finland",
+    "alpha2": "FI",
     "flow": "b2b",
-    "direction": "issue",
-    "requirement": "einvoicing",
-    "segment": "Large companies and intermediate sized enterprises (ETI / mid tier)",
+    "direction": "both",
+    "requirement": "ereporting",
+    "segment": "cross border intra EU B2B digital reporting under EU ViDA",
     "jurisdiction_code": null,
-    "status": "live",
-    "effective_date": "2026-09-01",
+    "status": "announced",
+    "effective_date": "2030-07-01",
     "date_precision": "day",
-    "date_label": "1 September 2026",
-    "legal_basis": "Article 91 of law n°2023-1322 of 29 December 2023; Decree n°2022-1199; Decree n°2024-266 of 25 March 2024",
-    "format": "UBL, CII, or hybrid (Factur-X)",
-    "model": "5-corner CTC via Plateformes Agréées (PAs) + PPF",
-    "source_url": "https://bofip.impots.gouv.fr/bofip/13718-PGP.html",
+    "date_label": null,
+    "legal_basis": "EU VAT in the Digital Age (ViDA)",
+    "format": null,
+    "model": null,
+    "source_url": "https://www.vero.fi/en/businesses-and-corporations/taxes-and-charges/vat/vat-in-the-digital-age/",
     "source_checked_at": "2026-12-02",
     "trust_label": "Official",
     "sources": [
       {
-        "url": "https://bofip.impots.gouv.fr/bofip/13718-PGP.html",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-02"
-      }
-    ],
-    "verified_at": "2026-12-02"
-  },
-  {
-    "country": "france",
-    "alpha2": "FR",
-    "flow": "b2b",
-    "direction": "receive",
-    "requirement": "einvoicing",
-    "segment": "All companies established in France and subject to VAT, including the VAT exemption scheme",
-    "jurisdiction_code": null,
-    "status": "live",
-    "effective_date": "2026-09-01",
-    "date_precision": "day",
-    "date_label": "1 September 2026",
-    "legal_basis": "Article 91 of law n°2023-1322 of 29 December 2023; Decree n°2022-1199; Decree n°2024-266 of 25 March 2024",
-    "format": "UBL, CII, or hybrid (Factur-X)",
-    "model": "5-corner CTC via Plateformes Agréées (PAs) + PPF",
-    "source_url": "https://bofip.impots.gouv.fr/bofip/13718-PGP.html",
-    "source_checked_at": "2026-12-02",
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://bofip.impots.gouv.fr/bofip/13718-PGP.html",
+        "url": "https://www.vero.fi/en/businesses-and-corporations/taxes-and-charges/vat/vat-in-the-digital-age/",
         "tier": 1,
         "source_date": null,
         "checked_at": "2026-12-02"
@@ -6759,6 +6661,62 @@
     "flow": "b2b",
     "direction": "issue",
     "requirement": "einvoicing",
+    "segment": "Large companies and intermediate sized enterprises (ETI / mid tier)",
+    "jurisdiction_code": null,
+    "status": "live",
+    "effective_date": "2026-09-01",
+    "date_precision": "day",
+    "date_label": "1 September 2026",
+    "legal_basis": "Article 91 of law n°2023-1322 of 29 December 2023; Decree n°2022-1199; Decree n°2024-266 of 25 March 2024",
+    "format": "UBL, CII, or hybrid (Factur-X)",
+    "model": "5-corner CTC via Plateformes Agréées (PAs) + PPF",
+    "source_url": "https://bofip.impots.gouv.fr/bofip/13718-PGP.html",
+    "source_checked_at": "2026-12-02",
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://bofip.impots.gouv.fr/bofip/13718-PGP.html",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-02"
+      }
+    ],
+    "verified_at": "2026-12-02"
+  },
+  {
+    "country": "france",
+    "alpha2": "FR",
+    "flow": "b2b",
+    "direction": "receive",
+    "requirement": "einvoicing",
+    "segment": "All companies established in France and subject to VAT, including the VAT exemption scheme",
+    "jurisdiction_code": null,
+    "status": "live",
+    "effective_date": "2026-09-01",
+    "date_precision": "day",
+    "date_label": "1 September 2026",
+    "legal_basis": "Article 91 of law n°2023-1322 of 29 December 2023; Decree n°2022-1199; Decree n°2024-266 of 25 March 2024",
+    "format": "UBL, CII, or hybrid (Factur-X)",
+    "model": "5-corner CTC via Plateformes Agréées (PAs) + PPF",
+    "source_url": "https://bofip.impots.gouv.fr/bofip/13718-PGP.html",
+    "source_checked_at": "2026-12-02",
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://bofip.impots.gouv.fr/bofip/13718-PGP.html",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-02"
+      }
+    ],
+    "verified_at": "2026-12-02"
+  },
+  {
+    "country": "france",
+    "alpha2": "FR",
+    "flow": "b2b",
+    "direction": "issue",
+    "requirement": "einvoicing",
     "segment": "SMEs and micro enterprises, including freelance entrepreneurs",
     "jurisdiction_code": null,
     "status": "phasing",
@@ -6785,9 +6743,9 @@
     "country": "france",
     "alpha2": "FR",
     "flow": "b2g",
-    "direction": "receive",
+    "direction": "issue",
     "requirement": "einvoicing",
-    "segment": "Central, regional and local authorities",
+    "segment": "Economic operators, suppliers of public bodies",
     "jurisdiction_code": null,
     "status": "live",
     "effective_date": null,
@@ -6813,9 +6771,9 @@
     "country": "france",
     "alpha2": "FR",
     "flow": "b2g",
-    "direction": "issue",
+    "direction": "receive",
     "requirement": "einvoicing",
-    "segment": "Economic operators, suppliers of public bodies",
+    "segment": "Central, regional and local authorities",
     "jurisdiction_code": null,
     "status": "live",
     "effective_date": null,
@@ -6987,30 +6945,18 @@
     "legal_basis": null,
     "format": "National",
     "model": "Government portal",
-    "source_url": null,
-    "source_checked_at": null,
+    "source_url": "https://eservices.rs.ge/",
+    "source_checked_at": "2026-12-24",
     "trust_label": "Reported",
     "sources": [
       {
-        "url": "https://www.iota-tax.org/news/georgia-revenue-service-s-initiative-to-encourage-tax-education-and-compliance",
+        "url": "https://eservices.rs.ge/",
         "tier": 3,
         "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.gegidze.com/post/rs-ge-in-english-how-to-navigate-georgia-s-georgian-only-tax-portal",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://payproglobal.com/saas-sales-tax/georgia/",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
+        "checked_at": "2026-12-24"
       }
     ],
-    "verified_at": "2026-09-15"
+    "verified_at": "2026-12-25"
   },
   {
     "country": "germany",
@@ -7371,17 +7317,17 @@
     "country": "greece",
     "alpha2": "GR",
     "flow": "b2b",
-    "direction": "receive",
+    "direction": "issue",
     "requirement": "einvoicing",
-    "segment": "Domestic recipients of in-scope supplies from mandated Greek issuers",
+    "segment": "Large enterprises with 2023 gross revenue above EUR 1 million",
     "jurisdiction_code": null,
     "status": "live",
     "effective_date": "2026-03-02",
     "date_precision": "day",
     "date_label": null,
-    "legal_basis": "Decision A.1044/2026 (as reported); A.1128/2025 framework",
-    "format": null,
-    "model": "Clearance via myDATA + MARK",
+    "legal_basis": "Article 239 of Law 5222/2025; Decision A.1128/2025; Decision A.1044/2026",
+    "format": "EN 16931 / myDATA XML",
+    "model": "Clearance (myDATA validation + MARK)",
     "source_url": "https://www.aade.gr/sites/default/files/2026-09/dt_30.09.2026.pdf",
     "source_checked_at": "2026-12-02",
     "trust_label": "Official",
@@ -7399,17 +7345,17 @@
     "country": "greece",
     "alpha2": "GR",
     "flow": "b2b",
-    "direction": "issue",
+    "direction": "receive",
     "requirement": "einvoicing",
-    "segment": "Large enterprises with 2023 gross revenue above EUR 1 million",
+    "segment": "Domestic recipients of in-scope supplies from mandated Greek issuers",
     "jurisdiction_code": null,
     "status": "live",
     "effective_date": "2026-03-02",
     "date_precision": "day",
     "date_label": null,
-    "legal_basis": "Article 239 of Law 5222/2025; Decision A.1128/2025; Decision A.1044/2026",
-    "format": "EN 16931 / myDATA XML",
-    "model": "Clearance (myDATA validation + MARK)",
+    "legal_basis": "Decision A.1044/2026 (as reported); A.1128/2025 framework",
+    "format": null,
+    "model": "Clearance via myDATA + MARK",
     "source_url": "https://www.aade.gr/sites/default/files/2026-09/dt_30.09.2026.pdf",
     "source_checked_at": "2026-12-02",
     "trust_label": "Official",
@@ -7741,7 +7687,7 @@
   {
     "country": "guatemala",
     "alpha2": "GT",
-    "flow": "b2b",
+    "flow": "b2c",
     "direction": "issue",
     "requirement": "einvoicing",
     "segment": "all taxpayers",
@@ -7805,7 +7751,7 @@
   {
     "country": "guatemala",
     "alpha2": "GT",
-    "flow": "b2c",
+    "flow": "b2b",
     "direction": "issue",
     "requirement": "einvoicing",
     "segment": "all taxpayers",
@@ -8111,7 +8057,7 @@
   {
     "country": "honduras",
     "alpha2": "HN",
-    "flow": "b2b",
+    "flow": "b2c",
     "direction": "issue",
     "requirement": "einvoicing",
     "segment": "authorised taxpayers (optional CAEE under the CAI billing regime)",
@@ -8179,7 +8125,7 @@
   {
     "country": "honduras",
     "alpha2": "HN",
-    "flow": "b2c",
+    "flow": "b2b",
     "direction": "issue",
     "requirement": "einvoicing",
     "segment": "authorised taxpayers (optional CAEE under the CAI billing regime)",
@@ -8389,27 +8335,6 @@
     "country": "iceland",
     "alpha2": "IS",
     "flow": "b2g",
-    "direction": "receive",
-    "requirement": "einvoicing",
-    "segment": "All public contracting authorities (central government, regional, and local bodies)",
-    "jurisdiction_code": null,
-    "status": "live",
-    "effective_date": "2020-01-01",
-    "date_precision": "day",
-    "date_label": null,
-    "legal_basis": "Reglugerð nr. 44/2019 transposing Directive 2014/55/EU (EEA Agreement)",
-    "format": "Peppol BIS Billing 3.0 / UBL 2.1 (TS-236 CIUS, EN 16931)",
-    "model": "Interoperability / Peppol four-corner (post-audit)",
-    "source_url": null,
-    "source_checked_at": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "verified_at": "2026-08-18"
-  },
-  {
-    "country": "iceland",
-    "alpha2": "IS",
-    "flow": "b2g",
     "direction": "issue",
     "requirement": "einvoicing",
     "segment": "All suppliers issuing invoices to public contracting authorities",
@@ -8437,18 +8362,18 @@
   {
     "country": "iceland",
     "alpha2": "IS",
-    "flow": "b2b",
-    "direction": "both",
+    "flow": "b2g",
+    "direction": "receive",
     "requirement": "einvoicing",
-    "segment": "All private-sector businesses",
+    "segment": "All public contracting authorities (central government, regional, and local bodies)",
     "jurisdiction_code": null,
-    "status": "voluntary",
-    "effective_date": null,
-    "date_precision": "tbc",
-    "date_label": "No mandate announced",
-    "legal_basis": null,
-    "format": "Peppol BIS Billing 3.0 or format agreed between parties",
-    "model": "Post-audit; buyer consent required",
+    "status": "live",
+    "effective_date": "2020-01-01",
+    "date_precision": "day",
+    "date_label": null,
+    "legal_basis": "Reglugerð nr. 44/2019 transposing Directive 2014/55/EU (EEA Agreement)",
+    "format": "Peppol BIS Billing 3.0 / UBL 2.1 (TS-236 CIUS, EN 16931)",
+    "model": "Interoperability / Peppol four-corner (post-audit)",
     "source_url": null,
     "source_checked_at": null,
     "trust_label": "unclassified",
@@ -8484,18 +8409,39 @@
     "verified_at": "2026-08-18"
   },
   {
+    "country": "iceland",
+    "alpha2": "IS",
+    "flow": "b2b",
+    "direction": "both",
+    "requirement": "einvoicing",
+    "segment": "All private-sector businesses",
+    "jurisdiction_code": null,
+    "status": "voluntary",
+    "effective_date": null,
+    "date_precision": "tbc",
+    "date_label": "No mandate announced",
+    "legal_basis": null,
+    "format": "Peppol BIS Billing 3.0 or format agreed between parties",
+    "model": "Post-audit; buyer consent required",
+    "source_url": null,
+    "source_checked_at": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "verified_at": "2026-08-18"
+  },
+  {
     "country": "india",
     "alpha2": "IN",
-    "flow": "b2b",
+    "flow": "b2g",
     "direction": "issue",
     "requirement": "einvoicing",
-    "segment": "GST-registered suppliers with AATO above ₹5 crore in any FY from 2017-18 (regular taxpayers and SEZ developers; listed sectors exempt)",
+    "segment": "Same notified suppliers as B2B (AATO above ₹5 crore; listed exemptions)",
     "jurisdiction_code": null,
     "status": "live",
     "effective_date": "2023-08-01",
     "date_precision": "day",
-    "date_label": "Current ₹5 crore threshold from 1 August 2023; first B2B phase 1 October 2020 for ₹500 crore+",
-    "legal_basis": "CGST Rule 48; Notification 10/2023 Central Tax (and prior phase notifications 61/2020 onwards)",
+    "date_label": "Same IRP mandate and ₹5 crore threshold as B2B from 1 August 2023",
+    "legal_basis": "CGST Rule 48; Notification 10/2023 Central Tax",
     "format": "JSON (IRP)",
     "model": "Clearance (IRP)",
     "source_url": "https://tutorial.gst.gov.in/einvoice/files/Notification_No._04_2026.pdf",
@@ -8514,16 +8460,16 @@
   {
     "country": "india",
     "alpha2": "IN",
-    "flow": "b2g",
+    "flow": "b2b",
     "direction": "issue",
     "requirement": "einvoicing",
-    "segment": "Same notified suppliers as B2B (AATO above ₹5 crore; listed exemptions)",
+    "segment": "GST-registered suppliers with AATO above ₹5 crore in any FY from 2017-18 (regular taxpayers and SEZ developers; listed sectors exempt)",
     "jurisdiction_code": null,
     "status": "live",
     "effective_date": "2023-08-01",
     "date_precision": "day",
-    "date_label": "Same IRP mandate and ₹5 crore threshold as B2B from 1 August 2023",
-    "legal_basis": "CGST Rule 48; Notification 10/2023 Central Tax",
+    "date_label": "Current ₹5 crore threshold from 1 August 2023; first B2B phase 1 October 2020 for ₹500 crore+",
+    "legal_basis": "CGST Rule 48; Notification 10/2023 Central Tax (and prior phase notifications 61/2020 onwards)",
     "format": "JSON (IRP)",
     "model": "Clearance (IRP)",
     "source_url": "https://tutorial.gst.gov.in/einvoice/files/Notification_No._04_2026.pdf",
@@ -9018,7 +8964,7 @@
   {
     "country": "jordan",
     "alpha2": "JO",
-    "flow": "b2g",
+    "flow": "b2b",
     "direction": "issue",
     "requirement": "einvoicing",
     "segment": "all VAT-registered / obligated taxpayers (subject to exclusions under the system and instructions)",
@@ -9060,7 +9006,7 @@
   {
     "country": "jordan",
     "alpha2": "JO",
-    "flow": "b2b",
+    "flow": "b2g",
     "direction": "issue",
     "requirement": "einvoicing",
     "segment": "all VAT-registered / obligated taxpayers (subject to exclusions under the system and instructions)",
@@ -9130,34 +9076,6 @@
   {
     "country": "kenya",
     "alpha2": "KE",
-    "flow": "b2c",
-    "direction": "issue",
-    "requirement": "einvoicing",
-    "segment": "all persons carrying on business, VAT registered or not",
-    "jurisdiction_code": null,
-    "status": "live",
-    "effective_date": "2023-09-01",
-    "date_precision": "day",
-    "date_label": null,
-    "legal_basis": "Finance Act 2023; Tax Procedures Act (as amended); VAT (Electronic Tax Invoice) Regulations, 2020",
-    "format": "Local XML",
-    "model": "Clearance",
-    "source_url": "https://www.kra.go.ke/business/etims-electronic-tax-invoice-management-system/learn-about-etims/reverse-invoicing",
-    "source_checked_at": "2026-12-02",
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://www.kra.go.ke/business/etims-electronic-tax-invoice-management-system/learn-about-etims/reverse-invoicing",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-02"
-      }
-    ],
-    "verified_at": "2026-12-02"
-  },
-  {
-    "country": "kenya",
-    "alpha2": "KE",
     "flow": "b2b",
     "direction": "issue",
     "requirement": "einvoicing",
@@ -9177,6 +9095,34 @@
       {
         "url": "https://new.kenyalaw.org/akn/ke/act/ln/2024/64/eng@2024-03-28",
         "tier": 3,
+        "source_date": null,
+        "checked_at": "2026-12-02"
+      }
+    ],
+    "verified_at": "2026-12-02"
+  },
+  {
+    "country": "kenya",
+    "alpha2": "KE",
+    "flow": "b2c",
+    "direction": "issue",
+    "requirement": "einvoicing",
+    "segment": "all persons carrying on business, VAT registered or not",
+    "jurisdiction_code": null,
+    "status": "live",
+    "effective_date": "2023-09-01",
+    "date_precision": "day",
+    "date_label": null,
+    "legal_basis": "Finance Act 2023; Tax Procedures Act (as amended); VAT (Electronic Tax Invoice) Regulations, 2020",
+    "format": "Local XML",
+    "model": "Clearance",
+    "source_url": "https://www.kra.go.ke/business/etims-electronic-tax-invoice-management-system/learn-about-etims/reverse-invoicing",
+    "source_checked_at": "2026-12-02",
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://www.kra.go.ke/business/etims-electronic-tax-invoice-management-system/learn-about-etims/reverse-invoicing",
+        "tier": 1,
         "source_date": null,
         "checked_at": "2026-12-02"
       }
@@ -9551,17 +9497,17 @@
     "country": "lithuania",
     "alpha2": "LT",
     "flow": "b2g",
-    "direction": "receive",
+    "direction": "issue",
     "requirement": "einvoicing",
-    "segment": "All central, regional and local public contracting authorities and entities",
+    "segment": "All suppliers (economic operators) to central, regional and local public contracting authorities and entities",
     "jurisdiction_code": null,
     "status": "live",
     "effective_date": "2017-07-01",
     "date_precision": "day",
     "date_label": null,
-    "legal_basis": "Law on Public Procurement (Lietuvos Respublikos Viešųjų pirkimų įstatymas), revised 2 May 2017, in force 1 July 2017; Law No. XIII-1491, 10 June 2019",
+    "legal_basis": "Law on Public Procurement (Lietuvos Respublikos Viešųjų pirkimų įstatymas), revised 2 May 2017, in force 1 July 2017; further amended by Law No. XIII-1491, 10 June 2019",
     "format": "Peppol BIS Billing 3.0 / UBL 2.1 / CII (EN 16931)",
-    "model": "Centralised platform (SABIS from 1 Jul 2024)",
+    "model": "Centralised platform (SABIS from 1 Jul 2024, replacing eSąskaita) + Peppol network",
     "source_url": "https://ec.europa.eu/digital-building-blocks/sites/spaces/einvoicingCFS/pages/956171293/2026+Lithuania+2026+eInvoicing+Country+Sheet",
     "source_checked_at": "2026-12-02",
     "trust_label": "Official",
@@ -9579,17 +9525,17 @@
     "country": "lithuania",
     "alpha2": "LT",
     "flow": "b2g",
-    "direction": "issue",
+    "direction": "receive",
     "requirement": "einvoicing",
-    "segment": "All suppliers (economic operators) to central, regional and local public contracting authorities and entities",
+    "segment": "All central, regional and local public contracting authorities and entities",
     "jurisdiction_code": null,
     "status": "live",
     "effective_date": "2017-07-01",
     "date_precision": "day",
     "date_label": null,
-    "legal_basis": "Law on Public Procurement (Lietuvos Respublikos Viešųjų pirkimų įstatymas), revised 2 May 2017, in force 1 July 2017; further amended by Law No. XIII-1491, 10 June 2019",
+    "legal_basis": "Law on Public Procurement (Lietuvos Respublikos Viešųjų pirkimų įstatymas), revised 2 May 2017, in force 1 July 2017; Law No. XIII-1491, 10 June 2019",
     "format": "Peppol BIS Billing 3.0 / UBL 2.1 / CII (EN 16931)",
-    "model": "Centralised platform (SABIS from 1 Jul 2024, replacing eSąskaita) + Peppol network",
+    "model": "Centralised platform (SABIS from 1 Jul 2024)",
     "source_url": "https://ec.europa.eu/digital-building-blocks/sites/spaces/einvoicingCFS/pages/956171293/2026+Lithuania+2026+eInvoicing+Country+Sheet",
     "source_checked_at": "2026-12-02",
     "trust_label": "Official",
@@ -9823,10 +9769,10 @@
   {
     "country": "madagascar",
     "alpha2": "MG",
-    "flow": "b2c",
+    "flow": "b2b",
     "direction": "both",
     "requirement": "einvoicing",
-    "segment": "All taxpayers required to issue regular invoices (same size based waves after platform implementation)",
+    "segment": "All taxpayers required to issue regular invoices (large within 6 months, medium within 1 year, small and micro within 2 years after platform implementation)",
     "jurisdiction_code": null,
     "status": "announced",
     "effective_date": null,
@@ -9865,10 +9811,10 @@
   {
     "country": "madagascar",
     "alpha2": "MG",
-    "flow": "b2b",
+    "flow": "b2c",
     "direction": "both",
     "requirement": "einvoicing",
-    "segment": "All taxpayers required to issue regular invoices (large within 6 months, medium within 1 year, small and micro within 2 years after platform implementation)",
+    "segment": "All taxpayers required to issue regular invoices (same size based waves after platform implementation)",
     "jurisdiction_code": null,
     "status": "announced",
     "effective_date": null,
@@ -9886,7 +9832,7 @@
   {
     "country": "malawi",
     "alpha2": "MW",
-    "flow": "b2b",
+    "flow": "b2c",
     "direction": "issue",
     "requirement": "einvoicing",
     "segment": "VAT-registered businesses targeted by MRA (approximately 9,000 operators)",
@@ -9907,7 +9853,7 @@
   {
     "country": "malawi",
     "alpha2": "MW",
-    "flow": "b2c",
+    "flow": "b2b",
     "direction": "issue",
     "requirement": "einvoicing",
     "segment": "VAT-registered businesses targeted by MRA (approximately 9,000 operators)",
@@ -9928,10 +9874,10 @@
   {
     "country": "malaysia",
     "alpha2": "MY",
-    "flow": "b2c",
+    "flow": "b2g",
     "direction": "issue",
     "requirement": "einvoicing",
-    "segment": "Same in-scope taxpayers as B2B; B2C may use consolidated e-invoices except where the buyer requests an individual invoice or the sale exceeds RM10,000",
+    "segment": "In-scope taxpayers issuing to government, same revenue waves as B2B",
     "jurisdiction_code": null,
     "status": "phasing",
     "effective_date": "2024-08-01",
@@ -9956,10 +9902,10 @@
   {
     "country": "malaysia",
     "alpha2": "MY",
-    "flow": "b2g",
+    "flow": "b2c",
     "direction": "issue",
     "requirement": "einvoicing",
-    "segment": "In-scope taxpayers issuing to government, same revenue waves as B2B",
+    "segment": "Same in-scope taxpayers as B2B; B2C may use consolidated e-invoices except where the buyer requests an individual invoice or the sale exceeds RM10,000",
     "jurisdiction_code": null,
     "status": "phasing",
     "effective_date": "2024-08-01",
@@ -10194,6 +10140,34 @@
   {
     "country": "mexico",
     "alpha2": "MX",
+    "flow": "b2c",
+    "direction": "issue",
+    "requirement": "einvoicing",
+    "segment": "all SAT-registered taxpayers, including supplies to the general public",
+    "jurisdiction_code": null,
+    "status": "live",
+    "effective_date": "2014-01-01",
+    "date_precision": "day",
+    "date_label": "Universal CFDI including B2C from 1 January 2014; CFDI 4.0 exclusive from 1 April 2023",
+    "legal_basis": "CFF Articles 29 and 29-A; Anexo 20; RMF",
+    "format": "CFDI 4.0 XML (Anexo 20)",
+    "model": "Clearance via PACs (CFDI)",
+    "source_url": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/normatividad_rmf_rgce2026.html",
+    "source_checked_at": "2026-12-02",
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/normatividad_rmf_rgce2026.html",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-02"
+      }
+    ],
+    "verified_at": "2026-12-02"
+  },
+  {
+    "country": "mexico",
+    "alpha2": "MX",
     "flow": "b2g",
     "direction": "issue",
     "requirement": "einvoicing",
@@ -10231,34 +10205,6 @@
     "effective_date": "2014-01-01",
     "date_precision": "day",
     "date_label": "Large taxpayers from 2011; all taxpayers from 1 January 2014; CFDI 4.0 exclusive from 1 April 2023",
-    "legal_basis": "CFF Articles 29 and 29-A; Anexo 20; RMF",
-    "format": "CFDI 4.0 XML (Anexo 20)",
-    "model": "Clearance via PACs (CFDI)",
-    "source_url": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/normatividad_rmf_rgce2026.html",
-    "source_checked_at": "2026-12-02",
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/normatividad_rmf_rgce2026.html",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-02"
-      }
-    ],
-    "verified_at": "2026-12-02"
-  },
-  {
-    "country": "mexico",
-    "alpha2": "MX",
-    "flow": "b2c",
-    "direction": "issue",
-    "requirement": "einvoicing",
-    "segment": "all SAT-registered taxpayers, including supplies to the general public",
-    "jurisdiction_code": null,
-    "status": "live",
-    "effective_date": "2014-01-01",
-    "date_precision": "day",
-    "date_label": "Universal CFDI including B2C from 1 January 2014; CFDI 4.0 exclusive from 1 April 2023",
     "legal_basis": "CFF Articles 29 and 29-A; Anexo 20; RMF",
     "format": "CFDI 4.0 XML (Anexo 20)",
     "model": "Clearance via PACs (CFDI)",
@@ -11031,7 +10977,7 @@
   {
     "country": "niger",
     "alpha2": "NE",
-    "flow": "b2b",
+    "flow": "b2g",
     "direction": "issue",
     "requirement": "einvoicing",
     "segment": "VAT registered taxpayers on the standard and simplified real regimes",
@@ -11052,7 +10998,7 @@
   {
     "country": "niger",
     "alpha2": "NE",
-    "flow": "b2g",
+    "flow": "b2b",
     "direction": "issue",
     "requirement": "einvoicing",
     "segment": "VAT registered taxpayers on the standard and simplified real regimes",
@@ -11073,7 +11019,7 @@
   {
     "country": "nigeria",
     "alpha2": "NG",
-    "flow": "b2b",
+    "flow": "b2g",
     "direction": "issue",
     "requirement": "einvoicing",
     "segment": "large taxpayers, annual turnover of NGN 5 billion and above",
@@ -11101,7 +11047,7 @@
   {
     "country": "nigeria",
     "alpha2": "NG",
-    "flow": "b2g",
+    "flow": "b2b",
     "direction": "issue",
     "requirement": "einvoicing",
     "segment": "large taxpayers, annual turnover of NGN 5 billion and above",
@@ -11185,6 +11131,34 @@
   {
     "country": "nigeria",
     "alpha2": "NG",
+    "flow": "b2g",
+    "direction": "issue",
+    "requirement": "einvoicing",
+    "segment": "medium taxpayers, annual turnover between NGN 1 billion and NGN 5 billion",
+    "jurisdiction_code": null,
+    "status": "phasing",
+    "effective_date": "2026-07-01",
+    "date_precision": "day",
+    "date_label": "Go live 1 July 2026; enforcement January to March 2027 (earlier expectation was 1 January 2026)",
+    "legal_basis": "Nigeria Tax Act 2025; Nigeria Tax Administration Act 2025",
+    "format": "Peppol BIS Billing 3.0 UBL (XML or JSON)",
+    "model": "CTC pre-clearance via NRS MBS/FIRSMBS",
+    "source_url": "https://einvoice.nrs.gov.ng/terms-of-service",
+    "source_checked_at": "2026-12-02",
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://einvoice.nrs.gov.ng/terms-of-service",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-02"
+      }
+    ],
+    "verified_at": "2026-12-02"
+  },
+  {
+    "country": "nigeria",
+    "alpha2": "NG",
     "flow": "b2c",
     "direction": "issue",
     "requirement": "ereporting",
@@ -11216,12 +11190,12 @@
     "flow": "b2g",
     "direction": "issue",
     "requirement": "einvoicing",
-    "segment": "medium taxpayers, annual turnover between NGN 1 billion and NGN 5 billion",
+    "segment": "emerging taxpayers, annual turnover below NGN 1 billion (VAT-registered)",
     "jurisdiction_code": null,
-    "status": "phasing",
-    "effective_date": "2026-07-01",
+    "status": "announced",
+    "effective_date": "2027-07-01",
     "date_precision": "day",
-    "date_label": "Go live 1 July 2026; enforcement January to March 2027 (earlier expectation was 1 January 2026)",
+    "date_label": "Go live 1 July 2027; enforcement January to March 2028",
     "legal_basis": "Nigeria Tax Act 2025; Nigeria Tax Administration Act 2025",
     "format": "Peppol BIS Billing 3.0 UBL (XML or JSON)",
     "model": "CTC pre-clearance via NRS MBS/FIRSMBS",
@@ -11278,34 +11252,6 @@
     "effective_date": "2027-07-01",
     "date_precision": "day",
     "date_label": "Go live 1 July 2027; enforcement January to March 2028 (earlier expectation was 1 January 2026 for small VAT-registered businesses)",
-    "legal_basis": "Nigeria Tax Act 2025; Nigeria Tax Administration Act 2025",
-    "format": "Peppol BIS Billing 3.0 UBL (XML or JSON)",
-    "model": "CTC pre-clearance via NRS MBS/FIRSMBS",
-    "source_url": "https://einvoice.nrs.gov.ng/terms-of-service",
-    "source_checked_at": "2026-12-02",
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://einvoice.nrs.gov.ng/terms-of-service",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-02"
-      }
-    ],
-    "verified_at": "2026-12-02"
-  },
-  {
-    "country": "nigeria",
-    "alpha2": "NG",
-    "flow": "b2g",
-    "direction": "issue",
-    "requirement": "einvoicing",
-    "segment": "emerging taxpayers, annual turnover below NGN 1 billion (VAT-registered)",
-    "jurisdiction_code": null,
-    "status": "announced",
-    "effective_date": "2027-07-01",
-    "date_precision": "day",
-    "date_label": "Go live 1 July 2027; enforcement January to March 2028",
     "legal_basis": "Nigeria Tax Act 2025; Nigeria Tax Administration Act 2025",
     "format": "Peppol BIS Billing 3.0 UBL (XML or JSON)",
     "model": "CTC pre-clearance via NRS MBS/FIRSMBS",
@@ -11709,34 +11655,6 @@
   {
     "country": "oman",
     "alpha2": "OM",
-    "flow": "b2b",
-    "direction": "issue",
-    "requirement": "einvoicing",
-    "segment": "VAT taxable persons; annual supplies above OMR 5 million",
-    "jurisdiction_code": null,
-    "status": "announced",
-    "effective_date": "2027-04-01",
-    "date_precision": "day",
-    "date_label": null,
-    "legal_basis": "Decision No. 189/2026 (amending VAT Executive Regulations / Decision No. 53/2021)",
-    "format": "XML (approved secure electronic format)",
-    "model": "5-corner via accredited service providers",
-    "source_url": "https://data.qanoon.om/ar/md/ta/2026-0189.pdf",
-    "source_checked_at": "2026-12-02",
-    "trust_label": "Reported",
-    "sources": [
-      {
-        "url": "https://data.qanoon.om/ar/md/ta/2026-0189.pdf",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": "2026-12-02"
-      }
-    ],
-    "verified_at": "2026-12-02"
-  },
-  {
-    "country": "oman",
-    "alpha2": "OM",
     "flow": "b2c",
     "direction": "issue",
     "requirement": "einvoicing",
@@ -11768,10 +11686,10 @@
     "flow": "b2b",
     "direction": "issue",
     "requirement": "einvoicing",
-    "segment": "VAT taxable persons; annual supplies of OMR 5 million or below",
+    "segment": "VAT taxable persons; annual supplies above OMR 5 million",
     "jurisdiction_code": null,
     "status": "announced",
-    "effective_date": "2027-10-01",
+    "effective_date": "2027-04-01",
     "date_precision": "day",
     "date_label": null,
     "legal_basis": "Decision No. 189/2026 (amending VAT Executive Regulations / Decision No. 53/2021)",
@@ -11805,6 +11723,34 @@
     "legal_basis": "Decision No. 189/2026, revised Article 143",
     "format": "XML (Peppol PINT OM)",
     "model": "5-corner (Peppol)",
+    "source_url": "https://data.qanoon.om/ar/md/ta/2026-0189.pdf",
+    "source_checked_at": "2026-12-02",
+    "trust_label": "Reported",
+    "sources": [
+      {
+        "url": "https://data.qanoon.om/ar/md/ta/2026-0189.pdf",
+        "tier": 3,
+        "source_date": null,
+        "checked_at": "2026-12-02"
+      }
+    ],
+    "verified_at": "2026-12-02"
+  },
+  {
+    "country": "oman",
+    "alpha2": "OM",
+    "flow": "b2b",
+    "direction": "issue",
+    "requirement": "einvoicing",
+    "segment": "VAT taxable persons; annual supplies of OMR 5 million or below",
+    "jurisdiction_code": null,
+    "status": "announced",
+    "effective_date": "2027-10-01",
+    "date_precision": "day",
+    "date_label": null,
+    "legal_basis": "Decision No. 189/2026 (amending VAT Executive Regulations / Decision No. 53/2021)",
+    "format": "XML (approved secure electronic format)",
+    "model": "5-corner via accredited service providers",
     "source_url": "https://data.qanoon.om/ar/md/ta/2026-0189.pdf",
     "source_checked_at": "2026-12-02",
     "trust_label": "Reported",
@@ -12492,44 +12438,10 @@
     "format": "EN 16931 (UBL 2.1 and CII); Peppol BIS Billing 3.0",
     "model": "PEF / OpenPeppol interoperability",
     "source_url": null,
-    "source_checked_at": null,
+    "source_checked_at": "2026-12-24",
     "trust_label": "unclassified",
     "sources": [],
-    "verified_at": "2026-09-26"
-  },
-  {
-    "country": "poland",
-    "alpha2": "PL",
-    "flow": "b2g",
-    "direction": "issue",
-    "requirement": "einvoicing",
-    "segment": "Suppliers to public authorities, on the same issuing date as their KSeF stage",
-    "jurisdiction_code": null,
-    "status": "live",
-    "effective_date": "2026-02-01",
-    "date_precision": "day",
-    "date_label": "1 February 2026, on the supplier KSeF stage",
-    "legal_basis": "Act of 9 November 2018; Ministry of Finance KSeF scope page, section KSeF and PEF",
-    "format": "FA(3) XML",
-    "model": "Centralised clearance (KSeF 2.0)",
-    "source_url": "https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/zakres-obowiazkowego-ksef/",
-    "source_checked_at": "2026-10-08",
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://www.vatupdate.com/2026/05/02/poland-ksef-e-invoicing-mandate-a-comprehensive-guide",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://ec.europa.eu/digital-building-blocks/sites/pages/viewpage.action?pageId=860848167",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": null
-      }
-    ],
-    "verified_at": "2026-10-08"
+    "verified_at": "2026-12-25"
   },
   {
     "country": "poland",
@@ -12547,29 +12459,17 @@
     "format": "FA(3) XML",
     "model": "Centralised clearance (KSeF 2.0)",
     "source_url": "https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/zakres-obowiazkowego-ksef/",
-    "source_checked_at": "2026-10-08",
+    "source_checked_at": "2026-12-24",
     "trust_label": "Official",
     "sources": [
       {
-        "url": "https://edicomgroup.com/blog/poland-will-make-b2b-electronic-invoicing-mandatory",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.vatupdate.com/2025/04/29/ministry-of-finance-updates-obligatory-e-invoicing-regulations",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://ec.europa.eu/digital-building-blocks/sites/pages/viewpage.action?pageId=860848167",
+        "url": "https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/zakres-obowiazkowego-ksef/",
         "tier": 1,
         "source_date": null,
-        "checked_at": null
+        "checked_at": "2026-12-24"
       }
     ],
-    "verified_at": "2026-10-08"
+    "verified_at": "2026-12-25"
   },
   {
     "country": "poland",
@@ -12587,29 +12487,45 @@
     "format": "FA(3) XML",
     "model": "Centralised clearance (KSeF 2.0)",
     "source_url": "https://ksef.podatki.gov.pl/ksef-news/wystawianie-i-otrzymywanie-faktur/",
-    "source_checked_at": "2026-10-08",
-    "trust_label": "Reported",
+    "source_checked_at": "2026-12-24",
+    "trust_label": "Official",
     "sources": [
       {
-        "url": "https://www.vatupdate.com/2026/05/02/poland-ksef-e-invoicing-mandate-a-comprehensive-guide",
-        "tier": 3,
+        "url": "https://ksef.podatki.gov.pl/ksef-news/wystawianie-i-otrzymywanie-faktur/",
+        "tier": 1,
         "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://saregofinance.pl/insights/practical_ksef_checklist/",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.taxually.com/blog/poland-to-adopt-mandatory-b2b-e-invoicing-in-2026",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
+        "checked_at": "2026-12-24"
       }
     ],
-    "verified_at": "2026-10-08"
+    "verified_at": "2026-12-25"
+  },
+  {
+    "country": "poland",
+    "alpha2": "PL",
+    "flow": "b2g",
+    "direction": "issue",
+    "requirement": "einvoicing",
+    "segment": "Suppliers to public authorities, on the same issuing date as their KSeF stage",
+    "jurisdiction_code": null,
+    "status": "live",
+    "effective_date": "2026-02-01",
+    "date_precision": "day",
+    "date_label": "1 February 2026, on the supplier KSeF stage",
+    "legal_basis": "Act of 9 November 2018; Ministry of Finance KSeF scope page, section KSeF and PEF",
+    "format": "FA(3) XML",
+    "model": "Centralised clearance (KSeF 2.0)",
+    "source_url": "https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/zakres-obowiazkowego-ksef/",
+    "source_checked_at": "2026-12-24",
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/zakres-obowiazkowego-ksef/",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "verified_at": "2026-12-25"
   },
   {
     "country": "poland",
@@ -12627,29 +12543,17 @@
     "format": "FA(3) XML",
     "model": "Centralised clearance (KSeF 2.0)",
     "source_url": "https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/zakres-obowiazkowego-ksef/",
-    "source_checked_at": "2026-10-08",
+    "source_checked_at": "2026-12-24",
     "trust_label": "Official",
     "sources": [
       {
-        "url": "https://saregofinance.pl/insights/practical_ksef_checklist/",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.vatupdate.com/2025/04/29/ministry-of-finance-updates-obligatory-e-invoicing-regulations",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://ec.europa.eu/digital-building-blocks/sites/pages/viewpage.action?pageId=860848167",
+        "url": "https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/zakres-obowiazkowego-ksef/",
         "tier": 1,
         "source_date": null,
-        "checked_at": null
+        "checked_at": "2026-12-24"
       }
     ],
-    "verified_at": "2026-10-08"
+    "verified_at": "2026-12-25"
   },
   {
     "country": "poland",
@@ -12667,10 +12571,10 @@
     "format": null,
     "model": null,
     "source_url": null,
-    "source_checked_at": null,
+    "source_checked_at": "2026-12-24",
     "trust_label": "unclassified",
     "sources": [],
-    "verified_at": "2026-11-28"
+    "verified_at": "2026-12-25"
   },
   {
     "country": "poland",
@@ -12688,10 +12592,10 @@
     "format": "FA(3) XML",
     "model": "Centralised clearance (KSeF 2.0)",
     "source_url": null,
-    "source_checked_at": null,
+    "source_checked_at": "2026-12-24",
     "trust_label": "unclassified",
     "sources": [],
-    "verified_at": "2026-11-05"
+    "verified_at": "2026-12-25"
   },
   {
     "country": "poland",
@@ -12709,17 +12613,17 @@
     "format": "FA(3) XML",
     "model": "Centralised clearance (KSeF 2.0)",
     "source_url": "https://www.gov.pl/web/kas/przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r",
-    "source_checked_at": "2026-10-08",
+    "source_checked_at": "2026-12-24",
     "trust_label": "Official",
     "sources": [
       {
         "url": "https://www.gov.pl/web/kas/przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-10-08"
+        "checked_at": "2026-12-24"
       }
     ],
-    "verified_at": "2026-10-08"
+    "verified_at": "2026-12-25"
   },
   {
     "country": "poland",
@@ -12737,17 +12641,17 @@
     "format": "FA(3) XML",
     "model": "Centralised clearance (KSeF 2.0)",
     "source_url": "https://www.gov.pl/web/kas/przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r",
-    "source_checked_at": "2026-10-08",
+    "source_checked_at": "2026-12-24",
     "trust_label": "Official",
     "sources": [
       {
         "url": "https://www.gov.pl/web/kas/przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-10-08"
+        "checked_at": "2026-12-24"
       }
     ],
-    "verified_at": "2026-10-08"
+    "verified_at": "2026-12-25"
   },
   {
     "country": "portugal",
@@ -12864,6 +12768,27 @@
   {
     "country": "qatar",
     "alpha2": "QA",
+    "flow": "b2c",
+    "direction": "issue",
+    "requirement": "einvoicing",
+    "segment": "To be confirmed; B2C treatment unconfirmed, particularly given Qatar's absence of VAT",
+    "jurisdiction_code": null,
+    "status": "proposed",
+    "effective_date": null,
+    "date_precision": "tbc",
+    "date_label": "No mandatory go-live date officially published; B2C scope not confirmed",
+    "legal_basis": "Draft e-invoicing law and executive regulations approved by Council of Ministers on 6 May 2026; B2C provisions not yet specified",
+    "format": "TBC",
+    "model": "TBC",
+    "source_url": null,
+    "source_checked_at": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "verified_at": "2026-08-18"
+  },
+  {
+    "country": "qatar",
+    "alpha2": "QA",
     "flow": "b2g",
     "direction": "both",
     "requirement": "einvoicing",
@@ -12916,27 +12841,6 @@
       }
     ],
     "verified_at": "2026-10-21"
-  },
-  {
-    "country": "qatar",
-    "alpha2": "QA",
-    "flow": "b2c",
-    "direction": "issue",
-    "requirement": "einvoicing",
-    "segment": "To be confirmed; B2C treatment unconfirmed, particularly given Qatar's absence of VAT",
-    "jurisdiction_code": null,
-    "status": "proposed",
-    "effective_date": null,
-    "date_precision": "tbc",
-    "date_label": "No mandatory go-live date officially published; B2C scope not confirmed",
-    "legal_basis": "Draft e-invoicing law and executive regulations approved by Council of Ministers on 6 May 2026; B2C provisions not yet specified",
-    "format": "TBC",
-    "model": "TBC",
-    "source_url": null,
-    "source_checked_at": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "verified_at": "2026-08-18"
   },
   {
     "country": "republic-of-the-congo",
@@ -13315,6 +13219,27 @@
     "flow": "b2b",
     "direction": "both",
     "requirement": "einvoicing",
+    "segment": "San Marino economic operators engaged in cross-border trade in goods with Italy",
+    "jurisdiction_code": null,
+    "status": "live",
+    "effective_date": "2022-01-01",
+    "date_precision": "year",
+    "date_label": "Mandatory from 2022",
+    "legal_basis": "Delegated Decree No. 163 of 20 September 2021; Regulation No. 14 of 8 September 2021",
+    "format": "FatturaPA XML / XML-RSM (cross-border variant)",
+    "model": "Clearance via SDI with Ufficio Tributario intermediary layer",
+    "source_url": null,
+    "source_checked_at": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "verified_at": "2026-08-19"
+  },
+  {
+    "country": "san-marino",
+    "alpha2": "SM",
+    "flow": "b2b",
+    "direction": "both",
+    "requirement": "einvoicing",
     "segment": "San Marino economic operators engaged in cross-border trade in services with Italy",
     "jurisdiction_code": null,
     "status": "live",
@@ -13345,27 +13270,6 @@
     "legal_basis": "Regulation No. 14 of 8 September 2021",
     "format": null,
     "model": null,
-    "source_url": null,
-    "source_checked_at": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "verified_at": "2026-08-19"
-  },
-  {
-    "country": "san-marino",
-    "alpha2": "SM",
-    "flow": "b2b",
-    "direction": "both",
-    "requirement": "einvoicing",
-    "segment": "San Marino economic operators engaged in cross-border trade in goods with Italy",
-    "jurisdiction_code": null,
-    "status": "live",
-    "effective_date": "2022-01-01",
-    "date_precision": "year",
-    "date_label": "Mandatory from 2022",
-    "legal_basis": "Delegated Decree No. 163 of 20 September 2021; Regulation No. 14 of 8 September 2021",
-    "format": "FatturaPA XML / XML-RSM (cross-border variant)",
-    "model": "Clearance via SDI with Ufficio Tributario intermediary layer",
     "source_url": null,
     "source_checked_at": null,
     "trust_label": "unclassified",
@@ -13424,6 +13328,34 @@
   {
     "country": "saudi-arabia",
     "alpha2": "SA",
+    "flow": "b2c",
+    "direction": "issue",
+    "requirement": "einvoicing",
+    "segment": "all resident VAT-registered taxpayers (Phase 1 generation)",
+    "jurisdiction_code": null,
+    "status": "live",
+    "effective_date": "2021-12-04",
+    "date_precision": "day",
+    "date_label": "Phase 1 from 4 Dec 2021",
+    "legal_basis": "E-Invoicing Regulation (ZATCA Board Decision No. 20-6-2); VAT Implementing Regulation (2017) Article 53",
+    "format": "UBL 2.1 XML with ZATCA-specific extensions",
+    "model": "Generation of simplified tax invoices with TLV QR",
+    "source_url": "https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx",
+    "source_checked_at": "2026-12-02",
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-02"
+      }
+    ],
+    "verified_at": "2026-12-02"
+  },
+  {
+    "country": "saudi-arabia",
+    "alpha2": "SA",
     "flow": "b2b",
     "direction": "issue",
     "requirement": "einvoicing",
@@ -13452,18 +13384,18 @@
   {
     "country": "saudi-arabia",
     "alpha2": "SA",
-    "flow": "b2c",
+    "flow": "b2g",
     "direction": "issue",
     "requirement": "einvoicing",
-    "segment": "all resident VAT-registered taxpayers (Phase 1 generation)",
+    "segment": "notified taxpayers in Phase 2 turnover waves (Wave 25: VAT-subject revenue above SAR 187,500 in any of 2022-2025)",
     "jurisdiction_code": null,
-    "status": "live",
-    "effective_date": "2021-12-04",
+    "status": "phasing",
+    "effective_date": "2023-01-01",
     "date_precision": "day",
-    "date_label": "Phase 1 from 4 Dec 2021",
-    "legal_basis": "E-Invoicing Regulation (ZATCA Board Decision No. 20-6-2); VAT Implementing Regulation (2017) Article 53",
+    "date_label": "waves from 1 Jan 2023; Wave 25 by 1 Feb 2027",
+    "legal_basis": "E-Invoicing Regulation (ZATCA Board Decision No. 20-6-2)",
     "format": "UBL 2.1 XML with ZATCA-specific extensions",
-    "model": "Generation of simplified tax invoices with TLV QR",
+    "model": "Clearance",
     "source_url": "https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx",
     "source_checked_at": "2026-12-02",
     "trust_label": "Official",
@@ -13520,34 +13452,6 @@
     "legal_basis": "E-Invoicing Regulation (ZATCA Board Decision No. 20-6-2)",
     "format": "UBL 2.1 XML with ZATCA-specific extensions",
     "model": "Near-real-time reporting (24 hours)",
-    "source_url": "https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx",
-    "source_checked_at": "2026-12-02",
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-02"
-      }
-    ],
-    "verified_at": "2026-12-02"
-  },
-  {
-    "country": "saudi-arabia",
-    "alpha2": "SA",
-    "flow": "b2g",
-    "direction": "issue",
-    "requirement": "einvoicing",
-    "segment": "notified taxpayers in Phase 2 turnover waves (Wave 25: VAT-subject revenue above SAR 187,500 in any of 2022-2025)",
-    "jurisdiction_code": null,
-    "status": "phasing",
-    "effective_date": "2023-01-01",
-    "date_precision": "day",
-    "date_label": "waves from 1 Jan 2023; Wave 25 by 1 Feb 2027",
-    "legal_basis": "E-Invoicing Regulation (ZATCA Board Decision No. 20-6-2)",
-    "format": "UBL 2.1 XML with ZATCA-specific extensions",
-    "model": "Clearance",
     "source_url": "https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx",
     "source_checked_at": "2026-12-02",
     "trust_label": "Official",
@@ -14031,18 +13935,18 @@
   {
     "country": "slovakia",
     "alpha2": "SK",
-    "flow": "b2b",
-    "direction": "both",
-    "requirement": "ereporting",
-    "segment": "Domestic transactions of taxable persons established in Slovakia (supplier and, unless later amended, buyer reporting via certified providers)",
+    "flow": "b2g",
+    "direction": "issue",
+    "requirement": "einvoicing",
+    "segment": "Slovak VAT payers on domestic B2G supplies under the Act 385/2025 Peppol framework",
     "jurisdiction_code": null,
     "status": "announced",
     "effective_date": "2027-01-01",
     "date_precision": "day",
     "date_label": null,
-    "legal_basis": "Act No. 385/2025 Coll.",
-    "format": "Tax data message to Finančná správa (TDD SK / provider automated reporting)",
-    "model": "5-corner Peppol CTC",
+    "legal_basis": "Act No. 385/2025 Coll. amending Act No. 222/2004 Coll.",
+    "format": "EN 16931 / Peppol BIS",
+    "model": "5-corner Peppol CTC with certified Digital Postmen",
     "source_url": "https://www.financnasprava.sk/_img/pfsedit/Dokumenty_PFS/Zverejnovanie_dok/Dane/Novinky_leg/Nepriame_dane/2026/2026.03.25_001_DPH_2026_I.pdf",
     "source_checked_at": "2026-12-02",
     "trust_label": "Official",
@@ -14059,18 +13963,18 @@
   {
     "country": "slovakia",
     "alpha2": "SK",
-    "flow": "b2g",
-    "direction": "issue",
-    "requirement": "einvoicing",
-    "segment": "Slovak VAT payers on domestic B2G supplies under the Act 385/2025 Peppol framework",
+    "flow": "b2b",
+    "direction": "both",
+    "requirement": "ereporting",
+    "segment": "Domestic transactions of taxable persons established in Slovakia (supplier and, unless later amended, buyer reporting via certified providers)",
     "jurisdiction_code": null,
     "status": "announced",
     "effective_date": "2027-01-01",
     "date_precision": "day",
     "date_label": null,
-    "legal_basis": "Act No. 385/2025 Coll. amending Act No. 222/2004 Coll.",
-    "format": "EN 16931 / Peppol BIS",
-    "model": "5-corner Peppol CTC with certified Digital Postmen",
+    "legal_basis": "Act No. 385/2025 Coll.",
+    "format": "Tax data message to Finančná správa (TDD SK / provider automated reporting)",
+    "model": "5-corner Peppol CTC",
     "source_url": "https://www.financnasprava.sk/_img/pfsedit/Dokumenty_PFS/Zverejnovanie_dok/Dane/Novinky_leg/Nepriame_dane/2026/2026.03.25_001_DPH_2026_I.pdf",
     "source_checked_at": "2026-12-02",
     "trust_label": "Official",
@@ -14325,15 +14229,15 @@
   {
     "country": "south-korea",
     "alpha2": "KR",
-    "flow": "b2g",
+    "flow": "b2b",
     "direction": "issue",
     "requirement": "einvoicing",
-    "segment": "In-scope taxpayers issuing VAT-liable supplies to government (B2G under obligation since 2011)",
+    "segment": "All corporate taxpayers; individual entrepreneurs with prior-year supply at or above KRW 80 million (from July 2024), threshold further reduced July 2025",
     "jurisdiction_code": null,
     "status": "live",
     "effective_date": "2011-01-01",
-    "date_precision": "year",
-    "date_label": "since 2011",
+    "date_precision": "day",
+    "date_label": null,
     "legal_basis": "Value-Added Tax Act (부가가치세법) and Enforcement Decree/Rules",
     "format": "e-Tax Invoice XML with PKI digital signature",
     "model": "CTC post-issuance reporting",
@@ -14353,15 +14257,15 @@
   {
     "country": "south-korea",
     "alpha2": "KR",
-    "flow": "b2b",
+    "flow": "b2g",
     "direction": "issue",
     "requirement": "einvoicing",
-    "segment": "All corporate taxpayers; individual entrepreneurs with prior-year supply at or above KRW 80 million (from July 2024), threshold further reduced July 2025",
+    "segment": "In-scope taxpayers issuing VAT-liable supplies to government (B2G under obligation since 2011)",
     "jurisdiction_code": null,
     "status": "live",
     "effective_date": "2011-01-01",
-    "date_precision": "day",
-    "date_label": null,
+    "date_precision": "year",
+    "date_label": "since 2011",
     "legal_basis": "Value-Added Tax Act (부가가치세법) and Enforcement Decree/Rules",
     "format": "e-Tax Invoice XML with PKI digital signature",
     "model": "CTC post-issuance reporting",
@@ -14403,16 +14307,16 @@
     "country": "spain",
     "alpha2": "ES",
     "flow": "b2g",
-    "direction": "issue",
+    "direction": "receive",
     "requirement": "einvoicing",
-    "segment": "Public administration suppliers (invoices higher than EUR 5 000)",
+    "segment": "Central, regional and local authorities",
     "jurisdiction_code": null,
     "status": "live",
     "effective_date": "2015-01-15",
     "date_precision": "day",
     "date_label": "Since 15 January 2015",
     "legal_basis": "Law 25/2013",
-    "format": "Facturae (qualified certificate electronic signature); EN 16931 accepted by public authorities",
+    "format": "Facturae; EN 16931 for contracts above EU public procurement thresholds",
     "model": "Central platform (FACe)",
     "source_url": null,
     "source_checked_at": null,
@@ -14424,16 +14328,16 @@
     "country": "spain",
     "alpha2": "ES",
     "flow": "b2g",
-    "direction": "receive",
+    "direction": "issue",
     "requirement": "einvoicing",
-    "segment": "Central, regional and local authorities",
+    "segment": "Public administration suppliers (invoices higher than EUR 5 000)",
     "jurisdiction_code": null,
     "status": "live",
     "effective_date": "2015-01-15",
     "date_precision": "day",
     "date_label": "Since 15 January 2015",
     "legal_basis": "Law 25/2013",
-    "format": "Facturae; EN 16931 for contracts above EU public procurement thresholds",
+    "format": "Facturae (qualified certificate electronic signature); EN 16931 accepted by public authorities",
     "model": "Central platform (FACe)",
     "source_url": null,
     "source_checked_at": null,
@@ -14522,15 +14426,15 @@
     "alpha2": "ES",
     "flow": "b2b",
     "direction": "both",
-    "requirement": "ereporting",
-    "segment": "Other businesses and professionals that are legal persons or entities: invoice states and payments",
+    "requirement": "einvoicing",
+    "segment": "All other in-scope businesses and professionals",
     "jurisdiction_code": null,
     "status": "announced",
     "effective_date": "2028-10-06",
     "date_precision": "day",
     "date_label": "6 October 2028",
-    "legal_basis": "RD 238/2026; Orden HAC/1028/2026",
-    "format": "Status messages via SPFE (UBL)",
+    "legal_basis": "Law 18/2022; RD 238/2026; Orden HAC/1028/2026",
+    "format": "EN 16931; UBL to SPFE; UBL/CII/EDIFACT/Facturae on private platforms",
     "model": "Hybrid private platforms + AEAT SPFE",
     "source_url": null,
     "source_checked_at": null,
@@ -14543,15 +14447,15 @@
     "alpha2": "ES",
     "flow": "b2b",
     "direction": "both",
-    "requirement": "einvoicing",
-    "segment": "All other in-scope businesses and professionals",
+    "requirement": "ereporting",
+    "segment": "Other businesses and professionals that are legal persons or entities: invoice states and payments",
     "jurisdiction_code": null,
     "status": "announced",
     "effective_date": "2028-10-06",
     "date_precision": "day",
     "date_label": "6 October 2028",
-    "legal_basis": "Law 18/2022; RD 238/2026; Orden HAC/1028/2026",
-    "format": "EN 16931; UBL to SPFE; UBL/CII/EDIFACT/Facturae on private platforms",
+    "legal_basis": "RD 238/2026; Orden HAC/1028/2026",
+    "format": "Status messages via SPFE (UBL)",
     "model": "Hybrid private platforms + AEAT SPFE",
     "source_url": null,
     "source_checked_at": null,
@@ -14849,6 +14753,27 @@
   {
     "country": "switzerland",
     "alpha2": "CH",
+    "flow": "b2b",
+    "direction": "both",
+    "requirement": "einvoicing",
+    "segment": null,
+    "jurisdiction_code": null,
+    "status": "voluntary",
+    "effective_date": "2016-01-01",
+    "date_precision": "day",
+    "date_label": "B2G e-invoicing mandatory since 1 January 2016 for federal contracts ≥ CHF 5,000; B2B and B2C e-invoicing remain voluntary as of 2026, with no domestic B2B mandate planned — Swiss exporters are instead being pulled into structured invoicing indirectly by France's (from 1 September 2026) and Germany's (from 2027) mandates",
+    "legal_basis": null,
+    "format": "SwissDIGIN (Swiss standard); ZUGFeRD/Factur-X (hybrid format) recommended; UBL XML, eCH-011, and Peppol BIS also accepted; QR-bill mandatory for payment slips",
+    "model": "B2G: pre-clearance-style submission to the Federal Tax Administration via certified providers (no central government portal). B2B/B2C: voluntary, no clearance model",
+    "source_url": null,
+    "source_checked_at": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "verified_at": "2026-09-18"
+  },
+  {
+    "country": "switzerland",
+    "alpha2": "CH",
     "flow": "b2g",
     "direction": "issue",
     "requirement": "einvoicing",
@@ -14873,27 +14798,6 @@
       }
     ],
     "verified_at": "2026-10-21"
-  },
-  {
-    "country": "switzerland",
-    "alpha2": "CH",
-    "flow": "b2b",
-    "direction": "both",
-    "requirement": "einvoicing",
-    "segment": null,
-    "jurisdiction_code": null,
-    "status": "voluntary",
-    "effective_date": "2016-01-01",
-    "date_precision": "day",
-    "date_label": "B2G e-invoicing mandatory since 1 January 2016 for federal contracts ≥ CHF 5,000; B2B and B2C e-invoicing remain voluntary as of 2026, with no domestic B2B mandate planned — Swiss exporters are instead being pulled into structured invoicing indirectly by France's (from 1 September 2026) and Germany's (from 2027) mandates",
-    "legal_basis": null,
-    "format": "SwissDIGIN (Swiss standard); ZUGFeRD/Factur-X (hybrid format) recommended; UBL XML, eCH-011, and Peppol BIS also accepted; QR-bill mandatory for payment slips",
-    "model": "B2G: pre-clearance-style submission to the Federal Tax Administration via certified providers (no central government portal). B2B/B2C: voluntary, no clearance model",
-    "source_url": null,
-    "source_checked_at": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "verified_at": "2026-09-18"
   },
   {
     "country": "syria",
@@ -14982,7 +14886,7 @@
   {
     "country": "thailand",
     "alpha2": "TH",
-    "flow": "b2b",
+    "flow": "b2c",
     "direction": "issue",
     "requirement": "einvoicing",
     "segment": "VAT-registered persons who opt in",
@@ -15024,7 +14928,7 @@
   {
     "country": "thailand",
     "alpha2": "TH",
-    "flow": "b2c",
+    "flow": "b2b",
     "direction": "issue",
     "requirement": "einvoicing",
     "segment": "VAT-registered persons who opt in",
@@ -15255,15 +15159,15 @@
   {
     "country": "turkey",
     "alpha2": "TR",
-    "flow": "b2g",
+    "flow": "b2b",
     "direction": "both",
     "requirement": "einvoicing",
-    "segment": "Same e-Fatura enrolment rules as B2B; invoices between enrolled taxpayers and public bodies",
+    "segment": "VAT-registered residents above TRY 3 million annual gross sales (general from 1 January 2026), or TRY 500,000 in e-commerce, real estate, motor vehicles, construction, and intermediary sectors; licensed accommodation without threshold",
     "jurisdiction_code": null,
     "status": "live",
     "effective_date": "2014-01-01",
     "date_precision": "year",
-    "date_label": "Mandatory since 2014",
+    "date_label": "Mandatory since 2014; current general threshold 1 January 2026",
     "legal_basis": "VUK Genel Tebliği Sıra No 509 (also 397 and 416)",
     "format": "UBL-TR XML",
     "model": "Clearance (e-Fatura)",
@@ -15276,15 +15180,15 @@
   {
     "country": "turkey",
     "alpha2": "TR",
-    "flow": "b2b",
+    "flow": "b2g",
     "direction": "both",
     "requirement": "einvoicing",
-    "segment": "VAT-registered residents above TRY 3 million annual gross sales (general from 1 January 2026), or TRY 500,000 in e-commerce, real estate, motor vehicles, construction, and intermediary sectors; licensed accommodation without threshold",
+    "segment": "Same e-Fatura enrolment rules as B2B; invoices between enrolled taxpayers and public bodies",
     "jurisdiction_code": null,
     "status": "live",
     "effective_date": "2014-01-01",
     "date_precision": "year",
-    "date_label": "Mandatory since 2014; current general threshold 1 January 2026",
+    "date_label": "Mandatory since 2014",
     "legal_basis": "VUK Genel Tebliği Sıra No 509 (also 397 and 416)",
     "format": "UBL-TR XML",
     "model": "Clearance (e-Fatura)",
@@ -15430,6 +15334,34 @@
   {
     "country": "uae",
     "alpha2": "AE",
+    "flow": "b2g",
+    "direction": "both",
+    "requirement": "other",
+    "segment": "Revenue equal to or exceeding AED 50,000,000",
+    "jurisdiction_code": null,
+    "status": "announced",
+    "effective_date": "2026-10-30",
+    "date_precision": "day",
+    "date_label": "ASP appointment deadline: 30 October 2026",
+    "legal_basis": "MD 244/2025 Art. 5(1)(a) as amended by MD 66/2026",
+    "format": null,
+    "model": null,
+    "source_url": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Ministerial%20Decision%20No.%20244%20of%202025%20on%20The%20Implementation%20of%20the%20Electronic%20Invoicing%20System%20-%20publishing%20-%2007%202026.pdf",
+    "source_checked_at": "2026-12-02",
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Ministerial%20Decision%20No.%20244%20of%202025%20on%20The%20Implementation%20of%20the%20Electronic%20Invoicing%20System%20-%20publishing%20-%2007%202026.pdf",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-02"
+      }
+    ],
+    "verified_at": "2026-12-02"
+  },
+  {
+    "country": "uae",
+    "alpha2": "AE",
     "flow": "b2b",
     "direction": "both",
     "requirement": "other",
@@ -15458,24 +15390,24 @@
   {
     "country": "uae",
     "alpha2": "AE",
-    "flow": "b2g",
+    "flow": "b2b",
     "direction": "both",
-    "requirement": "other",
-    "segment": "Revenue equal to or exceeding AED 50,000,000",
+    "requirement": "einvoicing",
+    "segment": "Persons with revenue equal to or exceeding AED 50,000,000",
     "jurisdiction_code": null,
     "status": "announced",
-    "effective_date": "2026-10-30",
+    "effective_date": "2027-01-01",
     "date_precision": "day",
-    "date_label": "ASP appointment deadline: 30 October 2026",
-    "legal_basis": "MD 244/2025 Art. 5(1)(a) as amended by MD 66/2026",
+    "date_label": null,
+    "legal_basis": "MD 244/2025 Art. 5(1)(a)",
     "format": null,
     "model": null,
-    "source_url": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Ministerial%20Decision%20No.%20244%20of%202025%20on%20The%20Implementation%20of%20the%20Electronic%20Invoicing%20System%20-%20publishing%20-%2007%202026.pdf",
+    "source_url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/einvoicing-accredited-service-providers-asps/",
     "source_checked_at": "2026-12-02",
     "trust_label": "Official",
     "sources": [
       {
-        "url": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Ministerial%20Decision%20No.%20244%20of%202025%20on%20The%20Implementation%20of%20the%20Electronic%20Invoicing%20System%20-%20publishing%20-%2007%202026.pdf",
+        "url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/einvoicing-accredited-service-providers-asps/",
         "tier": 1,
         "source_date": null,
         "checked_at": "2026-12-02"
@@ -15514,24 +15446,24 @@
   {
     "country": "uae",
     "alpha2": "AE",
-    "flow": "b2b",
+    "flow": "b2g",
     "direction": "both",
-    "requirement": "einvoicing",
-    "segment": "Persons with revenue equal to or exceeding AED 50,000,000",
+    "requirement": "other",
+    "segment": "Revenue less than AED 50,000,000",
     "jurisdiction_code": null,
     "status": "announced",
-    "effective_date": "2027-01-01",
+    "effective_date": "2027-03-31",
     "date_precision": "day",
-    "date_label": null,
-    "legal_basis": "MD 244/2025 Art. 5(1)(a)",
+    "date_label": "ASP appointment deadline: 31 March 2027",
+    "legal_basis": "MD 244/2025 Art. 5(1)(b)",
     "format": null,
     "model": null,
-    "source_url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/einvoicing-accredited-service-providers-asps/",
+    "source_url": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Ministerial%20Decision%20No.%20244%20of%202025%20on%20The%20Implementation%20of%20the%20Electronic%20Invoicing%20System%20-%20publishing%20-%2007%202026.pdf",
     "source_checked_at": "2026-12-02",
     "trust_label": "Official",
     "sources": [
       {
-        "url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/einvoicing-accredited-service-providers-asps/",
+        "url": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Ministerial%20Decision%20No.%20244%20of%202025%20on%20The%20Implementation%20of%20the%20Electronic%20Invoicing%20System%20-%20publishing%20-%2007%202026.pdf",
         "tier": 1,
         "source_date": null,
         "checked_at": "2026-12-02"
@@ -15588,34 +15520,6 @@
     "sources": [
       {
         "url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/einvoicing-accredited-service-providers-asps/",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-02"
-      }
-    ],
-    "verified_at": "2026-12-02"
-  },
-  {
-    "country": "uae",
-    "alpha2": "AE",
-    "flow": "b2g",
-    "direction": "both",
-    "requirement": "other",
-    "segment": "Revenue less than AED 50,000,000",
-    "jurisdiction_code": null,
-    "status": "announced",
-    "effective_date": "2027-03-31",
-    "date_precision": "day",
-    "date_label": "ASP appointment deadline: 31 March 2027",
-    "legal_basis": "MD 244/2025 Art. 5(1)(b)",
-    "format": null,
-    "model": null,
-    "source_url": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Ministerial%20Decision%20No.%20244%20of%202025%20on%20The%20Implementation%20of%20the%20Electronic%20Invoicing%20System%20-%20publishing%20-%2007%202026.pdf",
-    "source_checked_at": "2026-12-02",
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Ministerial%20Decision%20No.%20244%20of%202025%20on%20The%20Implementation%20of%20the%20Electronic%20Invoicing%20System%20-%20publishing%20-%2007%202026.pdf",
         "tier": 1,
         "source_date": null,
         "checked_at": "2026-12-02"
@@ -15794,10 +15698,10 @@
   {
     "country": "united-kingdom",
     "alpha2": "GB",
-    "flow": "b2b",
+    "flow": "b2g",
     "direction": "issue",
     "requirement": "einvoicing",
-    "segment": "all VAT-registered businesses (all VAT invoices)",
+    "segment": "all VAT invoices to government (B2G)",
     "jurisdiction_code": null,
     "status": "announced",
     "effective_date": "2029-04-01",
@@ -15815,10 +15719,10 @@
   {
     "country": "united-kingdom",
     "alpha2": "GB",
-    "flow": "b2g",
+    "flow": "b2b",
     "direction": "issue",
     "requirement": "einvoicing",
-    "segment": "all VAT invoices to government (B2G)",
+    "segment": "all VAT-registered businesses (all VAT invoices)",
     "jurisdiction_code": null,
     "status": "announced",
     "effective_date": "2029-04-01",
@@ -15864,27 +15768,6 @@
   {
     "country": "usa",
     "alpha2": "US",
-    "flow": "b2b",
-    "direction": "both",
-    "requirement": "einvoicing",
-    "segment": "DBNAlliance participants (voluntary)",
-    "jurisdiction_code": null,
-    "status": "voluntary",
-    "effective_date": null,
-    "date_precision": "tbc",
-    "date_label": "summer 2023 onward",
-    "legal_basis": null,
-    "format": "UBL 2.3",
-    "model": "Four-corner (DBNAlliance)",
-    "source_url": null,
-    "source_checked_at": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "verified_at": "2026-09-24"
-  },
-  {
-    "country": "usa",
-    "alpha2": "US",
     "flow": "b2g",
     "direction": "issue",
     "requirement": "einvoicing",
@@ -15909,6 +15792,27 @@
       }
     ],
     "verified_at": "2026-10-21"
+  },
+  {
+    "country": "usa",
+    "alpha2": "US",
+    "flow": "b2b",
+    "direction": "both",
+    "requirement": "einvoicing",
+    "segment": "DBNAlliance participants (voluntary)",
+    "jurisdiction_code": null,
+    "status": "voluntary",
+    "effective_date": null,
+    "date_precision": "tbc",
+    "date_label": "summer 2023 onward",
+    "legal_basis": null,
+    "format": "UBL 2.3",
+    "model": "Four-corner (DBNAlliance)",
+    "source_url": null,
+    "source_checked_at": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "verified_at": "2026-09-24"
   },
   {
     "country": "uruguay",
@@ -16039,8 +15943,8 @@
   {
     "country": "uzbekistan",
     "alpha2": "UZ",
-    "flow": "b2b",
-    "direction": "both",
+    "flow": "b2c",
+    "direction": "issue",
     "requirement": "einvoicing",
     "segment": "all legal entities",
     "jurisdiction_code": null,
@@ -16060,8 +15964,8 @@
   {
     "country": "uzbekistan",
     "alpha2": "UZ",
-    "flow": "b2c",
-    "direction": "issue",
+    "flow": "b2b",
+    "direction": "both",
     "requirement": "einvoicing",
     "segment": "all legal entities",
     "jurisdiction_code": null,
@@ -16249,16 +16153,16 @@
   {
     "country": "vietnam",
     "alpha2": "VN",
-    "flow": "b2g",
+    "flow": "b2b",
     "direction": "issue",
     "requirement": "einvoicing",
-    "segment": "In-scope taxpayers supplying public bodies",
+    "segment": "Enterprises, organisations, household businesses and individuals paying tax under the declaration method",
     "jurisdiction_code": null,
     "status": "live",
     "effective_date": "2022-07-01",
     "date_precision": "day",
     "date_label": null,
-    "legal_basis": "Decree 254/2026/ND-CP and Circular 91/2026/TT-BTC (from 1 July 2026); originally Decree 123/2020/ND-CP",
+    "legal_basis": "Decree 254/2026/ND-CP and Circular 91/2026/TT-BTC (from 1 July 2026); originally Decree 123/2020/ND-CP, amended by Decree 70/2025/ND-CP and Circular 32/2025/TT-BTC from 1 June 2025",
     "format": "National structured XML, GDT technical standards",
     "model": "Clearance (authenticated/coded) or same-day GDT transmission (unauthenticated/uncoded)",
     "source_url": "https://vanban.chinhphu.vn/?classid=1&docid=218689&orggroupid=2&pageid=27160",
@@ -16277,16 +16181,16 @@
   {
     "country": "vietnam",
     "alpha2": "VN",
-    "flow": "b2b",
+    "flow": "b2g",
     "direction": "issue",
     "requirement": "einvoicing",
-    "segment": "Enterprises, organisations, household businesses and individuals paying tax under the declaration method",
+    "segment": "In-scope taxpayers supplying public bodies",
     "jurisdiction_code": null,
     "status": "live",
     "effective_date": "2022-07-01",
     "date_precision": "day",
     "date_label": null,
-    "legal_basis": "Decree 254/2026/ND-CP and Circular 91/2026/TT-BTC (from 1 July 2026); originally Decree 123/2020/ND-CP, amended by Decree 70/2025/ND-CP and Circular 32/2025/TT-BTC from 1 June 2025",
+    "legal_basis": "Decree 254/2026/ND-CP and Circular 91/2026/TT-BTC (from 1 July 2026); originally Decree 123/2020/ND-CP",
     "format": "National structured XML, GDT technical standards",
     "model": "Clearance (authenticated/coded) or same-day GDT transmission (unauthenticated/uncoded)",
     "source_url": "https://vanban.chinhphu.vn/?classid=1&docid=218689&orggroupid=2&pageid=27160",
@@ -16389,18 +16293,18 @@
   {
     "country": "zimbabwe",
     "alpha2": "ZW",
-    "flow": "b2g",
+    "flow": "b2b",
     "direction": "issue",
     "requirement": "einvoicing",
-    "segment": "All VAT-registered operators supplying government entities",
+    "segment": "All taxpayers including those below USD 25,000 VAT registration threshold",
     "jurisdiction_code": null,
     "status": "live",
     "effective_date": "2022-01-01",
     "date_precision": "year",
-    "date_label": "Mandate active since 2022",
-    "legal_basis": "VAT Act [Chapter 23:12], SI 104 of 2010",
-    "format": "FDMS clearance via hardware device or API; QR code required",
-    "model": "Fiscalisation clearance (real-time transmission to ZIMRA FDMS)",
+    "date_label": "Mandate active; applies to all taxpayers regardless of VAT registration status",
+    "legal_basis": "Income Tax Act [Chapter 23:06] Sections 90, 80D, 80DD",
+    "format": "FDMS clearance via approved fiscal device or API",
+    "model": "Fiscalisation clearance",
     "source_url": "https://www.zimra.co.zw/domestic-taxes/corporate/fiscalisation-explained",
     "source_checked_at": "2026-12-02",
     "trust_label": "Official",
@@ -16417,18 +16321,18 @@
   {
     "country": "zimbabwe",
     "alpha2": "ZW",
-    "flow": "b2b",
+    "flow": "b2g",
     "direction": "issue",
     "requirement": "einvoicing",
-    "segment": "All taxpayers including those below USD 25,000 VAT registration threshold",
+    "segment": "All VAT-registered operators supplying government entities",
     "jurisdiction_code": null,
     "status": "live",
     "effective_date": "2022-01-01",
     "date_precision": "year",
-    "date_label": "Mandate active; applies to all taxpayers regardless of VAT registration status",
-    "legal_basis": "Income Tax Act [Chapter 23:06] Sections 90, 80D, 80DD",
-    "format": "FDMS clearance via approved fiscal device or API",
-    "model": "Fiscalisation clearance",
+    "date_label": "Mandate active since 2022",
+    "legal_basis": "VAT Act [Chapter 23:12], SI 104 of 2010",
+    "format": "FDMS clearance via hardware device or API; QR code required",
+    "model": "Fiscalisation clearance (real-time transmission to ZIMRA FDMS)",
     "source_url": "https://www.zimra.co.zw/domestic-taxes/corporate/fiscalisation-explained",
     "source_checked_at": "2026-12-02",
     "trust_label": "Official",

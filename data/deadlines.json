@@ -749,7 +749,7 @@
     "date": "2027-01-01",
     "date_precision": "day",
     "date_label": "1 January 2027",
-    "status": "voluntary",
+    "status": "announced",
     "requirement": null,
     "jurisdiction_code": null,
     "trust_label": "unclassified",
@@ -913,11 +913,11 @@
         "url": "https://www.gov.pl/web/kas/przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-10-08"
+        "checked_at": "2026-12-24"
       }
     ],
     "source_url": "https://www.gov.pl/web/kas/przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r",
-    "source_checked_at": "2026-10-08",
+    "source_checked_at": "2026-12-24",
     "r18": true
   },
   {
@@ -935,7 +935,7 @@
     "trust_label": "unclassified",
     "sources": [],
     "source_url": null,
-    "source_checked_at": null,
+    "source_checked_at": "2026-12-24",
     "r18": false
   },
   {
@@ -1097,7 +1097,7 @@
     ],
     "source_url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/einvoicing-accredited-service-providers-asps/",
     "source_checked_at": "2026-12-02",
-    "r18": false
+    "r18": true
   },
   {
     "country": "uae",
@@ -1122,7 +1122,7 @@
     ],
     "source_url": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Ministerial%20Decision%20No.%20244%20of%202025%20on%20The%20Implementation%20of%20the%20Electronic%20Invoicing%20System%20-%20publishing%20-%2007%202026.pdf",
     "source_checked_at": "2026-12-02",
-    "r18": true
+    "r18": false
   },
   {
     "country": "greece",
@@ -1268,13 +1268,13 @@
     "trust_label": "Official",
     "sources": [
       {
-        "url": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Ministerial%20Decision%20No.%20244%20of%202025%20on%20The%20Implementation%20of%20the%20Electronic%20Invoicing%20System%20-%20publishing%20-%2007%202026.pdf",
+        "url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/einvoicing-accredited-service-providers-asps/",
         "tier": 1,
         "source_date": null,
         "checked_at": "2026-12-02"
       }
     ],
-    "source_url": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Ministerial%20Decision%20No.%20244%20of%202025%20on%20The%20Implementation%20of%20the%20Electronic%20Invoicing%20System%20-%20publishing%20-%2007%202026.pdf",
+    "source_url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/einvoicing-accredited-service-providers-asps/",
     "source_checked_at": "2026-12-02",
     "r18": false
   },
@@ -1469,6 +1469,24 @@
     "r18": false
   },
   {
+    "country": "bulgaria",
+    "name": "Bulgaria",
+    "slug": "bulgaria",
+    "scope": null,
+    "flow": null,
+    "date": "2027-07-01",
+    "date_precision": "day",
+    "date_label": "1 July 2027",
+    "status": "announced",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
     "country": "nigeria",
     "name": "Nigeria",
     "slug": "nigeria",
@@ -1491,7 +1509,7 @@
     ],
     "source_url": "https://einvoice.nrs.gov.ng/terms-of-service",
     "source_checked_at": "2026-12-02",
-    "r18": true
+    "r18": false
   },
   {
     "country": "nigeria",
@@ -1541,7 +1559,7 @@
     ],
     "source_url": "https://einvoice.nrs.gov.ng/terms-of-service",
     "source_checked_at": "2026-12-02",
-    "r18": false
+    "r18": true
   },
   {
     "country": "north-macedonia",
@@ -1688,6 +1706,24 @@
     "flow": "b2b",
     "date": "2027-08-31",
     "date_precision": "day",
+    "date_label": "no later than 31 August 2027 (after bylaws and infrastructure)",
+    "status": "announced",
+    "requirement": "einvoicing",
+    "jurisdiction_code": "BA-BIH",
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
+    "country": "bosnia-and-herzegovina",
+    "name": "Bosnia & Herzegovina",
+    "slug": "bosnia-and-herzegovina",
+    "scope": "e-invoicing",
+    "flow": "b2b",
+    "date": "2027-08-31",
+    "date_precision": "day",
     "date_label": "Under preparation; FBiH apply by 31 Aug 2027",
     "status": "announced",
     "requirement": "einvoicing",
@@ -1734,24 +1770,6 @@
     "source_url": "https://kpmg.com/us/en/taxnewsflash/news/2026/02/bosnia-herzegovina-legislation-electronic-transaction-recording-games-chance-vat.html",
     "source_checked_at": null,
     "r18": true
-  },
-  {
-    "country": "bosnia-and-herzegovina",
-    "name": "Bosnia & Herzegovina",
-    "slug": "bosnia-and-herzegovina",
-    "scope": "e-invoicing",
-    "flow": "b2b",
-    "date": "2027-08-31",
-    "date_precision": "day",
-    "date_label": "no later than 31 August 2027 (after bylaws and infrastructure)",
-    "status": "announced",
-    "requirement": "einvoicing",
-    "jurisdiction_code": "BA-BIH",
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
-    "r18": false
   },
   {
     "country": "bosnia-and-herzegovina",
@@ -2202,6 +2220,49 @@
     "r18": false
   },
   {
+    "country": "belgium",
+    "name": "Belgium",
+    "slug": "belgium",
+    "scope": "digital-reporting",
+    "flow": "b2b",
+    "date": "2028-01-01",
+    "date_precision": "day",
+    "date_label": "1 January 2028",
+    "status": "announced",
+    "requirement": "ereporting",
+    "jurisdiction_code": null,
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://www.ejustice.just.fgov.be/cgi/article_body.pl?language=fr&caller=summary&pub_date=2026-12-21&numac=2026009271",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "source_url": "https://www.ejustice.just.fgov.be/cgi/article_body.pl?language=fr&caller=summary&pub_date=2026-12-21&numac=2026009271",
+    "source_checked_at": "2026-12-24",
+    "r18": false
+  },
+  {
+    "country": "bulgaria",
+    "name": "Bulgaria",
+    "slug": "bulgaria",
+    "scope": null,
+    "flow": null,
+    "date": "2028-01-01",
+    "date_precision": "day",
+    "date_label": "1 January 2028",
+    "status": "announced",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
     "country": "denmark",
     "name": "Denmark",
     "slug": "denmark",
@@ -2343,11 +2404,11 @@
         "url": "https://www.gov.pl/web/kas/przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-10-08"
+        "checked_at": "2026-12-24"
       }
     ],
     "source_url": "https://www.gov.pl/web/kas/przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r",
-    "source_checked_at": "2026-10-08",
+    "source_checked_at": "2026-12-24",
     "r18": false
   },
   {
@@ -2422,13 +2483,13 @@
     "country": "spain",
     "name": "Spain",
     "slug": "spain",
-    "scope": "digital-reporting",
+    "scope": "e-invoicing",
     "flow": "b2b",
     "date": "2028-10-06",
     "date_precision": "day",
     "date_label": "6 October 2028",
     "status": "announced",
-    "requirement": "ereporting",
+    "requirement": "einvoicing",
     "jurisdiction_code": null,
     "trust_label": "unclassified",
     "sources": [],
@@ -2440,13 +2501,13 @@
     "country": "spain",
     "name": "Spain",
     "slug": "spain",
-    "scope": "e-invoicing",
+    "scope": "digital-reporting",
     "flow": "b2b",
     "date": "2028-10-06",
     "date_precision": "day",
     "date_label": "6 October 2028",
     "status": "announced",
-    "requirement": "einvoicing",
+    "requirement": "ereporting",
     "jurisdiction_code": null,
     "trust_label": "unclassified",
     "sources": [],
@@ -2577,6 +2638,24 @@
     "r18": false
   },
   {
+    "country": "bulgaria",
+    "name": "Bulgaria",
+    "slug": "bulgaria",
+    "scope": null,
+    "flow": null,
+    "date": "2029-01-01",
+    "date_precision": "day",
+    "date_label": "1 January 2029",
+    "status": "announced",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
     "country": "united-kingdom",
     "name": "United Kingdom",
     "slug": "united-kingdom",
@@ -2592,7 +2671,7 @@
     "sources": [],
     "source_url": null,
     "source_checked_at": null,
-    "r18": true
+    "r18": false
   },
   {
     "country": "united-kingdom",
@@ -2610,7 +2689,7 @@
     "sources": [],
     "source_url": null,
     "source_checked_at": null,
-    "r18": false
+    "r18": true
   },
   {
     "country": "spain",
@@ -2864,31 +2943,6 @@
     "country": "finland",
     "name": "Finland",
     "slug": "finland",
-    "scope": "digital-reporting",
-    "flow": "b2b",
-    "date": "2030-07-01",
-    "date_precision": "day",
-    "date_label": "1 July 2030",
-    "status": "announced",
-    "requirement": "ereporting",
-    "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://www.vero.fi/en/businesses-and-corporations/taxes-and-charges/vat/vat-in-the-digital-age/",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-02"
-      }
-    ],
-    "source_url": "https://www.vero.fi/en/businesses-and-corporations/taxes-and-charges/vat/vat-in-the-digital-age/",
-    "source_checked_at": "2026-12-02",
-    "r18": false
-  },
-  {
-    "country": "finland",
-    "name": "Finland",
-    "slug": "finland",
     "scope": "e-invoicing",
     "flow": "b2b",
     "date": "2030-07-01",
@@ -2909,6 +2963,31 @@
     "source_url": "https://www.vero.fi/en/businesses-and-corporations/taxes-and-charges/vat/vat-in-the-digital-age/",
     "source_checked_at": "2026-12-02",
     "r18": true
+  },
+  {
+    "country": "finland",
+    "name": "Finland",
+    "slug": "finland",
+    "scope": "digital-reporting",
+    "flow": "b2b",
+    "date": "2030-07-01",
+    "date_precision": "day",
+    "date_label": "1 July 2030",
+    "status": "announced",
+    "requirement": "ereporting",
+    "jurisdiction_code": null,
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://www.vero.fi/en/businesses-and-corporations/taxes-and-charges/vat/vat-in-the-digital-age/",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-02"
+      }
+    ],
+    "source_url": "https://www.vero.fi/en/businesses-and-corporations/taxes-and-charges/vat/vat-in-the-digital-age/",
+    "source_checked_at": "2026-12-02",
+    "r18": false
   },
   {
     "country": "germany",
@@ -3044,24 +3123,6 @@
     ],
     "source_url": "https://www.financnasprava.sk/_img/pfsedit/Dokumenty_PFS/Zverejnovanie_dok/Dane/Novinky_leg/Nepriame_dane/2026/2026.03.25_001_DPH_2026_I.pdf",
     "source_checked_at": "2026-12-02",
-    "r18": false
-  },
-  {
-    "country": "bulgaria",
-    "name": "Bulgaria",
-    "slug": "bulgaria",
-    "scope": null,
-    "flow": null,
-    "date": "2030-01-01",
-    "date_precision": "year",
-    "date_label": "2030",
-    "status": "voluntary",
-    "requirement": null,
-    "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
     "r18": false
   },
   {
