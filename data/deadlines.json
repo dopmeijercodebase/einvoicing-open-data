@@ -18,24 +18,6 @@
     "r18": false
   },
   {
-    "country": "germany",
-    "name": "Germany",
-    "slug": "germany",
-    "scope": null,
-    "flow": null,
-    "date": "2026-12-31",
-    "date_precision": "day",
-    "date_label": "31 December 2026",
-    "status": "live",
-    "requirement": null,
-    "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
-    "r18": false
-  },
-  {
     "country": "philippines",
     "name": "Philippines",
     "slug": "philippines",
@@ -58,7 +40,7 @@
     ],
     "source_url": "https://bir-cdn.bir.gov.ph/BIR/pdf/RR%20No.%2026-2025.pdf",
     "source_checked_at": "2026-12-02",
-    "r18": true
+    "r18": false
   },
   {
     "country": "philippines",
@@ -83,7 +65,7 @@
     ],
     "source_url": "https://bir-cdn.bir.gov.ph/BIR/pdf/RR%20No.%2026-2025.pdf",
     "source_checked_at": "2026-12-02",
-    "r18": false
+    "r18": true
   },
   {
     "country": "philippines",
@@ -120,6 +102,24 @@
     "date_precision": "day",
     "date_label": "31 December 2026",
     "status": "live",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
+    "country": "slovakia",
+    "name": "Slovakia",
+    "slug": "slovakia",
+    "scope": null,
+    "flow": null,
+    "date": "2026-12-31",
+    "date_precision": "day",
+    "date_label": "31 December 2026",
+    "status": "announced",
     "requirement": null,
     "jurisdiction_code": null,
     "trust_label": "unclassified",
@@ -417,6 +417,24 @@
     "r18": false
   },
   {
+    "country": "luxembourg",
+    "name": "Luxembourg",
+    "slug": "luxembourg",
+    "scope": null,
+    "flow": null,
+    "date": "2026-01-01",
+    "date_precision": "year",
+    "date_label": "2026",
+    "status": "voluntary",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
     "country": "malawi",
     "name": "Malawi",
     "slug": "malawi",
@@ -507,24 +525,6 @@
     "r18": false
   },
   {
-    "country": "netherlands",
-    "name": "Netherlands",
-    "slug": "netherlands",
-    "scope": null,
-    "flow": null,
-    "date": "2026-01-01",
-    "date_precision": "year",
-    "date_label": "2026",
-    "status": "announced",
-    "requirement": null,
-    "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
-    "r18": false
-  },
-  {
     "country": "pakistan",
     "name": "Pakistan",
     "slug": "pakistan",
@@ -588,24 +588,6 @@
     "date_precision": "year",
     "date_label": "2026",
     "status": "none",
-    "requirement": null,
-    "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
-    "r18": false
-  },
-  {
-    "country": "slovakia",
-    "name": "Slovakia",
-    "slug": "slovakia",
-    "scope": null,
-    "flow": null,
-    "date": "2026-01-01",
-    "date_precision": "year",
-    "date_label": "2026",
-    "status": "announced",
     "requirement": null,
     "jurisdiction_code": null,
     "trust_label": "unclassified",
@@ -801,11 +783,11 @@
         "url": "https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-26"
       }
     ],
     "source_url": "https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html",
-    "source_checked_at": "2026-12-02",
+    "source_checked_at": "2026-12-26",
     "r18": true
   },
   {
@@ -967,31 +949,6 @@
     "country": "slovakia",
     "name": "Slovakia",
     "slug": "slovakia",
-    "scope": "e-invoicing",
-    "flow": "b2b",
-    "date": "2027-01-01",
-    "date_precision": "day",
-    "date_label": "1 January 2027",
-    "status": "announced",
-    "requirement": "einvoicing",
-    "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://www.financnasprava.sk/_img/pfsedit/Dokumenty_PFS/Zverejnovanie_dok/Dane/Novinky_leg/Nepriame_dane/2026/2026.03.25_001_DPH_2026_I.pdf",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-02"
-      }
-    ],
-    "source_url": "https://www.financnasprava.sk/_img/pfsedit/Dokumenty_PFS/Zverejnovanie_dok/Dane/Novinky_leg/Nepriame_dane/2026/2026.03.25_001_DPH_2026_I.pdf",
-    "source_checked_at": "2026-12-02",
-    "r18": true
-  },
-  {
-    "country": "slovakia",
-    "name": "Slovakia",
-    "slug": "slovakia",
     "scope": "digital-reporting",
     "flow": "b2b",
     "date": "2027-01-01",
@@ -1006,11 +963,36 @@
         "url": "https://www.financnasprava.sk/_img/pfsedit/Dokumenty_PFS/Zverejnovanie_dok/Dane/Novinky_leg/Nepriame_dane/2026/2026.03.25_001_DPH_2026_I.pdf",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-26"
       }
     ],
     "source_url": "https://www.financnasprava.sk/_img/pfsedit/Dokumenty_PFS/Zverejnovanie_dok/Dane/Novinky_leg/Nepriame_dane/2026/2026.03.25_001_DPH_2026_I.pdf",
-    "source_checked_at": "2026-12-02",
+    "source_checked_at": "2026-12-26",
+    "r18": false
+  },
+  {
+    "country": "slovakia",
+    "name": "Slovakia",
+    "slug": "slovakia",
+    "scope": "e-invoicing",
+    "flow": "b2b",
+    "date": "2027-01-01",
+    "date_precision": "day",
+    "date_label": "1 January 2027",
+    "status": "announced",
+    "requirement": "einvoicing",
+    "jurisdiction_code": null,
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://www.financnasprava.sk/_img/pfsedit/Dokumenty_PFS/Zverejnovanie_dok/Dane/Novinky_leg/Nepriame_dane/2026/2026.03.25_001_DPH_2026_I.pdf",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-26"
+      }
+    ],
+    "source_url": "https://www.financnasprava.sk/_img/pfsedit/Dokumenty_PFS/Zverejnovanie_dok/Dane/Novinky_leg/Nepriame_dane/2026/2026.03.25_001_DPH_2026_I.pdf",
+    "source_checked_at": "2026-12-26",
     "r18": false
   },
   {
@@ -1031,12 +1013,12 @@
         "url": "https://www.financnasprava.sk/_img/pfsedit/Dokumenty_PFS/Zverejnovanie_dok/Dane/Novinky_leg/Nepriame_dane/2026/2026.03.25_001_DPH_2026_I.pdf",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-26"
       }
     ],
     "source_url": "https://www.financnasprava.sk/_img/pfsedit/Dokumenty_PFS/Zverejnovanie_dok/Dane/Novinky_leg/Nepriame_dane/2026/2026.03.25_001_DPH_2026_I.pdf",
-    "source_checked_at": "2026-12-02",
-    "r18": false
+    "source_checked_at": "2026-12-26",
+    "r18": true
   },
   {
     "country": "sweden",
@@ -1097,7 +1079,7 @@
     ],
     "source_url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/einvoicing-accredited-service-providers-asps/",
     "source_checked_at": "2026-12-02",
-    "r18": true
+    "r18": false
   },
   {
     "country": "uae",
@@ -1122,6 +1104,24 @@
     ],
     "source_url": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Ministerial%20Decision%20No.%20244%20of%202025%20on%20The%20Implementation%20of%20the%20Electronic%20Invoicing%20System%20-%20publishing%20-%2007%202026.pdf",
     "source_checked_at": "2026-12-02",
+    "r18": true
+  },
+  {
+    "country": "netherlands",
+    "name": "Netherlands",
+    "slug": "netherlands",
+    "scope": null,
+    "flow": null,
+    "date": "2027-01-22",
+    "date_precision": "day",
+    "date_label": "22 January 2027",
+    "status": "announced",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
     "r18": false
   },
   {
@@ -1166,6 +1166,24 @@
     "source_url": "https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx",
     "source_checked_at": "2026-12-02",
     "r18": true
+  },
+  {
+    "country": "slovakia",
+    "name": "Slovakia",
+    "slug": "slovakia",
+    "scope": null,
+    "flow": null,
+    "date": "2027-02-28",
+    "date_precision": "day",
+    "date_label": "28 February 2027",
+    "status": "announced",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
   },
   {
     "country": "belize",
@@ -1268,13 +1286,13 @@
     "trust_label": "Official",
     "sources": [
       {
-        "url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/einvoicing-accredited-service-providers-asps/",
+        "url": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Ministerial%20Decision%20No.%20244%20of%202025%20on%20The%20Implementation%20of%20the%20Electronic%20Invoicing%20System%20-%20publishing%20-%2007%202026.pdf",
         "tier": 1,
         "source_date": null,
         "checked_at": "2026-12-02"
       }
     ],
-    "source_url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/einvoicing-accredited-service-providers-asps/",
+    "source_url": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Ministerial%20Decision%20No.%20244%20of%202025%20on%20The%20Implementation%20of%20the%20Electronic%20Invoicing%20System%20-%20publishing%20-%2007%202026.pdf",
     "source_checked_at": "2026-12-02",
     "r18": false
   },
@@ -1441,6 +1459,24 @@
     ],
     "source_url": "https://ener.gov.mk/Default.aspx?item=pub_regulation&subitem=view_reg_detail&itemid=123632",
     "source_checked_at": "2026-10-08",
+    "r18": false
+  },
+  {
+    "country": "slovakia",
+    "name": "Slovakia",
+    "slug": "slovakia",
+    "scope": null,
+    "flow": null,
+    "date": "2027-06-30",
+    "date_precision": "day",
+    "date_label": "30 June 2027",
+    "status": "announced",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
     "r18": false
   },
   {
@@ -1825,11 +1861,11 @@
         "url": "https://bofip.impots.gouv.fr/bofip/13718-PGP.html",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-26"
       }
     ],
     "source_url": "https://bofip.impots.gouv.fr/bofip/13718-PGP.html",
-    "source_checked_at": "2026-12-02",
+    "source_checked_at": "2026-12-26",
     "r18": true
   },
   {
@@ -2298,12 +2334,37 @@
         "url": "https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-26"
       }
     ],
     "source_url": "https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html",
-    "source_checked_at": "2026-12-02",
+    "source_checked_at": "2026-12-26",
     "r18": false
+  },
+  {
+    "country": "latvia",
+    "name": "Latvia",
+    "slug": "latvia",
+    "scope": "e-invoicing",
+    "flow": "b2b",
+    "date": "2028-01-01",
+    "date_precision": "day",
+    "date_label": "1 January 2028",
+    "status": "announced",
+    "requirement": "einvoicing",
+    "jurisdiction_code": null,
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://www.vid.gov.lv/lv/e-rekini",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-02"
+      }
+    ],
+    "source_url": "https://www.vid.gov.lv/lv/e-rekini",
+    "source_checked_at": "2026-12-02",
+    "r18": true
   },
   {
     "country": "latvia",
@@ -2331,29 +2392,22 @@
     "r18": false
   },
   {
-    "country": "latvia",
-    "name": "Latvia",
-    "slug": "latvia",
-    "scope": "e-invoicing",
-    "flow": "b2b",
+    "country": "luxembourg",
+    "name": "Luxembourg",
+    "slug": "luxembourg",
+    "scope": null,
+    "flow": null,
     "date": "2028-01-01",
     "date_precision": "day",
     "date_label": "1 January 2028",
-    "status": "announced",
-    "requirement": "einvoicing",
+    "status": "voluntary",
+    "requirement": null,
     "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://www.vid.gov.lv/lv/e-rekini",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-02"
-      }
-    ],
-    "source_url": "https://www.vid.gov.lv/lv/e-rekini",
-    "source_checked_at": "2026-12-02",
-    "r18": true
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
   },
   {
     "country": "north-macedonia",
@@ -2462,15 +2516,15 @@
     "r18": false
   },
   {
-    "country": "netherlands",
-    "name": "Netherlands",
-    "slug": "netherlands",
+    "country": "luxembourg",
+    "name": "Luxembourg",
+    "slug": "luxembourg",
     "scope": null,
     "flow": null,
     "date": "2028-07-01",
     "date_precision": "day",
     "date_label": "1 July 2028",
-    "status": "announced",
+    "status": "voluntary",
     "requirement": null,
     "jurisdiction_code": null,
     "trust_label": "unclassified",
@@ -2647,6 +2701,24 @@
     "date_precision": "day",
     "date_label": "1 January 2029",
     "status": "announced",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
+    "country": "luxembourg",
+    "name": "Luxembourg",
+    "slug": "luxembourg",
+    "scope": null,
+    "flow": null,
+    "date": "2029-01-01",
+    "date_precision": "day",
+    "date_label": "1 January 2029",
+    "status": "voluntary",
     "requirement": null,
     "jurisdiction_code": null,
     "trust_label": "unclassified",
@@ -3007,11 +3079,11 @@
         "url": "https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-26"
       }
     ],
     "source_url": "https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html",
-    "source_checked_at": "2026-12-02",
+    "source_checked_at": "2026-12-26",
     "r18": false
   },
   {
@@ -3075,11 +3147,11 @@
         "url": "https://eur-lex.europa.eu/eli/dir/2025/516/oj",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-26"
       }
     ],
     "source_url": "https://eur-lex.europa.eu/eli/dir/2025/516/oj",
-    "source_checked_at": "2026-12-02",
+    "source_checked_at": "2026-12-26",
     "r18": false
   },
   {
@@ -3118,11 +3190,11 @@
         "url": "https://www.financnasprava.sk/_img/pfsedit/Dokumenty_PFS/Zverejnovanie_dok/Dane/Novinky_leg/Nepriame_dane/2026/2026.03.25_001_DPH_2026_I.pdf",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-26"
       }
     ],
     "source_url": "https://www.financnasprava.sk/_img/pfsedit/Dokumenty_PFS/Zverejnovanie_dok/Dane/Novinky_leg/Nepriame_dane/2026/2026.03.25_001_DPH_2026_I.pdf",
-    "source_checked_at": "2026-12-02",
+    "source_checked_at": "2026-12-26",
     "r18": false
   },
   {
