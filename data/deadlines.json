@@ -18,89 +18,68 @@
     "r18": false
   },
   {
-    "country": "philippines",
-    "name": "Philippines",
-    "slug": "philippines",
-    "scope": "e-invoicing",
-    "flow": "b2b",
-    "date": "2026-12-31",
-    "date_precision": "day",
-    "date_label": "enforceable issuance 31 December 2026 (Stage 1 rollout began March 2026; original date 14 March 2026)",
-    "status": "phasing",
-    "requirement": "einvoicing",
-    "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://bir-cdn.bir.gov.ph/BIR/pdf/RR%20No.%2026-2025.pdf",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-02"
-      }
-    ],
-    "source_url": "https://bir-cdn.bir.gov.ph/BIR/pdf/RR%20No.%2026-2025.pdf",
-    "source_checked_at": "2026-12-02",
-    "r18": false
-  },
-  {
-    "country": "philippines",
-    "name": "Philippines",
-    "slug": "philippines",
-    "scope": "e-invoicing",
-    "flow": "b2c",
-    "date": "2026-12-31",
-    "date_precision": "day",
-    "date_label": "enforceable issuance 31 December 2026",
-    "status": "phasing",
-    "requirement": "einvoicing",
-    "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://bir-cdn.bir.gov.ph/BIR/pdf/RR%20No.%2026-2025.pdf",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-02"
-      }
-    ],
-    "source_url": "https://bir-cdn.bir.gov.ph/BIR/pdf/RR%20No.%2026-2025.pdf",
-    "source_checked_at": "2026-12-02",
-    "r18": true
-  },
-  {
-    "country": "philippines",
-    "name": "Philippines",
-    "slug": "philippines",
-    "scope": "e-invoicing",
-    "flow": "b2g",
-    "date": "2026-12-31",
-    "date_precision": "day",
-    "date_label": "enforceable issuance 31 December 2026",
-    "status": "phasing",
-    "requirement": "einvoicing",
-    "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://bir-cdn.bir.gov.ph/BIR/pdf/RR%20No.%2026-2025.pdf",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-02"
-      }
-    ],
-    "source_url": "https://bir-cdn.bir.gov.ph/BIR/pdf/RR%20No.%2026-2025.pdf",
-    "source_checked_at": "2026-12-02",
-    "r18": false
-  },
-  {
-    "country": "saudi-arabia",
-    "name": "Saudi Arabia",
-    "slug": "saudi-arabia",
+    "country": "lithuania",
+    "name": "Lithuania",
+    "slug": "lithuania",
     "scope": null,
     "flow": null,
-    "date": "2026-12-31",
-    "date_precision": "day",
-    "date_label": "31 December 2026",
+    "date": "2026-12-01",
+    "date_precision": "month",
+    "date_label": "December 2026",
+    "status": "proposed",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
+    "country": "mexico",
+    "name": "Mexico",
+    "slug": "mexico",
+    "scope": null,
+    "flow": null,
+    "date": "2026-12-01",
+    "date_precision": "month",
+    "date_label": "December 2026",
+    "status": "live",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
+    "country": "nigeria",
+    "name": "Nigeria",
+    "slug": "nigeria",
+    "scope": null,
+    "flow": null,
+    "date": "2026-12-01",
+    "date_precision": "month",
+    "date_label": "December 2026",
+    "status": "phasing",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
+    "country": "romania",
+    "name": "Romania",
+    "slug": "romania",
+    "scope": null,
+    "flow": null,
+    "date": "2026-12-01",
+    "date_precision": "month",
+    "date_label": "December 2026",
     "status": "live",
     "requirement": null,
     "jurisdiction_code": null,
@@ -399,24 +378,6 @@
     "r18": false
   },
   {
-    "country": "lithuania",
-    "name": "Lithuania",
-    "slug": "lithuania",
-    "scope": null,
-    "flow": null,
-    "date": "2026-01-01",
-    "date_precision": "year",
-    "date_label": "2026",
-    "status": "proposed",
-    "requirement": null,
-    "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
-    "r18": false
-  },
-  {
     "country": "luxembourg",
     "name": "Luxembourg",
     "slug": "luxembourg",
@@ -525,6 +486,24 @@
     "r18": false
   },
   {
+    "country": "oman",
+    "name": "Oman",
+    "slug": "oman",
+    "scope": null,
+    "flow": null,
+    "date": "2026-01-01",
+    "date_precision": "year",
+    "date_label": "2026",
+    "status": "announced",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
     "country": "pakistan",
     "name": "Pakistan",
     "slug": "pakistan",
@@ -597,6 +576,24 @@
     "r18": false
   },
   {
+    "country": "south-africa",
+    "name": "South Africa",
+    "slug": "south-africa",
+    "scope": null,
+    "flow": null,
+    "date": "2026-01-01",
+    "date_precision": "year",
+    "date_label": "2026",
+    "status": "proposed",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
     "country": "sri-lanka",
     "name": "Sri Lanka",
     "slug": "sri-lanka",
@@ -642,24 +639,6 @@
     "date_precision": "year",
     "date_label": "2026",
     "status": "none",
-    "requirement": null,
-    "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
-    "r18": false
-  },
-  {
-    "country": "united-kingdom",
-    "name": "United Kingdom",
-    "slug": "united-kingdom",
-    "scope": null,
-    "flow": null,
-    "date": "2026-01-01",
-    "date_precision": "year",
-    "date_label": "2026",
-    "status": "announced",
     "requirement": null,
     "jurisdiction_code": null,
     "trust_label": "unclassified",
@@ -755,15 +734,40 @@
     "trust_label": "Official",
     "sources": [
       {
-        "url": "https://www.porezna.gov.hr/hr/e-racun",
+        "url": "https://porezna.gov.hr/fiskalizacija/bezgotovinski-racuni/eracun",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-27"
       }
     ],
-    "source_url": "https://www.porezna.gov.hr/hr/e-racun",
-    "source_checked_at": "2026-12-02",
+    "source_url": "https://porezna.gov.hr/fiskalizacija/bezgotovinski-racuni/eracun",
+    "source_checked_at": "2026-12-27",
     "r18": true
+  },
+  {
+    "country": "czechia",
+    "name": "Czechia",
+    "slug": "czechia",
+    "scope": "digital-reporting",
+    "flow": "b2c",
+    "date": "2027-01-01",
+    "date_precision": "day",
+    "date_label": "1 January 2027",
+    "status": "announced",
+    "requirement": "ereporting",
+    "jurisdiction_code": null,
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://eet.gov.cz/cs/informacni-servis",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-27"
+      }
+    ],
+    "source_url": "https://eet.gov.cz/cs/informacni-servis",
+    "source_checked_at": "2026-12-27",
+    "r18": false
   },
   {
     "country": "germany",
@@ -791,6 +795,24 @@
     "r18": true
   },
   {
+    "country": "hungary",
+    "name": "Hungary",
+    "slug": "hungary",
+    "scope": null,
+    "flow": null,
+    "date": "2027-01-01",
+    "date_precision": "day",
+    "date_label": "1 January 2027",
+    "status": "voluntary",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
     "country": "india",
     "name": "India",
     "slug": "india",
@@ -814,6 +836,24 @@
     "source_url": "https://tutorial.gst.gov.in/einvoice/files/Notification_No._04_2026.pdf",
     "source_checked_at": "2026-12-02",
     "r18": true
+  },
+  {
+    "country": "italy",
+    "name": "Italy",
+    "slug": "italy",
+    "scope": null,
+    "flow": null,
+    "date": "2027-01-01",
+    "date_precision": "day",
+    "date_label": "1 January 2027",
+    "status": "live",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
   },
   {
     "country": "new-zealand",
@@ -841,43 +881,6 @@
     "r18": true
   },
   {
-    "country": "norway",
-    "name": "Norway",
-    "slug": "norway",
-    "scope": "e-invoicing",
-    "flow": "b2b",
-    "date": "2027-01-01",
-    "date_precision": "day",
-    "date_label": "1 January 2027",
-    "status": "announced",
-    "requirement": "einvoicing",
-    "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://lovdata.no/nav/forskrift/2026-09-25-1913",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.skatteetaten.no/en/rettskilder/type/uttalelser/uttalelser/forskrifter-til-lovendringer-om-digital-bokforing-og-e-fakturering/",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.regjeringen.no/no/aktuelt/nye-lovregler-om-e-fakturering-i-naringslivet-og-enkelte-andre-lovendringer-pa-finansmarkedsomradet-settes-i-kraft/id3166726/",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": "2026-10-08"
-      }
-    ],
-    "source_url": "https://www.regjeringen.no/no/aktuelt/nye-lovregler-om-e-fakturering-i-naringslivet-og-enkelte-andre-lovendringer-pa-finansmarkedsomradet-settes-i-kraft/id3166726/",
-    "source_checked_at": "2026-10-08",
-    "r18": true
-  },
-  {
     "country": "poland",
     "name": "Poland",
     "slug": "poland",
@@ -885,20 +888,13 @@
     "flow": "b2b",
     "date": "2027-01-01",
     "date_precision": "day",
-    "date_label": "1 January 2027 — KSeF monetary penalties (current law)",
+    "date_label": "1 January 2027 — KSeF number on payments",
     "status": "announced",
     "requirement": "other",
     "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://www.gov.pl/web/kas/przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-24"
-      }
-    ],
-    "source_url": "https://www.gov.pl/web/kas/przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r",
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
     "source_checked_at": "2026-12-24",
     "r18": true
   },
@@ -924,26 +920,69 @@
     "country": "portugal",
     "name": "Portugal",
     "slug": "portugal",
-    "scope": "e-invoicing",
-    "flow": "b2g",
+    "scope": null,
+    "flow": null,
     "date": "2027-01-01",
     "date_precision": "day",
-    "date_label": "From 1 January 2027",
+    "date_label": "1 January 2027",
+    "status": "voluntary",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
+    "country": "serbia",
+    "name": "Serbia",
+    "slug": "serbia",
+    "scope": "digital-reporting",
+    "flow": "b2b",
+    "date": "2027-01-01",
+    "date_precision": "day",
+    "date_label": "January 2027 tax period (quarterly filers: January to March 2027)",
+    "status": "announced",
+    "requirement": "ereporting",
+    "jurisdiction_code": null,
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://www.efaktura.gov.rs/tekst/11500/preliminarna-poreska-prijava-pdv.php",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-27"
+      }
+    ],
+    "source_url": "https://www.efaktura.gov.rs/tekst/11500/preliminarna-poreska-prijava-pdv.php",
+    "source_checked_at": "2026-12-27",
+    "r18": false
+  },
+  {
+    "country": "slovakia",
+    "name": "Slovakia",
+    "slug": "slovakia",
+    "scope": "e-invoicing",
+    "flow": "b2b",
+    "date": "2027-01-01",
+    "date_precision": "day",
+    "date_label": "1 January 2027",
     "status": "announced",
     "requirement": "einvoicing",
     "jurisdiction_code": null,
     "trust_label": "Official",
     "sources": [
       {
-        "url": "https://ec.europa.eu/digital-building-blocks/sites/spaces/DIGITAL/pages/467108897/eInvoicing+in+Portugal",
+        "url": "https://www.financnasprava.sk/_img/pfsedit/Dokumenty_PFS/Zverejnovanie_dok/Dane/Novinky_leg/Nepriame_dane/2026/2026.03.25_001_DPH_2026_I.pdf",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-26"
       }
     ],
-    "source_url": "https://ec.europa.eu/digital-building-blocks/sites/spaces/DIGITAL/pages/467108897/eInvoicing+in+Portugal",
-    "source_checked_at": "2026-12-02",
-    "r18": true
+    "source_url": "https://www.financnasprava.sk/_img/pfsedit/Dokumenty_PFS/Zverejnovanie_dok/Dane/Novinky_leg/Nepriame_dane/2026/2026.03.25_001_DPH_2026_I.pdf",
+    "source_checked_at": "2026-12-26",
+    "r18": false
   },
   {
     "country": "slovakia",
@@ -975,31 +1014,6 @@
     "name": "Slovakia",
     "slug": "slovakia",
     "scope": "e-invoicing",
-    "flow": "b2b",
-    "date": "2027-01-01",
-    "date_precision": "day",
-    "date_label": "1 January 2027",
-    "status": "announced",
-    "requirement": "einvoicing",
-    "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://www.financnasprava.sk/_img/pfsedit/Dokumenty_PFS/Zverejnovanie_dok/Dane/Novinky_leg/Nepriame_dane/2026/2026.03.25_001_DPH_2026_I.pdf",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-26"
-      }
-    ],
-    "source_url": "https://www.financnasprava.sk/_img/pfsedit/Dokumenty_PFS/Zverejnovanie_dok/Dane/Novinky_leg/Nepriame_dane/2026/2026.03.25_001_DPH_2026_I.pdf",
-    "source_checked_at": "2026-12-26",
-    "r18": false
-  },
-  {
-    "country": "slovakia",
-    "name": "Slovakia",
-    "slug": "slovakia",
-    "scope": "e-invoicing",
     "flow": "b2g",
     "date": "2027-01-01",
     "date_precision": "day",
@@ -1021,21 +1035,28 @@
     "r18": true
   },
   {
-    "country": "sweden",
-    "name": "Sweden",
-    "slug": "sweden",
-    "scope": null,
-    "flow": null,
+    "country": "turkey",
+    "name": "Türkiye",
+    "slug": "turkey",
+    "scope": "digital-reporting",
+    "flow": "b2b",
     "date": "2027-01-01",
-    "date_precision": "month",
-    "date_label": "January 2027",
-    "status": "voluntary",
-    "requirement": null,
+    "date_precision": "day",
+    "date_label": "all invoices from 1 January 2027 (above TRY 3,000 until 31 December 2026)",
+    "status": "announced",
+    "requirement": "ereporting",
     "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=MEVZUAT_TEBLIGLER%2FUNIVERSAL%2F2026%2FMEVZUAT_TEBLIGLER_2026_VukTeb509_Guncel.pdf",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-27"
+      }
+    ],
+    "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=MEVZUAT_TEBLIGLER%2FUNIVERSAL%2F2026%2FMEVZUAT_TEBLIGLER_2026_VukTeb509_Guncel.pdf",
+    "source_checked_at": "2026-12-27",
     "r18": false
   },
   {
@@ -1107,6 +1128,60 @@
     "r18": true
   },
   {
+    "country": "vietnam",
+    "name": "Vietnam",
+    "slug": "vietnam",
+    "scope": null,
+    "flow": null,
+    "date": "2027-01-01",
+    "date_precision": "day",
+    "date_label": "1 January 2027",
+    "status": "live",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
+    "country": "italy",
+    "name": "Italy",
+    "slug": "italy",
+    "scope": null,
+    "flow": null,
+    "date": "2027-01-11",
+    "date_precision": "day",
+    "date_label": "11 January 2027",
+    "status": "live",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
+    "country": "united-kingdom",
+    "name": "United Kingdom",
+    "slug": "united-kingdom",
+    "scope": null,
+    "flow": null,
+    "date": "2027-01-20",
+    "date_precision": "day",
+    "date_label": "20 January 2027",
+    "status": "announced",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
     "country": "netherlands",
     "name": "Netherlands",
     "slug": "netherlands",
@@ -1160,11 +1235,11 @@
         "url": "https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-27"
       }
     ],
     "source_url": "https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx",
-    "source_checked_at": "2026-12-02",
+    "source_checked_at": "2026-12-27",
     "r18": true
   },
   {
@@ -1211,6 +1286,24 @@
     "r18": false
   },
   {
+    "country": "brazil",
+    "name": "Brazil",
+    "slug": "brazil",
+    "scope": null,
+    "flow": null,
+    "date": "2027-03-01",
+    "date_precision": "day",
+    "date_label": "1 March 2027",
+    "status": "live",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
     "country": "denmark",
     "name": "Denmark",
     "slug": "denmark",
@@ -1229,15 +1322,15 @@
     "r18": false
   },
   {
-    "country": "nigeria",
-    "name": "Nigeria",
-    "slug": "nigeria",
+    "country": "italy",
+    "name": "Italy",
+    "slug": "italy",
     "scope": null,
     "flow": null,
-    "date": "2027-03-01",
-    "date_precision": "month",
-    "date_label": "March 2027",
-    "status": "phasing",
+    "date": "2027-03-31",
+    "date_precision": "day",
+    "date_label": "31 March 2027",
+    "status": "live",
     "requirement": null,
     "jurisdiction_code": null,
     "trust_label": "unclassified",
@@ -1438,7 +1531,7 @@
     "flow": "b2b",
     "date": "2027-04-01",
     "date_precision": "day",
-    "date_label": "1 April 2027 (draft — mandatory for VAT-registered)",
+    "date_label": "1 April 2027 (draft, not yet law)",
     "status": "proposed",
     "requirement": "einvoicing",
     "jurisdiction_code": null,
@@ -1448,17 +1541,47 @@
         "url": "https://ener.gov.mk/Default.aspx?item=pub_regulation&subitem=view_reg_detail&itemid=123632",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-10-08"
-      },
-      {
-        "url": "https://kpmg.com/mk/en/insights/2026/03/draft-law-on-electronic-invoicing-published-in-north-macedonia.html",
-        "tier": 2,
-        "source_date": null,
-        "checked_at": null
+        "checked_at": "2026-12-27"
       }
     ],
     "source_url": "https://ener.gov.mk/Default.aspx?item=pub_regulation&subitem=view_reg_detail&itemid=123632",
-    "source_checked_at": "2026-10-08",
+    "source_checked_at": "2026-12-27",
+    "r18": false
+  },
+  {
+    "country": "philippines",
+    "name": "Philippines",
+    "slug": "philippines",
+    "scope": null,
+    "flow": null,
+    "date": "2027-04-01",
+    "date_precision": "month",
+    "date_label": "April 2027",
+    "status": "announced",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
+    "country": "kenya",
+    "name": "Kenya",
+    "slug": "kenya",
+    "scope": null,
+    "flow": null,
+    "date": "2027-06-30",
+    "date_precision": "day",
+    "date_label": "30 June 2027",
+    "status": "live",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
     "r18": false
   },
   {
@@ -1523,79 +1646,22 @@
     "r18": false
   },
   {
-    "country": "nigeria",
-    "name": "Nigeria",
-    "slug": "nigeria",
-    "scope": "e-invoicing",
-    "flow": "b2b",
+    "country": "hungary",
+    "name": "Hungary",
+    "slug": "hungary",
+    "scope": null,
+    "flow": null,
     "date": "2027-07-01",
     "date_precision": "day",
-    "date_label": "Go live 1 July 2027; enforcement January to March 2028 (earlier expectation was 1 January 2026 for small VAT-registered businesses)",
-    "status": "announced",
-    "requirement": "einvoicing",
+    "date_label": "1 July 2027",
+    "status": "voluntary",
+    "requirement": null,
     "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://einvoice.nrs.gov.ng/terms-of-service",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-02"
-      }
-    ],
-    "source_url": "https://einvoice.nrs.gov.ng/terms-of-service",
-    "source_checked_at": "2026-12-02",
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
     "r18": false
-  },
-  {
-    "country": "nigeria",
-    "name": "Nigeria",
-    "slug": "nigeria",
-    "scope": "digital-reporting",
-    "flow": "b2c",
-    "date": "2027-07-01",
-    "date_precision": "day",
-    "date_label": "Aligned to emerging taxpayer go live 1 July 2027",
-    "status": "announced",
-    "requirement": "ereporting",
-    "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://einvoice.nrs.gov.ng/terms-of-service",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-02"
-      }
-    ],
-    "source_url": "https://einvoice.nrs.gov.ng/terms-of-service",
-    "source_checked_at": "2026-12-02",
-    "r18": false
-  },
-  {
-    "country": "nigeria",
-    "name": "Nigeria",
-    "slug": "nigeria",
-    "scope": "e-invoicing",
-    "flow": "b2g",
-    "date": "2027-07-01",
-    "date_precision": "day",
-    "date_label": "Go live 1 July 2027; enforcement January to March 2028",
-    "status": "announced",
-    "requirement": "einvoicing",
-    "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://einvoice.nrs.gov.ng/terms-of-service",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-02"
-      }
-    ],
-    "source_url": "https://einvoice.nrs.gov.ng/terms-of-service",
-    "source_checked_at": "2026-12-02",
-    "r18": true
   },
   {
     "country": "north-macedonia",
@@ -1605,7 +1671,7 @@
     "flow": "b2b",
     "date": "2027-07-01",
     "date_precision": "day",
-    "date_label": "1 July 2027 (draft — non-VAT legal entities)",
+    "date_label": "1 July 2027 (draft, not yet law)",
     "status": "proposed",
     "requirement": "einvoicing",
     "jurisdiction_code": null,
@@ -1615,30 +1681,60 @@
         "url": "https://ener.gov.mk/Default.aspx?item=pub_regulation&subitem=view_reg_detail&itemid=123632",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-10-08"
-      },
-      {
-        "url": "https://kpmg.com/mk/en/insights/2026/03/draft-law-on-electronic-invoicing-published-in-north-macedonia.html",
-        "tier": 2,
-        "source_date": null,
-        "checked_at": null
+        "checked_at": "2026-12-27"
       }
     ],
     "source_url": "https://ener.gov.mk/Default.aspx?item=pub_regulation&subitem=view_reg_detail&itemid=123632",
-    "source_checked_at": "2026-10-08",
+    "source_checked_at": "2026-12-27",
+    "r18": false
+  },
+  {
+    "country": "serbia",
+    "name": "Serbia",
+    "slug": "serbia",
+    "scope": null,
+    "flow": null,
+    "date": "2027-07-01",
+    "date_precision": "day",
+    "date_label": "1 July 2027",
+    "status": "live",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
+    "country": "turkey",
+    "name": "Türkiye",
+    "slug": "turkey",
+    "scope": null,
+    "flow": null,
+    "date": "2027-07-01",
+    "date_precision": "day",
+    "date_label": "1 July 2027",
+    "status": "phasing",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
     "r18": false
   },
   {
     "country": "uae",
     "name": "United Arab Emirates",
     "slug": "uae",
-    "scope": "other",
+    "scope": "e-invoicing",
     "flow": "b2b",
     "date": "2027-07-01",
     "date_precision": "day",
-    "date_label": "Implement by 1 July 2027; ASP by 31 March 2027",
+    "date_label": "1 July 2027",
     "status": "announced",
-    "requirement": "other",
+    "requirement": "einvoicing",
     "jurisdiction_code": null,
     "trust_label": "Official",
     "sources": [
@@ -1657,13 +1753,13 @@
     "country": "uae",
     "name": "United Arab Emirates",
     "slug": "uae",
-    "scope": "e-invoicing",
+    "scope": "other",
     "flow": "b2b",
     "date": "2027-07-01",
     "date_precision": "day",
-    "date_label": "1 July 2027",
+    "date_label": "Implement by 1 July 2027; ASP by 31 March 2027",
     "status": "announced",
-    "requirement": "einvoicing",
+    "requirement": "other",
     "jurisdiction_code": null,
     "trust_label": "Official",
     "sources": [
@@ -1735,115 +1831,6 @@
     "r18": true
   },
   {
-    "country": "bosnia-and-herzegovina",
-    "name": "Bosnia & Herzegovina",
-    "slug": "bosnia-and-herzegovina",
-    "scope": "e-invoicing",
-    "flow": "b2b",
-    "date": "2027-08-31",
-    "date_precision": "day",
-    "date_label": "no later than 31 August 2027 (after bylaws and infrastructure)",
-    "status": "announced",
-    "requirement": "einvoicing",
-    "jurisdiction_code": "BA-BIH",
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
-    "r18": false
-  },
-  {
-    "country": "bosnia-and-herzegovina",
-    "name": "Bosnia & Herzegovina",
-    "slug": "bosnia-and-herzegovina",
-    "scope": "e-invoicing",
-    "flow": "b2b",
-    "date": "2027-08-31",
-    "date_precision": "day",
-    "date_label": "Under preparation; FBiH apply by 31 Aug 2027",
-    "status": "announced",
-    "requirement": "einvoicing",
-    "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/02/bosnia-herzegovina-legislation-electronic-transaction-recording-games-chance-vat.html",
-        "tier": 2,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://europe.thomsonreuters.com/compliance/regulatory-updates/bosnia-herzegovina",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.fiscal-requirements.com/news/5321",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.vatupdate.com/2026/05/03/bosnia-and-herzegovina-mandates-e-invoicing-and-real-time-reporting-under-new-fiscalization-law/",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://regfollower.com/bosnia-and-herzegovina-enacts-mandatory-e-invoicing/",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.uino.gov.ba/portal/en",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": null
-      }
-    ],
-    "source_url": "https://kpmg.com/us/en/taxnewsflash/news/2026/02/bosnia-herzegovina-legislation-electronic-transaction-recording-games-chance-vat.html",
-    "source_checked_at": null,
-    "r18": true
-  },
-  {
-    "country": "bosnia-and-herzegovina",
-    "name": "Bosnia & Herzegovina",
-    "slug": "bosnia-and-herzegovina",
-    "scope": "digital-reporting",
-    "flow": "b2c",
-    "date": "2027-08-31",
-    "date_precision": "day",
-    "date_label": "no later than 31 August 2027 (after bylaws and infrastructure)",
-    "status": "announced",
-    "requirement": "ereporting",
-    "jurisdiction_code": "BA-BIH",
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
-    "r18": false
-  },
-  {
-    "country": "bosnia-and-herzegovina",
-    "name": "Bosnia & Herzegovina",
-    "slug": "bosnia-and-herzegovina",
-    "scope": "e-invoicing",
-    "flow": "b2g",
-    "date": "2027-08-31",
-    "date_precision": "day",
-    "date_label": "no later than 31 August 2027 (after bylaws and infrastructure)",
-    "status": "announced",
-    "requirement": "einvoicing",
-    "jurisdiction_code": "BA-BIH",
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
-    "r18": false
-  },
-  {
     "country": "france",
     "name": "France",
     "slug": "france",
@@ -1876,7 +1863,7 @@
     "flow": "b2g",
     "date": "2027-10-01",
     "date_precision": "day",
-    "date_label": "1 October 2027 (draft — public sector / NBRNM)",
+    "date_label": "1 October 2027 (draft, not yet law)",
     "status": "proposed",
     "requirement": "einvoicing",
     "jurisdiction_code": null,
@@ -1886,17 +1873,11 @@
         "url": "https://ener.gov.mk/Default.aspx?item=pub_regulation&subitem=view_reg_detail&itemid=123632",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-10-08"
-      },
-      {
-        "url": "https://kpmg.com/mk/en/insights/2026/03/draft-law-on-electronic-invoicing-published-in-north-macedonia.html",
-        "tier": 2,
-        "source_date": null,
-        "checked_at": null
+        "checked_at": "2026-12-27"
       }
     ],
     "source_url": "https://ener.gov.mk/Default.aspx?item=pub_regulation&subitem=view_reg_detail&itemid=123632",
-    "source_checked_at": "2026-10-08",
+    "source_checked_at": "2026-12-27",
     "r18": false
   },
   {
@@ -1922,6 +1903,24 @@
     ],
     "source_url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/einvoicing-accredited-service-providers-asps/",
     "source_checked_at": "2026-12-02",
+    "r18": false
+  },
+  {
+    "country": "united-kingdom",
+    "name": "United Kingdom",
+    "slug": "united-kingdom",
+    "scope": null,
+    "flow": null,
+    "date": "2027-10-01",
+    "date_precision": "month",
+    "date_label": "October 2027",
+    "status": "announced",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
     "r18": false
   },
   {
@@ -1966,9 +1965,9 @@
     "slug": "sweden",
     "scope": null,
     "flow": null,
-    "date": "2027-11-01",
-    "date_precision": "month",
-    "date_label": "November 2027",
+    "date": "2027-11-30",
+    "date_precision": "day",
+    "date_label": "30 November 2027",
     "status": "voluntary",
     "requirement": null,
     "jurisdiction_code": null,
@@ -2033,6 +2032,24 @@
     "r18": false
   },
   {
+    "country": "portugal",
+    "name": "Portugal",
+    "slug": "portugal",
+    "scope": null,
+    "flow": null,
+    "date": "2027-12-31",
+    "date_precision": "day",
+    "date_label": "31 December 2027",
+    "status": "voluntary",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
     "country": "algeria",
     "name": "Algeria",
     "slug": "algeria",
@@ -2069,24 +2086,6 @@
     "r18": false
   },
   {
-    "country": "bosnia-and-herzegovina",
-    "name": "Bosnia & Herzegovina",
-    "slug": "bosnia-and-herzegovina",
-    "scope": null,
-    "flow": null,
-    "date": "2027-01-01",
-    "date_precision": "year",
-    "date_label": "2027",
-    "status": "announced",
-    "requirement": null,
-    "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
-    "r18": false
-  },
-  {
     "country": "cambodia",
     "name": "Cambodia",
     "slug": "cambodia",
@@ -2105,9 +2104,9 @@
     "r18": false
   },
   {
-    "country": "czechia",
-    "name": "Czechia",
-    "slug": "czechia",
+    "country": "japan",
+    "name": "Japan",
+    "slug": "japan",
     "scope": null,
     "flow": null,
     "date": "2027-01-01",
@@ -2195,40 +2194,15 @@
     "r18": false
   },
   {
-    "country": "philippines",
-    "name": "Philippines",
-    "slug": "philippines",
-    "scope": "e-invoicing",
-    "flow": "b2b",
-    "date": "2027-01-01",
-    "date_precision": "year",
-    "date_label": "expected later in 2027, BIR readiness dependent",
-    "status": "announced",
-    "requirement": "einvoicing",
-    "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://bir-cdn.bir.gov.ph/BIR/pdf/RR%20No.%2026-2025.pdf",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-02"
-      }
-    ],
-    "source_url": "https://bir-cdn.bir.gov.ph/BIR/pdf/RR%20No.%2026-2025.pdf",
-    "source_checked_at": "2026-12-02",
-    "r18": false
-  },
-  {
-    "country": "serbia",
-    "name": "Serbia",
-    "slug": "serbia",
+    "country": "south-africa",
+    "name": "South Africa",
+    "slug": "south-africa",
     "scope": null,
     "flow": null,
     "date": "2027-01-01",
     "date_precision": "year",
     "date_label": "2027",
-    "status": "live",
+    "status": "proposed",
     "requirement": null,
     "jurisdiction_code": null,
     "trust_label": "unclassified",
@@ -2247,6 +2221,24 @@
     "date_precision": "year",
     "date_label": "2027",
     "status": "none",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
+    "country": "united-kingdom",
+    "name": "United Kingdom",
+    "slug": "united-kingdom",
+    "scope": null,
+    "flow": null,
+    "date": "2027-01-01",
+    "date_precision": "year",
+    "date_label": "2027",
+    "status": "announced",
     "requirement": null,
     "jurisdiction_code": null,
     "trust_label": "unclassified",
@@ -2299,24 +2291,6 @@
     "r18": false
   },
   {
-    "country": "denmark",
-    "name": "Denmark",
-    "slug": "denmark",
-    "scope": null,
-    "flow": null,
-    "date": "2028-01-01",
-    "date_precision": "day",
-    "date_label": "1 January 2028",
-    "status": "voluntary",
-    "requirement": null,
-    "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
-    "r18": false
-  },
-  {
     "country": "germany",
     "name": "Germany",
     "slug": "germany",
@@ -2345,31 +2319,6 @@
     "country": "latvia",
     "name": "Latvia",
     "slug": "latvia",
-    "scope": "e-invoicing",
-    "flow": "b2b",
-    "date": "2028-01-01",
-    "date_precision": "day",
-    "date_label": "1 January 2028",
-    "status": "announced",
-    "requirement": "einvoicing",
-    "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://www.vid.gov.lv/lv/e-rekini",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-02"
-      }
-    ],
-    "source_url": "https://www.vid.gov.lv/lv/e-rekini",
-    "source_checked_at": "2026-12-02",
-    "r18": true
-  },
-  {
-    "country": "latvia",
-    "name": "Latvia",
-    "slug": "latvia",
     "scope": "digital-reporting",
     "flow": "b2b",
     "date": "2028-01-01",
@@ -2384,12 +2333,37 @@
         "url": "https://www.vid.gov.lv/lv/e-rekini",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-27"
       }
     ],
     "source_url": "https://www.vid.gov.lv/lv/e-rekini",
-    "source_checked_at": "2026-12-02",
+    "source_checked_at": "2026-12-27",
     "r18": false
+  },
+  {
+    "country": "latvia",
+    "name": "Latvia",
+    "slug": "latvia",
+    "scope": "e-invoicing",
+    "flow": "b2b",
+    "date": "2028-01-01",
+    "date_precision": "day",
+    "date_label": "1 January 2028",
+    "status": "announced",
+    "requirement": "einvoicing",
+    "jurisdiction_code": null,
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://www.vid.gov.lv/lv/e-rekini",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-27"
+      }
+    ],
+    "source_url": "https://www.vid.gov.lv/lv/e-rekini",
+    "source_checked_at": "2026-12-27",
+    "r18": true
   },
   {
     "country": "luxembourg",
@@ -2417,7 +2391,7 @@
     "flow": "b2b",
     "date": "2028-01-01",
     "date_precision": "day",
-    "date_label": "1 January 2028 (draft — all remaining entities)",
+    "date_label": "1 January 2028 (draft, not yet law)",
     "status": "proposed",
     "requirement": "einvoicing",
     "jurisdiction_code": null,
@@ -2427,17 +2401,11 @@
         "url": "https://ener.gov.mk/Default.aspx?item=pub_regulation&subitem=view_reg_detail&itemid=123632",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-10-08"
-      },
-      {
-        "url": "https://kpmg.com/mk/en/insights/2026/03/draft-law-on-electronic-invoicing-published-in-north-macedonia.html",
-        "tier": 2,
-        "source_date": null,
-        "checked_at": null
+        "checked_at": "2026-12-27"
       }
     ],
     "source_url": "https://ener.gov.mk/Default.aspx?item=pub_regulation&subitem=view_reg_detail&itemid=123632",
-    "source_checked_at": "2026-10-08",
+    "source_checked_at": "2026-12-27",
     "r18": false
   },
   {
@@ -2483,11 +2451,11 @@
         "url": "https://www.gov.si/novice/2025-10-23-drzavni-zbor-sprejel-zakon-o-obvezni-uporabi-elektronskega-racuna/",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-27"
       }
     ],
     "source_url": "https://www.gov.si/novice/2025-10-23-drzavni-zbor-sprejel-zakon-o-obvezni-uporabi-elektronskega-racuna/",
-    "source_checked_at": "2026-12-02",
+    "source_checked_at": "2026-12-27",
     "r18": true
   },
   {
@@ -2497,22 +2465,22 @@
     "scope": "digital-reporting",
     "flow": "b2b",
     "date": "2028-04-01",
-    "date_precision": "month",
-    "date_label": "progressively from April 2028 to April 2031",
+    "date_precision": "day",
+    "date_label": "1 April 2028",
     "status": "announced",
     "requirement": "ereporting",
     "jurisdiction_code": null,
     "trust_label": "Official",
     "sources": [
       {
-        "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement",
+        "url": "https://www.iras.gov.sg/news-events/newsroom/committee-of-supply-2026--extension-of-gst-invoicenow-requirement-to-all-gst-registered-businesses-by-april-2031",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-27"
       }
     ],
-    "source_url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-invoicenow-requirement",
-    "source_checked_at": "2026-12-02",
+    "source_url": "https://www.iras.gov.sg/news-events/newsroom/committee-of-supply-2026--extension-of-gst-invoicenow-requirement-to-all-gst-registered-businesses-by-april-2031",
+    "source_checked_at": "2026-12-27",
     "r18": false
   },
   {
@@ -2534,34 +2502,16 @@
     "r18": false
   },
   {
-    "country": "spain",
-    "name": "Spain",
-    "slug": "spain",
-    "scope": "e-invoicing",
-    "flow": "b2b",
-    "date": "2028-10-06",
+    "country": "japan",
+    "name": "Japan",
+    "slug": "japan",
+    "scope": null,
+    "flow": null,
+    "date": "2028-10-01",
     "date_precision": "day",
-    "date_label": "6 October 2028",
-    "status": "announced",
-    "requirement": "einvoicing",
-    "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
-    "r18": false
-  },
-  {
-    "country": "spain",
-    "name": "Spain",
-    "slug": "spain",
-    "scope": "digital-reporting",
-    "flow": "b2b",
-    "date": "2028-10-06",
-    "date_precision": "day",
-    "date_label": "6 October 2028",
-    "status": "announced",
-    "requirement": "ereporting",
+    "date_label": "1 October 2028",
+    "status": "voluntary",
+    "requirement": null,
     "jurisdiction_code": null,
     "trust_label": "unclassified",
     "sources": [],
@@ -2588,6 +2538,42 @@
     "r18": false
   },
   {
+    "country": "spain",
+    "name": "Spain",
+    "slug": "spain",
+    "scope": "e-invoicing",
+    "flow": "b2b",
+    "date": "2028-10-06",
+    "date_precision": "day",
+    "date_label": "6 October 2028",
+    "status": "announced",
+    "requirement": "einvoicing",
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
+    "country": "spain",
+    "name": "Spain",
+    "slug": "spain",
+    "scope": "digital-reporting",
+    "flow": "b2b",
+    "date": "2028-10-06",
+    "date_precision": "day",
+    "date_label": "6 October 2028",
+    "status": "announced",
+    "requirement": "ereporting",
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
     "country": "ireland",
     "name": "Ireland",
     "slug": "ireland",
@@ -2605,12 +2591,30 @@
         "url": "https://www.revenue.ie/en/vat/vat-modernisation/documents/implementation-einvoice-2026.pdf",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-27"
       }
     ],
     "source_url": "https://www.revenue.ie/en/vat/vat-modernisation/documents/implementation-einvoice-2026.pdf",
-    "source_checked_at": "2026-12-02",
+    "source_checked_at": "2026-12-27",
     "r18": true
+  },
+  {
+    "country": "denmark",
+    "name": "Denmark",
+    "slug": "denmark",
+    "scope": null,
+    "flow": null,
+    "date": "2028-01-01",
+    "date_precision": "year",
+    "date_label": "2028",
+    "status": "voluntary",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
   },
   {
     "country": "lithuania",
@@ -2620,7 +2624,7 @@
     "flow": "b2b",
     "date": "2028-01-01",
     "date_precision": "year",
-    "date_label": "1 January 2028 per government plans; not yet enacted",
+    "date_label": "1 January 2028 (EC target, no law); no bill or draft",
     "status": "proposed",
     "requirement": "einvoicing",
     "jurisdiction_code": null,
@@ -2630,11 +2634,11 @@
         "url": "https://ec.europa.eu/digital-building-blocks/sites/spaces/einvoicingCFS/pages/956171293/2026+Lithuania+2026+eInvoicing+Country+Sheet",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-27"
       }
     ],
     "source_url": "https://ec.europa.eu/digital-building-blocks/sites/spaces/einvoicingCFS/pages/956171293/2026+Lithuania+2026+eInvoicing+Country+Sheet",
-    "source_checked_at": "2026-12-02",
+    "source_checked_at": "2026-12-27",
     "r18": false
   },
   {
@@ -2728,6 +2732,31 @@
     "r18": false
   },
   {
+    "country": "singapore",
+    "name": "Singapore",
+    "slug": "singapore",
+    "scope": "digital-reporting",
+    "flow": "b2b",
+    "date": "2029-04-01",
+    "date_precision": "day",
+    "date_label": "1 April 2029",
+    "status": "announced",
+    "requirement": "ereporting",
+    "jurisdiction_code": null,
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://www.iras.gov.sg/news-events/newsroom/committee-of-supply-2026--extension-of-gst-invoicenow-requirement-to-all-gst-registered-businesses-by-april-2031",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-27"
+      }
+    ],
+    "source_url": "https://www.iras.gov.sg/news-events/newsroom/committee-of-supply-2026--extension-of-gst-invoicenow-requirement-to-all-gst-registered-businesses-by-april-2031",
+    "source_checked_at": "2026-12-27",
+    "r18": false
+  },
+  {
     "country": "united-kingdom",
     "name": "United Kingdom",
     "slug": "united-kingdom",
@@ -2739,10 +2768,17 @@
     "status": "announced",
     "requirement": "einvoicing",
     "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/publications/e-invoicing-implementation-roadmap/roadmap-for-e-invoicing-implementation",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-27"
+      }
+    ],
+    "source_url": "https://www.gov.uk/government/publications/e-invoicing-implementation-roadmap/roadmap-for-e-invoicing-implementation",
+    "source_checked_at": "2026-12-27",
     "r18": false
   },
   {
@@ -2757,11 +2793,36 @@
     "status": "announced",
     "requirement": "einvoicing",
     "jurisdiction_code": null,
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/publications/e-invoicing-implementation-roadmap/roadmap-for-e-invoicing-implementation",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-27"
+      }
+    ],
+    "source_url": "https://www.gov.uk/government/publications/e-invoicing-implementation-roadmap/roadmap-for-e-invoicing-implementation",
+    "source_checked_at": "2026-12-27",
+    "r18": true
+  },
+  {
+    "country": "bosnia-and-herzegovina",
+    "name": "Bosnia & Herzegovina",
+    "slug": "bosnia-and-herzegovina",
+    "scope": null,
+    "flow": null,
+    "date": "2029-08-01",
+    "date_precision": "month",
+    "date_label": "August 2029",
+    "status": "announced",
+    "requirement": null,
+    "jurisdiction_code": null,
     "trust_label": "unclassified",
     "sources": [],
     "source_url": null,
     "source_checked_at": null,
-    "r18": true
+    "r18": false
   },
   {
     "country": "spain",
@@ -2788,8 +2849,8 @@
     "scope": null,
     "flow": null,
     "date": "2029-11-01",
-    "date_precision": "month",
-    "date_label": "November 2029",
+    "date_precision": "day",
+    "date_label": "1 November 2029",
     "status": "announced",
     "requirement": null,
     "jurisdiction_code": null,
@@ -2800,15 +2861,33 @@
     "r18": false
   },
   {
-    "country": "czechia",
-    "name": "Czechia",
-    "slug": "czechia",
+    "country": "brazil",
+    "name": "Brazil",
+    "slug": "brazil",
     "scope": null,
     "flow": null,
     "date": "2029-01-01",
     "date_precision": "year",
     "date_label": "2029",
-    "status": "voluntary",
+    "status": "live",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
+    "country": "south-africa",
+    "name": "South Africa",
+    "slug": "south-africa",
+    "scope": null,
+    "flow": null,
+    "date": "2029-01-01",
+    "date_precision": "year",
+    "date_label": "2029",
+    "status": "proposed",
     "requirement": null,
     "jurisdiction_code": null,
     "trust_label": "unclassified",
@@ -2833,6 +2912,31 @@
     "sources": [],
     "source_url": null,
     "source_checked_at": null,
+    "r18": false
+  },
+  {
+    "country": "singapore",
+    "name": "Singapore",
+    "slug": "singapore",
+    "scope": "digital-reporting",
+    "flow": "b2b",
+    "date": "2030-04-01",
+    "date_precision": "day",
+    "date_label": "1 April 2030",
+    "status": "announced",
+    "requirement": "ereporting",
+    "jurisdiction_code": null,
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://www.iras.gov.sg/news-events/newsroom/committee-of-supply-2026--extension-of-gst-invoicenow-requirement-to-all-gst-registered-businesses-by-april-2031",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-27"
+      }
+    ],
+    "source_url": "https://www.iras.gov.sg/news-events/newsroom/committee-of-supply-2026--extension-of-gst-invoicenow-requirement-to-all-gst-registered-businesses-by-april-2031",
+    "source_checked_at": "2026-12-27",
     "r18": false
   },
   {
@@ -2911,68 +3015,14 @@
     "trust_label": "Official",
     "sources": [
       {
-        "url": "https://ec.europa.eu/digital-building-blocks/sites/spaces/DIGITAL/pages/467108876/eInvoicing+in+Austria",
+        "url": "https://ec.europa.eu/digital-building-blocks/sites/spaces/einvoicingCFS/pages/956171272/2026+Austria+2026+eInvoicing+Country+Sheet",
         "tier": 1,
         "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.eu-einvoicing.com/austria",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://edicomgroup.com/blog/einvoicing-saft-reporting-austria",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.storecove.com/blog/en/e-invoicing-in-austria/amp/",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.b2brouter.net/global/international/austria/",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://free-com.eu/en/blog/e-invoicing-in-austria-the-most-important-information-summarized/",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.bmf.gv.at/en/topics/taxation/vat-assessment-refund-n.html",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.bmf.gv.at/en/topics/taxation/vat-assessment-refund-n/recording%2C-transmission-and-retention-obligations-for-payment-service-providers---Central-Electronic-System-of-Payment-Information-%28CESOP%29.html",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://taxation-customs.ec.europa.eu/taxation/vat/fight-against-vat-fraud/tackling-vat-fraud-e-commerce-cesop_en",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
-        "url": "https://www.eu-einvoicing.com/austria/regulations/e-invoicing-austria-complete-guide",
-        "tier": 3,
-        "source_date": null,
-        "checked_at": null
+        "checked_at": "2026-12-27"
       }
     ],
-    "source_url": "https://ec.europa.eu/digital-building-blocks/sites/spaces/DIGITAL/pages/467108876/eInvoicing+in+Austria",
-    "source_checked_at": null,
+    "source_url": "https://ec.europa.eu/digital-building-blocks/sites/spaces/einvoicingCFS/pages/956171272/2026+Austria+2026+eInvoicing+Country+Sheet",
+    "source_checked_at": "2026-12-27",
     "r18": false
   },
   {
@@ -2982,8 +3032,8 @@
     "scope": null,
     "flow": null,
     "date": "2030-07-01",
-    "date_precision": "day",
-    "date_label": "1 July 2030",
+    "date_precision": "month",
+    "date_label": "July 2030",
     "status": "voluntary",
     "requirement": null,
     "jurisdiction_code": null,
@@ -3087,24 +3137,6 @@
     "r18": false
   },
   {
-    "country": "hungary",
-    "name": "Hungary",
-    "slug": "hungary",
-    "scope": null,
-    "flow": null,
-    "date": "2030-07-01",
-    "date_precision": "day",
-    "date_label": "1 July 2030",
-    "status": "voluntary",
-    "requirement": null,
-    "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
-    "r18": false
-  },
-  {
     "country": "ireland",
     "name": "Ireland",
     "slug": "ireland",
@@ -3122,11 +3154,11 @@
         "url": "https://www.revenue.ie/en/vat/vida-vat-modernisation/vat-modernisation-timeline.aspx",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-27"
       }
     ],
     "source_url": "https://www.revenue.ie/en/vat/vida-vat-modernisation/vat-modernisation-timeline.aspx",
-    "source_checked_at": "2026-12-02",
+    "source_checked_at": "2026-12-27",
     "r18": false
   },
   {
@@ -3198,6 +3230,60 @@
     "r18": false
   },
   {
+    "country": "sweden",
+    "name": "Sweden",
+    "slug": "sweden",
+    "scope": null,
+    "flow": null,
+    "date": "2030-07-01",
+    "date_precision": "day",
+    "date_label": "1 July 2030",
+    "status": "voluntary",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
+    "country": "bosnia-and-herzegovina",
+    "name": "Bosnia & Herzegovina",
+    "slug": "bosnia-and-herzegovina",
+    "scope": null,
+    "flow": null,
+    "date": "2030-08-01",
+    "date_precision": "month",
+    "date_label": "August 2030",
+    "status": "announced",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
+    "country": "japan",
+    "name": "Japan",
+    "slug": "japan",
+    "scope": null,
+    "flow": null,
+    "date": "2030-10-01",
+    "date_precision": "day",
+    "date_label": "1 October 2030",
+    "status": "voluntary",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
     "country": "iceland",
     "name": "Iceland",
     "slug": "iceland",
@@ -3216,24 +3302,6 @@
     "r18": false
   },
   {
-    "country": "lithuania",
-    "name": "Lithuania",
-    "slug": "lithuania",
-    "scope": null,
-    "flow": null,
-    "date": "2030-01-01",
-    "date_precision": "year",
-    "date_label": "2030",
-    "status": "proposed",
-    "requirement": null,
-    "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
-    "r18": false
-  },
-  {
     "country": "south-africa",
     "name": "South Africa",
     "slug": "south-africa",
@@ -3241,69 +3309,83 @@
     "flow": "b2b",
     "date": "2030-01-01",
     "date_precision": "year",
-    "date_label": "Phased implementation commencing calendar 2030 (~36 months); voluntary pilot ~2029/30",
+    "date_label": "During calendar 2030 (indicative), over about 36 months",
     "status": "proposed",
     "requirement": "einvoicing",
     "jurisdiction_code": null,
     "trust_label": "Official",
     "sources": [
       {
-        "url": "https://www.sars.gov.za/media-release/sars-invites-public-input-on-a-new-digital-vat-model-to-modernise-vat-administration/",
+        "url": "https://www.sars.gov.za/wp-content/uploads/VAT-Modernisation-Consultation-Paper-August-2026.pdf",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-27"
       }
     ],
-    "source_url": "https://www.sars.gov.za/media-release/sars-invites-public-input-on-a-new-digital-vat-model-to-modernise-vat-administration/",
-    "source_checked_at": "2026-12-02",
+    "source_url": "https://www.sars.gov.za/wp-content/uploads/VAT-Modernisation-Consultation-Paper-August-2026.pdf",
+    "source_checked_at": "2026-12-27",
     "r18": false
   },
   {
-    "country": "switzerland",
-    "name": "Switzerland",
-    "slug": "switzerland",
-    "scope": null,
-    "flow": null,
+    "country": "south-africa",
+    "name": "South Africa",
+    "slug": "south-africa",
+    "scope": "e-invoicing",
+    "flow": "b2g",
     "date": "2030-01-01",
     "date_precision": "year",
-    "date_label": "2030",
-    "status": "voluntary",
-    "requirement": null,
+    "date_label": "During calendar 2030 (indicative), possibly alongside large business",
+    "status": "proposed",
+    "requirement": "einvoicing",
     "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://www.sars.gov.za/wp-content/uploads/VAT-Modernisation-Consultation-Paper-August-2026.pdf",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-27"
+      }
+    ],
+    "source_url": "https://www.sars.gov.za/wp-content/uploads/VAT-Modernisation-Consultation-Paper-August-2026.pdf",
+    "source_checked_at": "2026-12-27",
     "r18": false
   },
   {
     "country": "singapore",
     "name": "Singapore",
     "slug": "singapore",
-    "scope": null,
-    "flow": null,
+    "scope": "digital-reporting",
+    "flow": "b2b",
     "date": "2031-04-01",
-    "date_precision": "month",
-    "date_label": "April 2031",
-    "status": "voluntary",
-    "requirement": null,
+    "date_precision": "day",
+    "date_label": "1 April 2031",
+    "status": "announced",
+    "requirement": "ereporting",
     "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://www.iras.gov.sg/news-events/newsroom/committee-of-supply-2026--extension-of-gst-invoicenow-requirement-to-all-gst-registered-businesses-by-april-2031",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-27"
+      }
+    ],
+    "source_url": "https://www.iras.gov.sg/news-events/newsroom/committee-of-supply-2026--extension-of-gst-invoicenow-requirement-to-all-gst-registered-businesses-by-april-2031",
+    "source_checked_at": "2026-12-27",
     "r18": false
   },
   {
-    "country": "brazil",
-    "name": "Brazil",
-    "slug": "brazil",
+    "country": "japan",
+    "name": "Japan",
+    "slug": "japan",
     "scope": null,
     "flow": null,
-    "date": "2033-01-01",
-    "date_precision": "year",
-    "date_label": "2033",
-    "status": "live",
+    "date": "2031-10-01",
+    "date_precision": "day",
+    "date_label": "1 October 2031",
+    "status": "voluntary",
     "requirement": null,
     "jurisdiction_code": null,
     "trust_label": "unclassified",

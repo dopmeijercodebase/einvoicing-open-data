@@ -587,10 +587,10 @@
     ],
     "statusLabel": "Voluntary / partial · Live (B2G only)",
     "keyDate": "B2G issue since 1 January 2014",
-    "model": "Portal submission via USP / e-Rechnung.gv.at or Peppol eDelivery network",
-    "format": "ebInterface XML",
+    "model": "Submission via USP / e-Rechnung.gv.at or Peppol",
+    "format": "ebInterface 4.3 to 6.1 or UBL 2.1 (Peppol BIS Billing 3.0)",
     "authority": "Bundesministerium für Finanzen (BMF)",
-    "summary": "B2G e-invoicing is partial: since 18 April 2020 suppliers must send structured e-invoices to central government; sub-central authorities have no legal obligation to receive e-invoices; B2B and B2C e-invoicing are not mandated.",
+    "summary": "Suppliers to Austrian federal bodies have had to send structured e-invoices since 1 January 2014 under the IKTKonG, through the USP portal or Peppol to e-Rechnung.gv.at. Since 18 April 2019 for central contracting authorities, and 18 April 2020 for all others, contracting authorities must also be able to receive EN 16931 e-invoices in above-threshold procurement, but this creates no sending duty for suppliers. B2B and B2C e-invoicing remain voluntary, a PDF is a valid invoice with the customer's consent, and no domestic B2B mandate was announced in 2026.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -726,20 +726,20 @@
     "slug": "bahrain",
     "name": "Bahrain",
     "region": "Middle East",
-    "status": "announced",
+    "status": "proposed",
     "status_scope": null,
     "labels": null,
-    "statusLabel": "Announced — dated",
-    "keyDate": "No confirmed NBR effective date (programme in development)",
-    "model": "Clearance (two-phase ZATCA-aligned model anticipated)",
-    "format": "TBC (UBL-based format anticipated)",
+    "statusLabel": "Proposed",
+    "keyDate": "No regulation or start date published by the NBR",
+    "model": "Not yet defined",
+    "format": "Not yet defined",
     "authority": "National Bureau for Revenue (NBR)",
-    "summary": "Bahrain's National Bureau for Revenue has confirmed that a B2B e-invoicing mandate is in development, with a phased rollout anticipated to begin in 2026, large taxpayers first. The NBR issued a tender in 2023 for the central e-invoicing platform, ran a business consultation/survey through 2024-2025, and the 2025/26 Budget signalled the mandate alongside other tax reforms including a possible VAT rate increase from the current 10%. One concrete change has already landed: the prior requirement for tax-authority approval before issuing e-invoices has been removed, opening a voluntary runway for businesses that want to exchange structured e-invoices before any mandate takes effect. As of August 2026, no detailed technical specifications, confirmed launch dates, or binding legal instrument have been formally published.",
+    "summary": "Bahrain has no e-invoicing mandate. In May 2023 the National Bureau for Revenue (NBR) tendered a central e-invoicing platform under a 54-month contract, but as of 27 December 2026 it had published no regulation, technical specification, scope or start date. Earlier forecasts of a 2026 launch did not happen. Since 16 November 2023, VAT-registered businesses have been able to issue electronic invoices without prior NBR approval, which makes voluntary electronic invoicing possible but creates no reporting or clearance duty.",
     "hasDossier": true,
     "flows": {
       "b2b": {
         "einvoicing": {
-          "status": "announced",
+          "status": "proposed",
           "next_date": null,
           "since_date": null,
           "date_precision": null,
@@ -1168,19 +1168,19 @@
     "status_scope": null,
     "labels": null,
     "statusLabel": "Announced — dated",
-    "keyDate": "B2B from 31 August 2027",
-    "model": "Real-time CTC (FBiH only)",
-    "format": "EN 16931 (FBiH B2B/B2G); TBC nationally",
-    "authority": "FBiH Tax Administration (Porezna uprava); entity authorities",
-    "summary": "E-invoicing and real-time reporting initiatives are under preparation at entity level; no binding countrywide mandate yet. The Federation of Bosnia and Herzegovina enacted the Law on Fiscalization of Transactions (Official Gazette No. 9/26, published 4 February 2026, in force 12 February 2026) for B2B, B2G, and B2C via a Central Fiscalization Platform. Application starts only after implementing bylaws and infrastructure, no later than 31 August 2027; Republika Srpska and Brčko District keep separate fiscal systems.",
+    "keyDate": "B2B from August 2027",
+    "model": "Clearance via CPF (FBiH only)",
+    "format": "EN 16931 (FBiH B2B/B2G)",
+    "authority": "FBiH Ministry of Finance and Tax Administration (Porezna uprava FBiH)",
+    "summary": "There is no countrywide e-invoicing mandate: rules are set by each entity. The Federation of Bosnia and Herzegovina Law on Fiscalization of Transactions (Official Gazette 9/26, in force 12 February 2026) requires EN 16931 e-invoices for B2G and for non-cash B2B transactions, cleared through the Tax Administration Central Fiscalization Platform, and fiscal receipts for B2C. It applies once bylaws and systems are ready and no later than 18 months from February 2026, that is August 2027, after which businesses have up to two years (B2C) or three years (B2B and B2G) to comply under a phasing rulebook. As of December 2026 no bylaw had been adopted and the platform tender had not been launched, and the Tax Administration has said the August 2027 deadline is seriously in doubt. Republika Srpska is only studying e-invoicing and Brčko District has no plan published.",
     "hasDossier": true,
     "flows": {
       "b2b": {
         "einvoicing": {
           "status": "announced",
-          "next_date": "2027-08-31",
+          "next_date": "2027-08-01",
           "since_date": null,
-          "date_precision": "day",
+          "date_precision": "month",
           "since_precision": null,
           "trust": null
         },
@@ -1189,9 +1189,9 @@
       "b2g": {
         "einvoicing": {
           "status": "announced",
-          "next_date": "2027-08-31",
+          "next_date": "2027-08-01",
           "since_date": null,
-          "date_precision": "day",
+          "date_precision": "month",
           "since_precision": null,
           "trust": null
         },
@@ -1201,9 +1201,9 @@
         "einvoicing": null,
         "digital_reporting": {
           "status": "announced",
-          "next_date": "2027-08-31",
+          "next_date": "2027-08-01",
           "since_date": null,
-          "date_precision": "day",
+          "date_precision": "month",
           "since_precision": null,
           "trust": null
         }
@@ -1270,9 +1270,9 @@
     "statusLabel": "Mandate live",
     "keyDate": "B2B issue since 2008",
     "model": "Clearance (SEFAZ)",
-    "format": "NF-e XML",
-    "authority": "SEFAZ / RFB",
-    "summary": "Brazil’s NF-e / NFS-e / NFC-e clearance stack remains live. RFB cronograma (updated 19 Nov 2026) still shows CBS/IBS-related waves on 1 Dec 2026 and 1 Jan 2027. Ato Conjunto RFB/CGIBS nº 7/2026 (11 Nov 2026) amends Act 4/2026 and adds/shifts several NFS-e / digital-platform / passenger BP-e / Simples restante items to 1 Mar 2027.",
+    "format": "NF-e XML (model 55)",
+    "authority": "Receita Federal (RFB), state SEFAZ, Comite Gestor do IBS (CGIBS), municipalities",
+    "summary": "Brazil has cleared electronic invoices in real time since NF-e was rolled out nationwide from 2008, alongside NFC-e for retail, CT-e for transport and NFS-e for services. Under the consumption tax reform (EC 132/2023 and LC 214/2025), electronic tax documents must carry CBS and IBS fields in waves from 3 August 2026 to 1 March 2027 under Joint Act RFB/CGIBS 4/2026. Simples Nacional micro and small businesses must issue the national NFS-e since 1 November 2026. Under a settlement approved by the Supreme Court on 21 December 2026, collection of CBS, IBS and the Selective Tax starts on 1 March 2027, while 2027 documents show CBS at 10.4% and IBS at 0.1% from 1 January 2027.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -2003,18 +2003,18 @@
     "status_scope": null,
     "labels": null,
     "statusLabel": "Mandate live",
-    "keyDate": "B2B since 1 January 2019",
-    "model": "Clearance (DIAN)",
-    "format": "UBL 2.1, digitally signed, DIAN-issued CUFE clearance code",
-    "authority": "DIAN (Dirección de Impuestos y Aduanas Nacionales)",
-    "summary": "Colombia’s DIAN CUFE clearance remains mandatory for VAT remitters across B2B/B2C/B2G. The equivalent electronic documents calendar completed May–Nov 2024 (Res. 165/2023 as compiled in Res. 227/2025). Concepto 5480 (2 May 2025) states Art. 616-1 / Decreto 442 platform facilitation duty still lacks reglamentary development — no invented 2026–27 platform deadline.",
+    "keyDate": "B2B issue since 1 November 2019",
+    "model": "Clearance (DIAN prior validation)",
+    "format": "UBL 2.1 XML, digitally signed, CUFE and QR code (technical annex v1.9)",
+    "authority": "DIAN (Direccion de Impuestos y Aduanas Nacionales)",
+    "summary": "Colombia requires electronic invoices with prior validation by DIAN for all invoicers, for B2B, B2G and B2C sales. The obligation was phased in by activity from 1 November 2019, with the last groups required by 1 November 2020. Since 2024 point-of-sale tickets must also be issued as an electronic equivalent document validated by DIAN. Ley 2646 of 2026, signed on 24 December 2026, raised the fine for invoicing without requirements to 5% of the operations and replaced closure of premises for failing to invoice with a fine.",
     "hasDossier": true,
     "flows": {
       "b2b": {
         "einvoicing": {
           "status": "live",
           "next_date": null,
-          "since_date": "2019-01-01",
+          "since_date": "2019-11-01",
           "date_precision": "day",
           "since_precision": "day",
           "trust": null
@@ -2022,11 +2022,25 @@
         "digital_reporting": null
       },
       "b2g": {
-        "einvoicing": null,
+        "einvoicing": {
+          "status": "live",
+          "next_date": null,
+          "since_date": "2019-11-01",
+          "date_precision": "day",
+          "since_precision": "day",
+          "trust": null
+        },
         "digital_reporting": null
       },
       "b2c": {
-        "einvoicing": null,
+        "einvoicing": {
+          "status": "live",
+          "next_date": null,
+          "since_date": "2024-05-01",
+          "date_precision": "day",
+          "since_precision": "day",
+          "trust": null
+        },
         "digital_reporting": null
       }
     },
@@ -2225,10 +2239,10 @@
     ],
     "statusLabel": "Mandate live · E-reporting live",
     "keyDate": "B2B receive since 1 January 2026",
-    "model": "Access-point exchange",
-    "format": "eRačun (structured)",
+    "model": "Receipt via the Fina central platform (Servis eRačun za državu)",
+    "format": "EN 16931",
     "authority": "Porezna uprava (Tax Administration), Ministry of Finance",
-    "summary": "Croatia Fiscalization 2.0 / eRačun Phase 1 from 1 January 2026 (VAT issuers issue+receive; non-VAT receive) and Phase 2 from 1 January 2027 (remaining recipients must also issue) remain confirmed on Porezna materials. No delay found.",
+    "summary": "Under the Zakon o fiskalizaciji (NN 89/25), domestic B2B and B2G invoices between Croatian taxpayers must be structured eRačuni exchanged through access points and fiscalised by both issuer and recipient since 1 January 2026. In 2026 the full issue and receive duty applies to VAT-registered taxpayers, while income and profit taxpayers outside the VAT system only receive. From 1 January 2027 those non-VAT taxpayers, and public bodies not in the VAT register, must also issue and fiscalise eRačuni. Issuers report payment data, and recipients report rejections, by the 20th of the following month. B2C invoices are fiscalised in real time for every payment method.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -2253,7 +2267,7 @@
         "einvoicing": {
           "status": "live",
           "next_date": null,
-          "since_date": "2026-01-01",
+          "since_date": "2018-12-01",
           "date_precision": "day",
           "since_precision": "day",
           "trust": null
@@ -2396,31 +2410,40 @@
     "region": "Europe",
     "status": "voluntary",
     "status_scope": null,
-    "labels": null,
-    "statusLabel": "Voluntary / partial",
-    "keyDate": "B2B since 1 January 2016",
-    "model": "Post-audit (no CTC/clearance) — invoices exchanged directly between parties; Financial Administration controls ex-post via Kontrolní hlášení cross-matching",
-    "format": "ISDOC (national UBL 2.0-customised XML, voluntary) for B2B; EN 16931 (UBL 2.1, ISDOC, or EDIFACT syntax) mandatory for B2G acceptance; Peppol BIS Billing 3.0 usable but uncommon",
-    "authority": "Financial Administration (Finanční správa)",
-    "summary": "Domestic B2B e-invoicing in Czechia remains voluntary. EET 2.0 is enacted as Act No. 180/2026 Sb., effective 1 January 2027, as a contact-payment sales-recording regime — not a structured e-invoice mandate. B2G EN 16931 acceptance and Kontrolní hlášení continue. ViDA intra-EU DRR from 1 July 2030.",
+    "labels": [
+      "E-reporting live"
+    ],
+    "statusLabel": "Voluntary / partial · E-reporting live",
+    "keyDate": "B2G receive since 1 April 2019",
+    "model": "Authorities may not refuse EN 16931 e-invoices; suppliers not obliged",
+    "format": "EN 16931",
+    "authority": "Finanční správa (Financial Administration); Ministerstvo financí",
+    "summary": "Czechia has no B2B or B2C e-invoicing mandate: an electronic invoice, including a PDF, needs the customer's consent, and ISDOC is the common national format. In public procurement, contracting authorities may not refuse EN 16931 e-invoices, a duty in force since 1 April 2019 for the State and since 1 April 2020 for other contracting authorities, but suppliers are not obliged to send them. VAT payers have reported transaction-level data through the monthly control statement (kontrolní hlášení) since 1 January 2016. EET 2.0 sales recording starts on 1 January 2027 and is not an e-invoicing mandate.",
     "hasDossier": true,
     "flows": {
       "b2b": {
         "einvoicing": {
           "status": "voluntary",
           "next_date": null,
+          "since_date": null,
+          "date_precision": null,
+          "since_precision": null,
+          "trust": null
+        },
+        "digital_reporting": {
+          "status": "live",
+          "next_date": null,
           "since_date": "2016-01-01",
           "date_precision": "day",
           "since_precision": "day",
           "trust": null
-        },
-        "digital_reporting": null
+        }
       },
       "b2g": {
         "einvoicing": {
-          "status": "voluntary",
+          "status": "live",
           "next_date": null,
-          "since_date": "2016-10-01",
+          "since_date": "2019-04-01",
           "date_precision": "day",
           "since_precision": "day",
           "trust": null
@@ -2429,11 +2452,19 @@
       },
       "b2c": {
         "einvoicing": null,
-        "digital_reporting": null
+        "digital_reporting": {
+          "status": "announced",
+          "next_date": "2027-01-01",
+          "since_date": null,
+          "date_precision": "day",
+          "since_precision": null,
+          "trust": null
+        }
       }
     },
     "scope_tags": [
-      "e-invoicing"
+      "e-invoicing",
+      "digital-reporting"
     ]
   },
   {
@@ -2446,11 +2477,11 @@
       "Live (B2G only)"
     ],
     "statusLabel": "Voluntary / partial · Live (B2G only)",
-    "keyDate": "B2G issue since 2005",
-    "model": "B2G + certified digital bookkeeping",
-    "format": "OIOUBL / Peppol",
-    "authority": "Erhvervsstyrelsen / NemHandel",
-    "summary": "Denmark has no formal B2B e-invoicing duty between Danish businesses. B2G via NemHandel has been mandatory since 2005 (OIOUBL and Peppol BIS). Bek. nr 811 af 22/09/2026 (Erhvervsstyrelsen guidance updated 5 Oct 2026) requires registered bookkeeping systems, from 1 Mar 2027, to MitID-validate users, auto-enrol them in Nemhandelsregistret unless they opt out within four weeks, and surface e-invoice when the recipient is registered; further system requirements by 1 Jan 2028. ViDA cross-border e-invoice applies by 1 Jul 2030.",
+    "keyDate": "B2G issue since 1 February 2005",
+    "model": "Nemhandel (eDelivery AS4 / Peppol)",
+    "format": "OIOUBL 2.1 / Peppol BIS Billing 3.0",
+    "authority": "Erhvervsstyrelsen (Danish Business Authority)",
+    "summary": "Denmark has required electronic invoices to public authorities since 1 February 2005, exchanged through the Nemhandel infrastructure in OIOUBL or Peppol BIS. There is no legal duty for Danish businesses to e-invoice each other. Instead the Bookkeeping Act made digital bookkeeping compulsory in phases from 2024 to 2026, and Bek. nr 811 of 22 September 2026 requires registered bookkeeping systems, from 1 March 2027, to validate users with MitID, enrol them for e-invoicing in Nemhandel unless they opt out within four weeks, and show when a customer can receive an e-invoice. Sending an e-invoice stays voluntary; intra-EU e-invoicing becomes mandatory under ViDA by 1 July 2030.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -2468,9 +2499,9 @@
         "einvoicing": {
           "status": "live",
           "next_date": null,
-          "since_date": "2005-01-01",
-          "date_precision": "year",
-          "since_precision": "year",
+          "since_date": "2005-02-01",
+          "date_precision": "day",
+          "since_precision": "day",
           "trust": null
         },
         "digital_reporting": null
@@ -2701,7 +2732,7 @@
     "model": "Clearance",
     "format": "JSON or XML (ETA schema)",
     "authority": "Egyptian Tax Authority (ETA)",
-    "summary": "Egypt’s ETA B2B e-invoice mandate remains complete (from 15 Dec 2022). The latest B2C e-receipt wave on the ETA obligation list is Resolution 361/2025 — phase 9 sub-phase 1 from 15 Nov 2025. No 2026 ETA resolution was listed as of 2 Dec 2026.",
+    "summary": "All registered taxpayers have had to issue electronic tax invoices through the ETA clearance platform since 15 December 2022, when the last sub-phase of ETA Decision 323 of 2022 took effect under Ministerial Decision 188 of 2020. B2C electronic receipts are imposed separately under Ministerial Decision 230 of 2022 (as amended by Decision 38 of 2024) on taxpayers named in ETA decisions. The latest ETA decision, No. 361 of 2025, applied from 15 November 2025, and the last date in the Ministerial schedule was 31 December 2025. No new e-receipt decision had been published by 27 December 2026.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -4124,22 +4155,29 @@
     ],
     "statusLabel": "Voluntary / partial · Live (sector only) · E-reporting live",
     "keyDate": "B2B issue since 1 July 2025",
-    "model": "Real-time invoice reporting (RTIR/CTC), moving toward full structured e-invoicing under a proposed ViDA-aligned model",
-    "format": "NAV Online Számla XML (reporting); any legally valid electronic format (PDF, XML, EDI) accepted for the invoice itself today",
-    "authority": "NAV (National Tax and Customs Administration)",
-    "summary": "Hungary’s general obligation remains Online Számla real-time invoice data reporting, not a mandatory structured e-invoice format. Sector electricity/gas e-invoicing to non-private customers applies from 1 July 2025 without prescribing XML. The NAV/NGM ViDA implementation concept is explicitly non-final, has no start date, and is not Magyar Közlöny law.",
+    "model": "Receipt of standard e-invoices",
+    "format": "EN 16931",
+    "authority": "Nemzeti Adó- és Vámhivatal (NAV)",
+    "summary": "Hungary has no general structured e-invoicing mandate: a paper or PDF invoice is still valid, and an electronic invoice needs the customer's consent. What is mandatory is near real-time reporting of invoice data to NAV through Online Számla, live since 1 July 2018 and covering practically all domestic invoices since 4 January 2021. Electronic-only invoicing to non-household customers has applied in the electricity and gas sector since 1 July 2025 and in the water utility sector since 1 January 2026, without a prescribed format. Receipt data reporting started on 1 September 2026, with fines from 1 January 2027, and NAV's ViDA concept for mandatory EN 16931 e-invoicing has no date or bill yet.",
     "hasDossier": true,
     "flows": {
       "b2b": {
         "einvoicing": {
           "status": "live",
           "next_date": null,
-          "since_date": "2018-01-01",
+          "since_date": "2025-07-01",
           "date_precision": "day",
           "since_precision": "day",
           "trust": null
         },
-        "digital_reporting": null
+        "digital_reporting": {
+          "status": "live",
+          "next_date": null,
+          "since_date": "2018-07-01",
+          "date_precision": "day",
+          "since_precision": "day",
+          "trust": null
+        }
       },
       "b2g": {
         "einvoicing": {
@@ -4157,7 +4195,7 @@
         "digital_reporting": {
           "status": "live",
           "next_date": null,
-          "since_date": "2021-01-01",
+          "since_date": "2021-01-04",
           "date_precision": "day",
           "since_precision": "day",
           "trust": null
@@ -4405,7 +4443,7 @@
     "keyDate": "B2B from 1 November 2028",
     "model": "Structured e-invoicing with real-time data reporting to Revenue (VAT Modernisation programme, aligned with EU ViDA)",
     "format": "EN 16931 structured electronic format (e.g. XML) — PDFs and scanned paper documents explicitly excluded",
-    "authority": "Revenue (Irish Tax and Customs)",
+    "authority": "Revenue",
     "summary": "Ireland Phase One remains 1 November 2028 (LCD large corporates as at 1 Jan 2027 issue; all businesses receive), Phase Two 1 November 2029, Phase Three / ViDA 1 July 2030, as reconfirmed in Revenue’s October 2026 implementation paper. Finance Bill (No. 2) 2026 is still in the Oireachtas process.",
     "hasDossier": true,
     "flows": {
@@ -4483,8 +4521,8 @@
     "keyDate": "B2C issue since 1 January 2019",
     "model": "Clearance (SdI)",
     "format": "FatturaPA XML",
-    "authority": "Agenzia delle Entrate",
-    "summary": "Italy’s SdI / FatturaPA regime remains mandatory for domestic B2B, B2C and B2G. Foreign invoices stay optional (else esterometro). No 2026–27 threshold rollback in the AdE December 2025 guide. FatturaPA technical specs v1.10 (and European rules v2.7) are usable from 11 January 2027 — a format/version update only, not a mandate-scope change.",
+    "authority": "Agenzia delle Entrate (SdI operated with Sogei)",
+    "summary": "Italy requires all domestic B2B, B2C and B2G invoices to be issued as FatturaPA XML through the Sistema di Interscambio (SdI); an invoice is only issued once SdI accepts it. B2G has applied since 2014-2015, B2B and B2C since 1 January 2019, flat-rate taxpayers since 1 July 2022 and all remaining small taxpayers since 1 January 2024. From 1 January 2027 the rules move into the VAT Consolidated Act (D.Lgs. 10/2026) without changing scope, and FatturaPA technical specifications v1.10 can be used from 11 January 2027. Healthcare providers remain barred from issuing SdI invoices for data sent to the Sistema Tessera Sanitaria, now on a permanent basis.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -4578,11 +4616,11 @@
     "status_scope": null,
     "labels": null,
     "statusLabel": "Voluntary / partial",
-    "keyDate": "Qualified Invoice System 1 Oct 2023",
-    "model": "Peppol (JP PINT), market-led",
-    "format": "JP PINT",
-    "authority": "NTA / Digital Agency",
-    "summary": "The Qualified Invoice System (QIS), effective 1 October 2023, changed Japanese Consumption Tax invoice content and issuer registration rules. Structured e-invoicing via Peppol JP PINT is promoted by the Digital Agency and EIPA but remains voluntary; Digital Agency FAQ states it is not mandatory to provide or receive electronic invoices under QIS.",
+    "keyDate": "Qualified Invoice System since 1 October 2023; credit for non-registered suppliers cut to 70% from 1 October 2026",
+    "model": "Voluntary Peppol e-invoicing (four-corner, market led); no clearance or e-reporting",
+    "format": "JP PINT (Peppol) for e-invoices; any format meeting the qualified invoice content rules",
+    "authority": "National Tax Agency (NTA); Digital Agency (Japan Peppol Authority)",
+    "summary": "Japan has no e-invoicing mandate. Since 1 October 2023 the Qualified Invoice System (QIS) has made input consumption tax credit depend on holding a qualified invoice from a registered issuer, on paper or electronically. The FY2026 tax reform, promulgated 31 March 2026, stretched the transitional credit for purchases from non-registered suppliers: 80% to 30 September 2026, 70% from 1 October 2026, 50% from 1 October 2028, 30% from 1 October 2030 and nil from 1 October 2031. Electronic invoices are voluntary and usually exchanged through Peppol in the JP PINT format, maintained by the Digital Agency. Invoices received electronically must be stored electronically under the Electronic Books Maintenance Act.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -4655,10 +4693,10 @@
     "labels": null,
     "statusLabel": "Mandate live",
     "keyDate": "B2B issue since 1 April 2025",
-    "model": "Clearance (JoFotara)",
-    "format": "XML or JSON, digitally signed and encrypted",
-    "authority": "ISTD (Income and Sales Tax Department), with the Ministry of Digital Economy and Entrepreneurship",
-    "summary": "Jordan's JoFotara national e-invoicing platform became mandatory for all VAT-registered taxpayers on 1 April 2025 (Phase 2), covering B2B, B2C and B2G transactions. Invoices are generated in structured XML or JSON, digitally signed and encrypted, and transmitted to ISTD for validation; only invoices processed through JoFotara or an integrated system are valid for tax deduction and accounting purposes.",
+    "model": "Clearance (JoFotara, QR returned by ISTD)",
+    "format": "UBL 2.1 XML, Base64-encoded in a JSON request",
+    "authority": "Income and Sales Tax Department (ISTD)",
+    "summary": "Every seller of goods or services in Jordan, whether or not registered for sales tax, has had to issue invoices through the national JoFotara system since 1 April 2025, for B2B, B2C and B2G sales alike. From that date, local purchases are deductible for income tax only when backed by a JoFotara invoice (Regulation No. 2 of 2025). Invoices are sent to ISTD as UBL 2.1 XML, and ISTD returns the QR code to print. No new phase was announced in 2026; instead ISTD stepped up enforcement, notifying 379 businesses in February 2026.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -4750,7 +4788,7 @@
     "model": "Clearance",
     "format": "Local XML",
     "authority": "Kenya Revenue Authority (KRA)",
-    "summary": "Kenya eTIMS remains live with reverse invoicing for small suppliers ≤KSh 5m (buyer KYC; OSCU/VSCU). No KRA notice shifting the 1 Sep 2023 / 1 Jan 2024 deduction rules was found.",
+    "summary": "Every person carrying on business in Kenya, VAT-registered or not, must issue electronic tax invoices and keep stock records through KRA's eTIMS or TIMS under section 23A of the Tax Procedures Act, in force since 1 September 2023. Since 1 January 2026 KRA validates income and expenses in income tax returns against eTIMS/TIMS, withholding tax and customs data; 2025 returns could still declare expenses without eTIMS invoices, but from the 2026 year of income every declared expense must be backed by a valid eTIMS/TIMS invoice. The Finance Act 2026 (from 1 July 2026) lets the Commissioner assess income from eTIMS data, issue pre-populated returns and impose the higher of 5% of the tax due, KES 100,000 (companies) or KES 10,000 (individuals) for failing to issue an electronic tax invoice. Buyers issue the invoice for supplies from small businesses and farmers with turnover up to KES 5 million (reverse invoicing).",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -4957,8 +4995,8 @@
     "keyDate": "B2B from 1 January 2028",
     "model": "Public sector must accept European standard e-invoices (eAddress / latvija.lv)",
     "format": "EN 16931 (UBL 2.1 and CII; Peppol BIS Billing 3.0)",
-    "authority": "VID (Valsts ieņēmumu dienests / State Revenue Service, SRS)",
-    "summary": "Latvia's e-invoicing rollout, part of its Shadow Economy Curtailment Plan (2024-2027), has B2G e-invoicing mandatory since 1 January 2025, with e-invoice data reporting to the State Revenue Service (SRS) for B2G/G2G transactions mandatory from 1 January 2026 under a Cabinet Regulation dated 9 December 2025. The originally planned 1 January 2026 B2B mandate has been postponed to 1 January 2028, following the Latvian Parliament's adoption of a revised legislative framework in June 2025. Voluntary B2B adoption is encouraged from 2026.",
+    "authority": "VID (State Revenue Service)",
+    "summary": "Latvia's e-invoicing rollout, part of its Shadow Economy Curtailment Plan (2024-2027), has B2G e-invoicing mandatory since 1 January 2025, with e-invoice data reporting to the State Revenue Service (SRS) for B2G/G2G transactions mandatory from 1 January 2026 under a Cabinet Regulation dated 9 December 2025. The originally planned 1 January 2026 B2B mandate has been postponed to 1 January 2028, following the Latvian Parliament amendments to the Accounting Law of 5 June 2025.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -5209,11 +5247,11 @@
       "E-reporting live"
     ],
     "statusLabel": "Proposed · Live (B2G only) · E-reporting live",
-    "keyDate": "B2B from 1 January 2028 per government plans",
-    "model": "Centralised platform (SABIS from 1 Jul 2024)",
-    "format": "Peppol BIS Billing 3.0 / UBL 2.1 / CII (EN 16931)",
-    "authority": "Ministry of the Economy; State Tax Inspectorate (VMI)",
-    "summary": "Lithuania’s SABIS B2G e-invoicing remains live (Peppol / EN 16931). Domestic B2B e-invoicing is still not enacted. The EC 2026 country sheet (20 Oct 2026) lists B2B mandate as NO and only targets mandatory e-invoicing for 1 January 2028 as a planning horizon — not a legal deadline.",
+    "keyDate": "B2B from 1 January 2028 (EC target, no law)",
+    "model": "Central platform SABIS (since 1 Sep 2024, replacing E. sąskaita) via portal, API or Peppol",
+    "format": "EN 16931: Peppol BIS Billing 3.0 or CII",
+    "authority": "Ministry of Finance; National Centre for Shared Services (SABIS); State Tax Inspectorate (VMI)",
+    "summary": "Lithuania has required structured e-invoices for public contracts since 1 July 2017, submitted through SABIS, which replaced E. sąskaita on 1 September 2024 and connects to Peppol. There is no B2B e-invoicing mandate and no bill or draft law: the European Commission 2026 country sheet lists the B2B mandate as NO and mentions mandatory e-invoicing targeted for 1 January 2028 only as a next step, and neither VMI nor the Ministry of Finance has announced a date. VAT payers already report invoice register data monthly to VMI through i.SAF.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -5812,8 +5850,8 @@
     "keyDate": "B2B issue since 1 January 2014",
     "model": "Clearance via PACs (CFDI)",
     "format": "CFDI 4.0 XML (Anexo 20)",
-    "authority": "SAT (Servicio de Administración Tributaria)",
-    "summary": "Mexico CFDI 4.0 via PACs remains. RMF 2026 Rule 2.9.21 (Art. 30-B platform online access) is still in force. 2026 modifications add hydrocarbons/platform rules (Jul) and crowdfunding CFDI rules 2.7.1.49–2.7.1.51 (Oct); Ficha 168/CFF updated 6 Nov 2026. No repeal of 2.9.21 found.",
+    "authority": "SAT (Servicio de Administracion Tributaria)",
+    "summary": "Mexico has required electronic invoices (CFDI) for all taxpayers and all transaction types since 1 January 2014, cleared in real time by SAT-authorised certification providers (PACs). CFDI 4.0 is the only valid version since 1 April 2023. A Federal Tax Code reform published on 7 November 2025 and in force from 1 January 2026 requires every CFDI to cover real, existing acts and tightened sanctions for false invoices. Since 1 April 2026 digital service platforms must give SAT permanent online access to transaction data (Article 30-B). No new CFDI version or schema change has been announced for 2027.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -6598,19 +6636,19 @@
       "E-reporting live"
     ],
     "statusLabel": "Rollout underway · E-reporting live",
-    "keyDate": "B2B issue from 1 July 2027",
-    "model": "CTC pre-clearance via NRS MBS/FIRSMBS",
+    "keyDate": "B2B issue from Q2 2027 (April to June)",
+    "model": "CTC pre-clearance via NRS MBS",
     "format": "Peppol BIS Billing 3.0 UBL (XML or JSON)",
     "authority": "Nigeria Revenue Service (NRS), formerly Federal Inland Revenue Service (FIRS)",
-    "summary": "Nigeria’s NRS Merchant Buyer Solution (Peppol) is live on einvoice.nrs.gov.ng. Clarify the key date: 1 July 2027 is the emerging taxpayers (<₦1bn) go-live under the phased rollout, not a blanket B2B start for all segments. Full NRS public-notice PDF text for earlier large/medium phases remains held.",
+    "summary": "Large taxpayers (annual turnover of NGN 5 billion and above) have had to clear B2B and B2G invoices through the NRS Merchant Buyer Solution since 1 November 2025, with B2C e-reporting. Take-up has been slow: by 29 September 2026 only 1,343 of 8,141 large taxpayers (16.5%) had onboarded, and NRS now says compliance monitoring for this group begins in Q1 2027. In December 2026 NRS revised the rollout so that medium (NGN 1 billion to NGN 5 billion) and emerging (below NGN 1 billion) taxpayers move together: engagement through Q4 2026, pilot in Q1 2027, mandatory adoption in Q2 2027 with a simplified invoice portal for businesses without accounting systems, review in Q3 2027 and enforcement from Q4 2027. This replaces the earlier 1 July 2026 and 1 July 2027 go-live dates; NRS says a detailed schedule will follow.",
     "hasDossier": true,
     "flows": {
       "b2b": {
         "einvoicing": {
           "status": "live",
-          "next_date": "2027-07-01",
+          "next_date": "2027-04-01",
           "since_date": "2025-11-01",
-          "date_precision": "day",
+          "date_precision": "year",
           "since_precision": "day",
           "trust": null
         },
@@ -6619,9 +6657,9 @@
       "b2g": {
         "einvoicing": {
           "status": "live",
-          "next_date": "2027-07-01",
+          "next_date": "2027-04-01",
           "since_date": "2025-11-01",
-          "date_precision": "day",
+          "date_precision": "year",
           "since_precision": "day",
           "trust": null
         },
@@ -6631,9 +6669,9 @@
         "einvoicing": null,
         "digital_reporting": {
           "status": "live",
-          "next_date": "2027-07-01",
+          "next_date": "2027-04-01",
           "since_date": "2025-11-01",
-          "date_precision": "day",
+          "date_precision": "year",
           "since_precision": "day",
           "trust": null
         }
@@ -6801,19 +6839,19 @@
     "labels": null,
     "statusLabel": "Proposed",
     "keyDate": "B2B from 1 April 2027",
-    "model": "CTC clearance — PRO central platform (draft)",
-    "format": "XML / UBL (draft)",
-    "authority": "PRO",
-    "summary": "North Macedonia has published a Draft Law on Electronic Invoicing on ENER. It is a draft, not yet adopted, so the dates have no legal effect until enactment. The draft would open voluntary registration from 1 October 2026, then phase mandatory use from April 2027 through January 2028. Official: ENER / Ministry of Finance draft; Big-4 notes are corroboration only.",
+    "model": "Central clearance on the PRO e-Faktura platform (draft)",
+    "format": "Structured format via PRO API (JSON in pilot)",
+    "authority": "Public Revenue Office (PRO / UJP), Ministry of Finance",
+    "summary": "North Macedonia has no e-invoicing mandate in force. The Ministry of Finance published a Draft Law on Electronic Invoicing on ENER in August 2026; as at late December 2026 it has not been adopted by the Assembly or published in the Official Gazette. The draft would make VAT-registered taxpayers issue and receive e-invoices through the PRO e-Faktura system from 1 April 2027, followed by non-VAT legal entities (1 July 2027), public sector bodies (1 October 2027) and all remaining entities (1 January 2028). The proposed voluntary start of 1 October 2026 passed without the law, and on 23 December 2026 the Prime Minister said a test period should start in early 2027.",
     "hasDossier": true,
     "flows": {
       "b2b": {
         "einvoicing": {
           "status": "proposed",
           "next_date": "2027-04-01",
-          "since_date": "2026-10-01",
+          "since_date": null,
           "date_precision": "day",
-          "since_precision": "day",
+          "since_precision": null,
           "trust": null
         },
         "digital_reporting": null
@@ -6851,8 +6889,8 @@
     "keyDate": "B2B issue from 1 January 2027",
     "model": "Peppol four-corner",
     "format": "EHF / Peppol BIS 3.0+",
-    "authority": "Skatteetaten / Skattedirektoratet (Norwegian Tax Administration); Ministry of Finance",
-    "summary": "Norway has a live B2G electronic invoicing mandate under FOR-2019-04-01-444. Parliament enacted LOV-2026-06-19-39 on mandatory digital bookkeeping and B2B electronic invoicing, with phased commencement by FOR-2026-06-19-1154. Skattedirektoratet adopted implementing changes to the bookkeeping regulation (FOR-2026-09-29-1933) on 29 September 2026: from 1 January 2027 bookkeeping-obligated sellers must issue structured electronic invoices to bookkeeping-obligated buyers (in practice where the buyer can receive via ELMA/Peppol until 2030); from 1 January 2030 mandatory receipt and electronic accounting systems apply.",
+    "authority": "Skatteetaten",
+    "summary": "Norway has a live B2G electronic invoicing mandate under FOR-2019-04-01-444. Parliament enacted LOV-2026-06-19-39 on mandatory digital bookkeeping and B2B electronic invoicing, with phased commencement by FOR-2026-06-19-1154. Skattedirektoratet adopted implementing changes to the bookkeeping regulation (FOR-2026-09-29-1933) on 29 September 2026: from 1 January 2027 bookkeeping-obligated sellers must issue structured e-invoices to other bookkeeping-obligated buyers who can receive them (ELMA/Peppol); the duty to receive e-invoices starts 1 January 2030. Micro turnover under NOK 50,000 has limited relief.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -6895,10 +6933,10 @@
     "labels": null,
     "statusLabel": "Announced — dated",
     "keyDate": "B2B issue from 1 April 2027",
-    "model": "5-corner (Peppol)",
-    "format": "XML (Peppol PINT OM)",
+    "model": "5-corner via accredited service providers",
+    "format": "XML (approved secure electronic format)",
     "authority": "Oman Tax Authority",
-    "summary": "The Fawtara programme is the Oman Tax Authority VAT e-invoicing regime, announced with a phased rollout from late 2026 into 2027 starting with large taxpayers. Decision No. 189/2026 sets mandatory electronic tax invoices from 1 April 2027 for VAT taxable persons with annual supplies above OMR 5 million, and from 1 October 2027 for those at or below that threshold, after a voluntary pilot of 100 selected companies from the end of August 2026. Exchange is planned on a Peppol five corner model through licensed service providers; specifications and accreditation remain in development.",
+    "summary": "The Fawtara programme is the Oman Tax Authority VAT e-invoicing regime. Decision No. 189/2026 sets mandatory electronic tax invoices from 1 April 2027 for VAT taxable persons with annual supplies above OMR 5 million, and from 1 October 2027 for those at or below that threshold, after a voluntary pilot. Threshold is assessed as of 31 March 2027 on trailing or expected annual supplies.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -7259,17 +7297,17 @@
     "status_scope": null,
     "labels": null,
     "statusLabel": "Announced — dated",
-    "keyDate": "B2C issue from 31 December 2026",
-    "model": "Structured e-reporting (not clearance); buyer delivery unregulated",
-    "format": "JSON",
+    "keyDate": "B2C issue from 1 May 2027",
+    "model": "Structured e-invoicing via PTI-approved system; e-sales reporting to EIS deferred (not clearance)",
+    "format": "JSON (BIR EIS)",
     "authority": "Bureau of Internal Revenue (BIR)",
-    "summary": "The BIR Electronic Invoicing System (EIS) is mandated by Revenue Regulation No. 11-2025, as amended by RR No. 26-2025. Stage 1 covered taxpayers have until 31 December 2026 to comply with electronic invoice issuance; e-sales reporting (eSRS) is deferred until the BIR system is ready and a separate RR is issued. No further delay of the 31 December 2026 issuance deadline was found as of 2 Dec 2026.",
+    "summary": "Stage 1 taxpayers under RR 11-2025, as amended by RR 26-2025, must issue electronic invoices from 1 May 2027. RMC 123-2026 (dated 1 December 2026) extended the compliance period from 31 December 2026 to 30 April 2027 so taxpayers can reconfigure systems and obtain a Permit to Issue (PTI) Electronic Invoice; until then they keep issuing BIR-registered invoices, and early adoption is allowed. Stage 1 covers the Large Taxpayers Service, large taxpayers under the Ease of Paying Taxes Act, e-commerce sellers other than micro taxpayers and users of computerised accounting systems. Under RMC 98-2026 an e-invoice must be generated in a structured format by an approved system, sent to the buyer electronically and capable of transmission to the BIR in JSON; EIS Certification is due within six months of the PTI. Electronic sales reporting to the EIS starts only when the Commissioner directs it.",
     "hasDossier": true,
     "flows": {
       "b2b": {
         "einvoicing": {
-          "status": "phasing",
-          "next_date": "2026-12-31",
+          "status": "announced",
+          "next_date": "2027-05-01",
           "since_date": null,
           "date_precision": "day",
           "since_precision": null,
@@ -7286,8 +7324,8 @@
       },
       "b2g": {
         "einvoicing": {
-          "status": "phasing",
-          "next_date": "2026-12-31",
+          "status": "announced",
+          "next_date": "2027-05-01",
           "since_date": null,
           "date_precision": "day",
           "since_precision": null,
@@ -7297,8 +7335,8 @@
       },
       "b2c": {
         "einvoicing": {
-          "status": "phasing",
-          "next_date": "2026-12-31",
+          "status": "announced",
+          "next_date": "2027-05-01",
           "since_date": null,
           "date_precision": "day",
           "since_precision": null,
@@ -7402,31 +7440,39 @@
     "status": "voluntary",
     "status_scope": null,
     "labels": [
-      "Live (B2G only)"
+      "Live (B2G only)",
+      "E-reporting live"
     ],
-    "statusLabel": "Voluntary / partial · Live (B2G only)",
+    "statusLabel": "Voluntary / partial · Live (B2G only) · E-reporting live",
     "keyDate": "B2G issue since 1 January 2021",
-    "model": "B2G platform + SAF-T/ATCUD controls",
-    "format": "CIUS-PT (B2G); SAF-T PT",
-    "authority": "AT (Autoridade Tributária e Aduaneira)",
-    "summary": "Portugal mandates B2G e-invoicing in CIUS-PT and requires ATCUD and QR codes on invoices generally, but domestic B2B/B2C structured e-invoicing remains voluntary. Current in-force rule under Lei n.º 73-A/2025 Art. 95: PDF invoices are accepted as e-invoices until 31 December 2026; accounting SAF-T for periods from 2027, filed from 2028. OE 2027 Art. 77 (voted 24 Nov 2026) would extend PDF acceptance and push SAF-T further — held until DRE promulgation.",
+    "model": "B2G via eSPap / VAN / EDI; e-Fatura reporting with ATCUD controls",
+    "format": "CIUS-PT (B2G); SAF-T (PT)",
+    "authority": "AT (Autoridade Tributaria e Aduaneira); eSPap for B2G",
+    "summary": "Portugal requires structured e-invoices in CIUS-PT for public procurement: large suppliers since 1 January 2021, while micro, small and medium suppliers stay exempt until 31 December 2027 under the State Budget 2027 (Decree of the Assembly No. 124/XVII, promulgated 23 December 2026). Domestic B2B and B2C structured e-invoicing is not mandated, but invoices must carry an ATCUD code (and a QR code when issued by certified software) and invoice data must be reported monthly to AT. PDF invoices are accepted as electronic invoices until 31 December 2027; from 1 January 2028 an electronic invoice needs a qualified electronic signature or seal, or EDI. The accounting SAF-T file now applies to 2028 periods, filed from 2029.",
     "hasDossier": true,
     "flows": {
       "b2b": {
         "einvoicing": {
           "status": "voluntary",
-          "next_date": "2027-01-01",
+          "next_date": null,
           "since_date": null,
-          "date_precision": "day",
+          "date_precision": null,
           "since_precision": null,
           "trust": null
         },
-        "digital_reporting": null
+        "digital_reporting": {
+          "status": "live",
+          "next_date": "2029-01-01",
+          "since_date": "2013-01-01",
+          "date_precision": "year",
+          "since_precision": "day",
+          "trust": null
+        }
       },
       "b2g": {
         "einvoicing": {
           "status": "live",
-          "next_date": "2027-01-01",
+          "next_date": "2028-01-01",
           "since_date": "2021-01-01",
           "date_precision": "day",
           "since_precision": "day",
@@ -7440,7 +7486,8 @@
       }
     },
     "scope_tags": [
-      "e-invoicing"
+      "e-invoicing",
+      "digital-reporting"
     ]
   },
   {
@@ -7633,9 +7680,9 @@
     "statusLabel": "Mandate live",
     "keyDate": "B2B since 1 January 2024",
     "model": "Clearance (RO e-Factura)",
-    "format": "RO_CIUS XML (UBL-based)",
-    "authority": "ANAF (National Agency for Fiscal Administration)",
-    "summary": "All domestic B2B invoices in Romania flow through the RO e-Factura clearance platform, mandatory since 1 January 2024 (Law 296/2023). B2C reporting via the same system became mandatory from 1 January 2025. From 1 January 2026 (OUG 89/2025) transmission is within five working days, with coverage extended to non-established but RO-VAT-registered buyers. Penalties include 15% of invoice value for non-electronic B2B issue/receive booking and size-tiered monthly late-transmission fines.",
+    "format": "RO_CIUS XML (UBL 2.1 or CII)",
+    "authority": "Agenția Națională de Administrare Fiscală (ANAF)",
+    "summary": "Every domestic B2B invoice issued by a taxable person established in Romania must be sent to RO e-Factura, an obligation that started on 1 January 2024 and made the validated XML the only valid invoice from 1 July 2024. B2C invoices followed on 1 January 2025 and B2G invoices have been mandatory since 1 July 2022. Since 1 January 2026 invoices must be transmitted within five working days and the duty extends to non-established buyers registered for Romanian VAT. Suppliers identified only by personal number (CNP) became optional users from 1 June 2026, and from late December 2026 a taxpayer that sends no e-invoices for three consecutive months can be declared fiscally inactive.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -7650,7 +7697,14 @@
         "digital_reporting": null
       },
       "b2g": {
-        "einvoicing": null,
+        "einvoicing": {
+          "status": "live",
+          "next_date": null,
+          "since_date": "2022-07-01",
+          "date_precision": "day",
+          "since_precision": "day",
+          "trust": null
+        },
         "digital_reporting": null
       },
       "b2c": {
@@ -8040,10 +8094,10 @@
     ],
     "statusLabel": "Mandate live · E-reporting live",
     "keyDate": "B2C issue since 4 December 2021",
-    "model": "Generation of simplified tax invoices with TLV QR",
+    "model": "Generation (structured e-invoice; no Fatoora clearance in Phase 1)",
     "format": "UBL 2.1 XML with ZATCA-specific extensions",
-    "authority": "ZATCA",
-    "summary": "ZATCA Fatoora Wave 25 remains: VAT-subject revenue greater than SAR 187,500 in any of 2022–2025; integration by 1 February 2027. No Wave 26 had been announced as of 2 Dec 2026 (ZATCA states at least six months’ notice before the next wave).",
+    "authority": "Zakat, Tax and Customs Authority (ZATCA)",
+    "summary": "Phase 1 (generation) has applied to all resident VAT-registered taxpayers since 4 December 2021, covering standard (B2B/B2G) and simplified (B2C) tax invoices. Phase 2 (integration with FATOORA) has rolled out in revenue-based waves since 1 January 2023. Wave 25, published on 24 July 2026, covers taxpayers whose VAT-subject revenue exceeded SAR 187,500 in any of 2022 to 2025, with integration due by 1 February 2027. As of 27 December 2026 ZATCA had not announced a Wave 26; it gives each wave at least six months of notice.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -8137,13 +8191,15 @@
     "region": "Europe",
     "status": "live",
     "status_scope": null,
-    "labels": null,
-    "statusLabel": "Mandate live",
+    "labels": [
+      "E-reporting live"
+    ],
+    "statusLabel": "Mandate live · E-reporting live",
     "keyDate": "B2B since 1 January 2023",
     "model": "Centralised clearance via SEF",
     "format": "UBL 2.1",
-    "authority": "Ministry of Finance",
-    "summary": "Serbia rolled out mandatory e-invoicing in three phases via the national SEF (Sistem e Faktura) platform: public sector suppliers had to issue e-invoices to government from 1 May 2022, public entities had to be able to send e-invoices to companies from 1 July 2022, and B2B e-invoicing became mandatory economy-wide from 1 January 2023. Non-compliance carries a fine of around €17,000; invoices are stored via the ancillary Sistem za Upravljanje Fakturama (SUF). Serbia has postponed key SEF B2B e-invoicing reforms until the end of 2026, allowing more time for businesses to adapt to expanded requirements, electronic archiving, and stricter VAT reporting. Later amendments (Official Gazette 109/2025 and E-Invoicing Rulebook 30/2026) refine SEF VAT recording from the April 2026 tax period, and from 1 July 2026 all e-invoices to public sector recipients must be registered in the Central Invoice Register (CRF).",
+    "authority": "Ministry of Finance (SEF); Tax Administration",
+    "summary": "Serbia runs mandatory e-invoicing through the Ministry of Finance platform SEF (Sistem elektronskih faktura). Public sector invoicing started on 1 May 2022, private businesses had to receive e-invoices from 1 July 2022 and issue B2B e-invoices from 1 January 2023, and electronic VAT recording in SEF has applied since 1 January 2024. The latest amendment to the Law on Electronic Invoicing (Official Gazette 80/2026) applies from 1 January 2027: from the January 2027 tax period (January to March 2027 for quarterly filers) SEF compiles a preliminary VAT return from e-invoices and VAT records, which is filed as an annex to the VAT return. Electronic recording of purchases from farmers and access to export customs declaration lists follow from 1 July 2027.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -8155,7 +8211,14 @@
           "since_precision": "day",
           "trust": null
         },
-        "digital_reporting": null
+        "digital_reporting": {
+          "status": "live",
+          "next_date": "2027-01-01",
+          "since_date": "2024-01-01",
+          "date_precision": "day",
+          "since_precision": "day",
+          "trust": null
+        }
       },
       "b2g": {
         "einvoicing": {
@@ -8174,7 +8237,8 @@
       }
     },
     "scope_tags": [
-      "e-invoicing"
+      "e-invoicing",
+      "digital-reporting"
     ]
   },
   {
@@ -8265,10 +8329,10 @@
     ],
     "statusLabel": "Voluntary / partial · Live (B2G only) · E-reporting live",
     "keyDate": "B2G issue since 1 November 2008",
-    "model": "5-corner (InvoiceNow via Peppol)",
-    "format": "Peppol PINT SG (replacing SG Peppol BIS Billing 3.0)",
-    "authority": "IRAS / IMDA",
-    "summary": "Singapore’s GST InvoiceNow Requirement phases remain: 1 Nov 2025 newly incorporated voluntary registrants; 1 Apr 2026 all new voluntary registrants; then 1 Apr 2028–1 Apr 2031 by annual supplies bands (≤S$200k / ≤S$1m / ≤S$4m / >S$4m based on 2025 returns). B2G Peppol PINT SG continues. No acceleration beyond the IRAS calendar.",
+    "model": "Portal or Peppol (InvoiceNow); InvoiceNow preferred, not mandatory",
+    "format": "Vendors@Gov portal or InvoiceNow (PINT-SG)",
+    "authority": "IRAS (GST); IMDA (Peppol Authority); AGD (government billing)",
+    "summary": "Singapore does not require businesses to exchange e-invoices with each other, but under the GST InvoiceNow Requirement GST-registered businesses must submit invoice data to IRAS through InvoiceNow, the national Peppol network. It applies to newly incorporated companies registering voluntarily since 1 November 2025 and to all new voluntary registrants since 1 April 2026. All other GST-registered businesses follow in waves by annual supplies on 1 April 2028, 1 April 2029, 1 April 2030 and 1 April 2031; the legislation for these waves is still to be enacted. Suppliers to the Government have invoiced electronically since 1 November 2008, through Vendors@Gov or InvoiceNow.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -8277,7 +8341,7 @@
           "status": "live",
           "next_date": "2028-04-01",
           "since_date": "2025-11-01",
-          "date_precision": "month",
+          "date_precision": "day",
           "since_precision": "day",
           "trust": null
         }
@@ -8351,8 +8415,8 @@
     ],
     "statusLabel": "Announced — dated · Live (B2G only)",
     "keyDate": "B2B receive from 1 January 2027",
-    "model": "Central guaranteed e-invoicing (IS EFA / successor Peppol national solution)",
-    "format": "EN 16931 (guaranteed e-invoice via the invoicing system; Peppol transition planned)",
+    "model": "IS EFA (Peppol-based replacement expected 2027)",
+    "format": "EN 16931",
     "authority": "Financial Administration (Finančná správa)",
     "summary": "Slovakia’s Act No. 385/2025 Coll. still sets mandatory domestic structured e-invoicing and related reporting from 1 January 2027 with no delay of that start date. Act No. 335/2026 Z. z. (ČPT 1454), promulgated 19 December 2026, adds tolerance: if a digital postman is selected by 31 December 2026, contract/go-live grace runs to 28 February 2027; selected fines for late e-invoice issuance and certain data-reporting breaches are not imposed from 1 January to 30 June 2027. Reporting fines remain up to EUR 10,000 (repeat up to EUR 100,000) outside those tolerances.",
     "hasDossier": true,
@@ -8407,9 +8471,9 @@
     ],
     "statusLabel": "Announced — dated · Live (B2G only)",
     "keyDate": "B2B from 1 January 2028",
-    "model": "Budget users may only receive via the PPA/UJP single entry point",
-    "format": "EN 16931 via e-SLOG 2.0",
-    "authority": "Financial Administration of the Republic of Slovenia (FURS); Ministry of Finance",
+    "model": "Central PPA/UJP gateway (banks, distribution providers, or UJPeRačun)",
+    "format": "e-SLOG 2.0 (EN 16931); UBL/Peppol syntaxes accepted where the PPA channel supports them",
+    "authority": "Ministry of Finance / FURS (B2G operational)",
     "summary": "Slovenia B2B from 1 January 2028 under ZIERDED remains. Format e-SLOG (+ EN 16931 / Peppol / agreed standards). Decentralised model with no invoice reporting to FURS. The B2B calendar primary is MoF / National Assembly (ZIERDED), not FURS as calendar publisher. B2G remains live since 2015.",
     "hasDossier": true,
     "flows": {
@@ -8527,10 +8591,10 @@
     "labels": null,
     "statusLabel": "Proposed",
     "keyDate": "B2B from 2030",
-    "model": "5-corner / DCTCE under consideration",
-    "format": "TBC — structured electronic format (e.g. XML); PINT (Peppol International Invoice) under consideration; final technical specification not yet published",
+    "model": "Proposed 5-corner DCTCE via accredited access points",
+    "format": "To be prescribed by regulation",
     "authority": "South African Revenue Service (SARS); National Treasury",
-    "summary": "South Africa’s e-invoicing programme remains proposed. The SARS VAT Modernisation Consultation Paper (Aug 2026) expects mandatory rollout to commence during the 2030 calendar year over about 36 months. Public review closed 19 Nov 2026; still not enacted. Drop stale wording that treats 2028 as the mandatory start year.",
+    "summary": "South Africa has no e-invoicing mandate yet. The Tax Administration Laws Amendment Act 4 of 2026 inserted definitions of e-invoice, e-reporting and interoperability framework into the VAT Act from 1 April 2026 and lets the Minister make regulations for a voluntary e-reporting system. SARS's August 2026 consultation paper proposes a 5-corner Digital VAT Model with a voluntary pilot in 2029/30 and phased implementation expected to start during calendar 2030 and run for about 36 months, large businesses first, then government, MSMEs and B2C. Comments closed on 16 October 2026 and SARS is reviewing them; the roadmap is indicative and mandatory dates still need regulations.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -8545,7 +8609,14 @@
         "digital_reporting": null
       },
       "b2g": {
-        "einvoicing": null,
+        "einvoicing": {
+          "status": "proposed",
+          "next_date": "2030-01-01",
+          "since_date": null,
+          "date_precision": "year",
+          "since_precision": null,
+          "trust": null
+        },
         "digital_reporting": null
       },
       "b2c": {
@@ -8981,12 +9052,19 @@
     "keyDate": "B2G issue since 1 April 2019",
     "model": "Peppol (decentralised, no central platform)",
     "format": "Peppol BIS Billing 3.0 / EN 16931",
-    "authority": "Skatteverket / DIGG (Peppol authority transferring to Upphandlingsmyndigheten from Jul 2026)",
-    "summary": "Sweden B2G Peppol remains (SFS 2018:1277 from 1 Apr 2019); B2B is voluntary. No B2B/ViDA national bill yet. Inquiry Dir. 2026:9 / Fi 2026:03 is due 30 November 2027 and will analyse ViDA IC and whether domestic e-invoice/DRR should be introduced.",
+    "authority": "Upphandlingsmyndigheten (Peppol authority and B2G supervisor); Skatteverket for VAT",
+    "summary": "Sweden requires suppliers to send EN 16931 e-invoices for invoices arising from public procurements started from 1 April 2019 (SFS 2018:1277), and all contracting authorities must be registered in Peppol to receive them. Since 1 July 2026 Upphandlingsmyndigheten, not Digg, is the Peppol authority and supervises the law. B2B and B2C e-invoicing remain voluntary and PDF or paper invoices stay valid between businesses. Inquiry Fi 2026:03, appointed on 5 February 2026, is examining ViDA implementation and whether domestic e-invoicing and digital reporting should follow, with findings due by 30 November 2027.",
     "hasDossier": true,
     "flows": {
       "b2b": {
-        "einvoicing": null,
+        "einvoicing": {
+          "status": "voluntary",
+          "next_date": null,
+          "since_date": null,
+          "date_precision": null,
+          "since_precision": null,
+          "trust": null
+        },
         "digital_reporting": null
       },
       "b2g": {
@@ -9020,19 +9098,19 @@
     ],
     "statusLabel": "Voluntary / partial · Live (B2G only)",
     "keyDate": "B2G issue since 1 January 2016",
-    "model": "B2G: pre-clearance-style submission to the Federal Tax Administration via certified providers (no central government portal). B2B/B2C: voluntary, no clearance model",
-    "format": "SwissDIGIN (Swiss standard); ZUGFeRD/Factur-X (hybrid format) recommended; UBL XML, eCH-011, and Peppol BIS also accepted; QR-bill mandatory for payment slips",
-    "authority": "Federal Tax Administration (FTA) / Eidgenössische Steuerverwaltung (ESTV)",
-    "summary": "Switzerland has no domestic B2B or B2C e-invoicing mandate; both remain fully voluntary, and Swiss law's only standing structured-invoicing obligation is for B2G transactions: since 1 January 2016, suppliers billing the federal administration for contracts of CHF 5,000 or more must submit electronic invoices, via certified service providers rather than a central government portal. Switzerland's own recommended standard is SwissDIGIN, with the hybrid ZUGFeRD/Factur-X format also recommended and UBL XML, eCH-011, and Peppol BIS accepted. Separately, and distinct from invoice-level e-invoicing, the QR-bill is the mandatory format for Swiss payment slips (replacing the old payment slip), continuing to evolve technically (structured-address-only requirement from 21 November 2025, implementation guidelines version 2.4). As of 2026, no domestic B2B mandate is planned, but Swiss exporters selling into the EU are being pulled toward structured invoicing indirectly, since France requires structured B2B e-invoicing from 1 September 2026 and Germany from 2027 — EU customers will increasingly refuse PDF invoices regardless of Swiss domestic law.",
+    "model": "EFV channels (PostFinance, Swisscom, interconnected providers) or e-mail",
+    "format": "Structured data via service provider or PDF by e-mail",
+    "authority": "Federal Finance Administration (EFV) for federal invoicing; ESTV for VAT invoice rules",
+    "summary": "Switzerland has no general B2B or B2C e-invoicing mandate and no draft law or announced date for one. Since 1 January 2016 suppliers to the federal administration must invoice electronically where the contract value exceeds CHF 5,000, either as structured data through a service provider or as a PDF sent by e-mail. Sector duties are growing: healthcare providers must send invoices to health insurers electronically under KVG Art. 42(3ter) since 1 July 2026, and providers to the invalidity insurance (IV) must invoice electronically from 1 January 2027. Under VAT law electronic, scanned and paper invoices are equivalent and no digital signature is required; the QR-bill is the standard payment part.",
     "hasDossier": true,
     "flows": {
       "b2b": {
         "einvoicing": {
           "status": "voluntary",
           "next_date": null,
-          "since_date": "2016-01-01",
-          "date_precision": "day",
-          "since_precision": "day",
+          "since_date": null,
+          "date_precision": null,
+          "since_precision": null,
           "trust": null
         },
         "digital_reporting": null
@@ -9040,7 +9118,7 @@
       "b2g": {
         "einvoicing": {
           "status": "live",
-          "next_date": null,
+          "next_date": "2027-01-01",
           "since_date": "2016-01-01",
           "date_precision": "day",
           "since_precision": "day",
@@ -9512,8 +9590,8 @@
     "keyDate": "B2B since 2014",
     "model": "Clearance (e-Fatura)",
     "format": "UBL-TR XML",
-    "authority": "Turkish Revenue Administration (GİB — Gelir İdaresi Başkanlığı)",
-    "summary": "Türkiye operates one of the world's most mature continuous transaction control regimes, with e-Fatura (clearance) covering B2B and B2G transactions and e-Arşiv (quasi real time reporting) covering B2C and smaller B2B transactions. Both systems are administered by GİB and use the UBL-TR XML format with mandatory digital signatures. Thresholds have been progressively lowered since 2014, with the general e-Fatura threshold standing at TRY 3 million annual gross sales from 1 January 2026 and sector specific thresholds as low as TRY 500,000 for e-commerce, real estate, motor vehicles, construction, and intermediary sectors.",
+    "authority": "Revenue Administration (GİB)",
+    "summary": "e-Fatura, the clearance system for invoices between enrolled taxpayers, has been mandatory since 2014 for taxpayers above turnover thresholds. Since the 2022 fiscal year the general threshold has been TRY 3 million of gross sales (TRY 500,000 for e-commerce, real estate and motor vehicle sectors), with the switch due by 1 July of the following year; no new sectors were added in 2026. The 2026 change is on e-Arşiv: since 1 January 2026, taxpayers outside the e-Arşiv system must issue every invoice as an e-Arşiv invoice, whatever its amount. Simple-method and operating-account taxpayers follow from 1 January 2027, which ends paper invoices.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -9527,9 +9605,9 @@
         },
         "digital_reporting": {
           "status": "live",
-          "next_date": null,
+          "next_date": "2027-01-01",
           "since_date": "2013-01-01",
-          "date_precision": "year",
+          "date_precision": "day",
           "since_precision": "year",
           "trust": null
         }
@@ -9805,11 +9883,11 @@
     "status_scope": null,
     "labels": null,
     "statusLabel": "Announced — dated",
-    "keyDate": "B2B issue from 1 April 2029",
-    "model": "Interoperable Peppol-based network (decentralised)",
-    "format": "Peppol",
-    "authority": "HMRC (His Majesty's Revenue and Customs)",
-    "summary": "The UK's 2025 public consultation on e-invoicing (HMRC and the Department for Business and Trade, closed May 2025) resulted in a confirmed decision at the Autumn Budget 2025 (November 2025): e-invoicing for all VAT invoices, covering B2B and B2G, will be mandatory from 1 April 2029. Real-time reporting to HMRC is not included, at least initially. HMRC's 2026 Tax Update 2026: Simplification, Modernisation and Fairness policy paper confirmed Peppol as the core interoperability network. A detailed implementation roadmap is due at Budget 2026. NHS suppliers already use Peppol-based e-invoicing today (in force since 2019); MTD for VAT digital reporting has applied to businesses over £10,000 turnover since April 2023.",
+    "keyDate": "B2B from 1 April 2029",
+    "model": "Decentralised Peppol exchange via certified Access Points",
+    "format": "Peppol-based UK standard (TBC)",
+    "authority": "HMRC (with the Department for Business, Innovation, Science and Trade)",
+    "summary": "From 1 April 2029 VAT-registered persons, including public bodies, must issue VAT invoices as e-invoices and be able to receive them, unless a specific exemption applies. The implementation roadmap published at Budget 2026 on 28 October 2026 confirms Peppol as the core interoperability framework (first announced on 23 June 2026) and says HMRC will become the UK Peppol Authority. Enabling powers are in Finance Bill 2026-27, with detailed rules to follow in regulations; scope, exemptions, standards and business identifiers will be published between October 2027 and April 2028. The mandate is exchange only: a separate HMRC consultation on possible digital reporting of e-invoice data runs to 20 January 2027 and no decision has been taken.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -10158,10 +10236,10 @@
     "labels": null,
     "statusLabel": "Mandate live",
     "keyDate": "B2B issue since 1 July 2022",
-    "model": "Clearance (authenticated/coded), same-day GDT transmission (uncoded), or cash-register e-invoices connected to GDT",
-    "format": "National structured XML, GDT technical standards",
-    "authority": "GDT (General Department of Taxation)",
-    "summary": "Vietnam’s e-invoice mandate remains live nationwide. Decree 70/2025 and Circular 32/2025 were superseded from 1 July 2026 by Decree 254/2026/NĐ-CP and Circular 91/2026/TT-BTC under Law on Tax Administration 108/2025/QH15. Update legal-basis citations accordingly.",
+    "model": "Clearance (coded) or same-day transmission (uncoded); cash-register e-invoices sent daily",
+    "format": "National structured XML, Tax Department technical standards",
+    "authority": "Tax Department (Cục Thuế), Ministry of Finance (formerly General Department of Taxation)",
+    "summary": "Vietnam has required structured e-invoices from businesses since 1 July 2022. Since 1 July 2026 the rules are in Decree 254/2026/ND-CP and Circular 91/2026/TT-BTC under the Law on Tax Administration 108/2025/QH15, replacing Decree 123/2020, Decree 70/2025 and Circular 32/2025 but keeping coded (clearance) and uncoded invoices and cash-register e-invoices for retail. Household and individual businesses with annual revenue above VND 1 billion must use coded or cash-register e-invoices. Tax authority pre-printed invoices ended on 1 July 2026; self-printed and externally printed paper receipts for taxes, fees and charges may be used until 31 December 2026, with e-receipts required from 1 January 2027. Invoice fines were restructured by Decree 310/2025/ND-CP from 16 January 2026.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -10361,8 +10439,8 @@
     "labels": null,
     "statusLabel": "Mandate live",
     "keyDate": "B2B issue since 2022",
-    "model": "Fiscalisation clearance (real-time transmission to ZIMRA FDMS)",
-    "format": "FDMS clearance via hardware device or API; QR code required",
+    "model": "Fiscalisation clearance",
+    "format": "FDMS clearance via approved fiscal device or API",
     "authority": "ZIMRA",
     "summary": "Zimbabwe operates a mandatory fiscalisation regime under which all VAT-registered operators and, more broadly, all taxpayers must transmit invoice data to ZIMRA's Fiscalisation Data Management System in real time via approved hardware devices or a virtual API. Invoices are cleared through the FDMS portal and must carry a verifiable QR code; only fiscalised invoices that comply with Section 20(4) of the VAT Act are accepted for input tax claims. A May 2025 directive extended the obligation to include mandatory transmission of buyer details such as name, address, TIN and VAT registration number.",
     "hasDossier": true,
