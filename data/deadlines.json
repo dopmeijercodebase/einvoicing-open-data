@@ -90,6 +90,24 @@
     "r18": false
   },
   {
+    "country": "spain",
+    "name": "Spain",
+    "slug": "spain",
+    "scope": null,
+    "flow": null,
+    "date": "2026-12-01",
+    "date_precision": "month",
+    "date_label": "December 2026",
+    "status": "announced",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
     "country": "slovakia",
     "name": "Slovakia",
     "slug": "slovakia",
@@ -720,6 +738,24 @@
     "r18": false
   },
   {
+    "country": "china",
+    "name": "China",
+    "slug": "china",
+    "scope": null,
+    "flow": null,
+    "date": "2027-01-01",
+    "date_precision": "day",
+    "date_label": "1 January 2027",
+    "status": "live",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
     "country": "croatia",
     "name": "Croatia",
     "slug": "croatia",
@@ -795,6 +831,31 @@
     "r18": true
   },
   {
+    "country": "greece",
+    "name": "Greece",
+    "slug": "greece",
+    "scope": "other",
+    "flow": "b2b",
+    "date": "2027-01-01",
+    "date_precision": "day",
+    "date_label": "Digital transport documents Phase B1 from 1 January 2027",
+    "status": "announced",
+    "requirement": "other",
+    "jurisdiction_code": null,
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://www.aade.gr/sites/default/files/2026-10/A1198_2026_fek.pdf",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "source_url": "https://www.aade.gr/sites/default/files/2026-10/A1198_2026_fek.pdf",
+    "source_checked_at": "2026-12-28",
+    "r18": true
+  },
+  {
     "country": "hungary",
     "name": "Hungary",
     "slug": "hungary",
@@ -820,7 +881,7 @@
     "flow": "b2b",
     "date": "2027-01-01",
     "date_precision": "day",
-    "date_label": "From 1 January 2027",
+    "date_label": "E-invoicing of reverse-charge and import-of-services self-invoices from 1 January 2027",
     "status": "announced",
     "requirement": "other",
     "jurisdiction_code": null,
@@ -830,11 +891,11 @@
         "url": "https://tutorial.gst.gov.in/einvoice/files/Notification_No._04_2026.pdf",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-28"
       }
     ],
     "source_url": "https://tutorial.gst.gov.in/einvoice/files/Notification_No._04_2026.pdf",
-    "source_checked_at": "2026-12-02",
+    "source_checked_at": "2026-12-28",
     "r18": true
   },
   {
@@ -884,13 +945,13 @@
     "country": "poland",
     "name": "Poland",
     "slug": "poland",
-    "scope": "other",
+    "scope": "e-invoicing",
     "flow": "b2b",
     "date": "2027-01-01",
     "date_precision": "day",
-    "date_label": "1 January 2027 — KSeF number on payments",
-    "status": "announced",
-    "requirement": "other",
+    "date_label": "1 January 2027",
+    "status": "phasing",
+    "requirement": "einvoicing",
     "jurisdiction_code": null,
     "trust_label": "unclassified",
     "sources": [],
@@ -902,13 +963,13 @@
     "country": "poland",
     "name": "Poland",
     "slug": "poland",
-    "scope": "e-invoicing",
+    "scope": "other",
     "flow": "b2b",
     "date": "2027-01-01",
     "date_precision": "day",
-    "date_label": "1 January 2027",
-    "status": "phasing",
-    "requirement": "einvoicing",
+    "date_label": "1 January 2027 — KSeF number on payments",
+    "status": "announced",
+    "requirement": "other",
     "jurisdiction_code": null,
     "trust_label": "unclassified",
     "sources": [],
@@ -982,7 +1043,7 @@
     ],
     "source_url": "https://www.financnasprava.sk/_img/pfsedit/Dokumenty_PFS/Zverejnovanie_dok/Dane/Novinky_leg/Nepriame_dane/2026/2026.03.25_001_DPH_2026_I.pdf",
     "source_checked_at": "2026-12-26",
-    "r18": false
+    "r18": true
   },
   {
     "country": "slovakia",
@@ -1032,7 +1093,7 @@
     ],
     "source_url": "https://www.financnasprava.sk/_img/pfsedit/Dokumenty_PFS/Zverejnovanie_dok/Dane/Novinky_leg/Nepriame_dane/2026/2026.03.25_001_DPH_2026_I.pdf",
     "source_checked_at": "2026-12-26",
-    "r18": true
+    "r18": false
   },
   {
     "country": "turkey",
@@ -1086,20 +1147,20 @@
     "date": "2027-01-01",
     "date_precision": "day",
     "date_label": "1 January 2027",
-    "status": "announced",
+    "status": "phasing",
     "requirement": "einvoicing",
     "jurisdiction_code": null,
     "trust_label": "Official",
     "sources": [
       {
-        "url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/einvoicing-accredited-service-providers-asps/",
+        "url": "https://mof.gov.ae/wp-content/uploads/2026/05/Ministerial-Resolution-No.-66-of-2026-Amending-Certain-Provisions-of-Ministerial-Resolution-No.-244-of-2025-Regarding-the-Implementation-of-the-Electronic-Invoicing-System-En-20260514.pdf",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-28"
       }
     ],
-    "source_url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/einvoicing-accredited-service-providers-asps/",
-    "source_checked_at": "2026-12-02",
+    "source_url": "https://mof.gov.ae/wp-content/uploads/2026/05/Ministerial-Resolution-No.-66-of-2026-Amending-Certain-Provisions-of-Ministerial-Resolution-No.-244-of-2025-Regarding-the-Implementation-of-the-Electronic-Invoicing-System-En-20260514.pdf",
+    "source_checked_at": "2026-12-28",
     "r18": false
   },
   {
@@ -1117,14 +1178,14 @@
     "trust_label": "Official",
     "sources": [
       {
-        "url": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Ministerial%20Decision%20No.%20244%20of%202025%20on%20The%20Implementation%20of%20the%20Electronic%20Invoicing%20System%20-%20publishing%20-%2007%202026.pdf",
+        "url": "https://mof.gov.ae/wp-content/uploads/2026/05/Ministerial-Resolution-No.-66-of-2026-Amending-Certain-Provisions-of-Ministerial-Resolution-No.-244-of-2025-Regarding-the-Implementation-of-the-Electronic-Invoicing-System-En-20260514.pdf",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-28"
       }
     ],
-    "source_url": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Ministerial%20Decision%20No.%20244%20of%202025%20on%20The%20Implementation%20of%20the%20Electronic%20Invoicing%20System%20-%20publishing%20-%2007%202026.pdf",
-    "source_checked_at": "2026-12-02",
+    "source_url": "https://mof.gov.ae/wp-content/uploads/2026/05/Ministerial-Resolution-No.-66-of-2026-Amending-Certain-Provisions-of-Ministerial-Resolution-No.-244-of-2025-Regarding-the-Implementation-of-the-Electronic-Invoicing-System-En-20260514.pdf",
+    "source_checked_at": "2026-12-28",
     "r18": true
   },
   {
@@ -1354,14 +1415,14 @@
     "trust_label": "Official",
     "sources": [
       {
-        "url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/einvoicing-accredited-service-providers-asps/",
+        "url": "https://mof.gov.ae/wp-content/uploads/2025/10/Ministerial-Decision-No.-244-of-2025-on-the-Implementation-of-the-Electronic-Invoicing-System.pdf",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-28"
       }
     ],
-    "source_url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/einvoicing-accredited-service-providers-asps/",
-    "source_checked_at": "2026-12-02",
+    "source_url": "https://mof.gov.ae/wp-content/uploads/2025/10/Ministerial-Decision-No.-244-of-2025-on-the-Implementation-of-the-Electronic-Invoicing-System.pdf",
+    "source_checked_at": "2026-12-28",
     "r18": false
   },
   {
@@ -1379,14 +1440,14 @@
     "trust_label": "Official",
     "sources": [
       {
-        "url": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Ministerial%20Decision%20No.%20244%20of%202025%20on%20The%20Implementation%20of%20the%20Electronic%20Invoicing%20System%20-%20publishing%20-%2007%202026.pdf",
+        "url": "https://mof.gov.ae/wp-content/uploads/2025/10/Ministerial-Decision-No.-244-of-2025-on-the-Implementation-of-the-Electronic-Invoicing-System.pdf",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-28"
       }
     ],
-    "source_url": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Ministerial%20Decision%20No.%20244%20of%202025%20on%20The%20Implementation%20of%20the%20Electronic%20Invoicing%20System%20-%20publishing%20-%2007%202026.pdf",
-    "source_checked_at": "2026-12-02",
+    "source_url": "https://mof.gov.ae/wp-content/uploads/2025/10/Ministerial-Decision-No.-244-of-2025-on-the-Implementation-of-the-Electronic-Invoicing-System.pdf",
+    "source_checked_at": "2026-12-28",
     "r18": false
   },
   {
@@ -1739,39 +1800,14 @@
     "trust_label": "Official",
     "sources": [
       {
-        "url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/einvoicing-accredited-service-providers-asps/",
+        "url": "https://mof.gov.ae/wp-content/uploads/2025/10/Ministerial-Decision-No.-244-of-2025-on-the-Implementation-of-the-Electronic-Invoicing-System.pdf",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-28"
       }
     ],
-    "source_url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/einvoicing-accredited-service-providers-asps/",
-    "source_checked_at": "2026-12-02",
-    "r18": false
-  },
-  {
-    "country": "uae",
-    "name": "United Arab Emirates",
-    "slug": "uae",
-    "scope": "other",
-    "flow": "b2b",
-    "date": "2027-07-01",
-    "date_precision": "day",
-    "date_label": "Implement by 1 July 2027; ASP by 31 March 2027",
-    "status": "announced",
-    "requirement": "other",
-    "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/einvoicing-accredited-service-providers-asps/",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-02"
-      }
-    ],
-    "source_url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/einvoicing-accredited-service-providers-asps/",
-    "source_checked_at": "2026-12-02",
+    "source_url": "https://mof.gov.ae/wp-content/uploads/2025/10/Ministerial-Decision-No.-244-of-2025-on-the-Implementation-of-the-Electronic-Invoicing-System.pdf",
+    "source_checked_at": "2026-12-28",
     "r18": false
   },
   {
@@ -1783,20 +1819,20 @@
     "date": "2027-07-01",
     "date_precision": "day",
     "date_label": "1 July 2027",
-    "status": "phasing",
+    "status": "announced",
     "requirement": "einvoicing",
     "jurisdiction_code": null,
     "trust_label": "Official",
     "sources": [
       {
-        "url": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Ministerial%20Decision%20No.%20244%20of%202025%20on%20The%20Implementation%20of%20the%20Electronic%20Invoicing%20System%20-%20publishing%20-%2007%202026.pdf",
+        "url": "https://mof.gov.ae/wp-content/uploads/2025/10/Ministerial-Decision-No.-244-of-2025-on-the-Implementation-of-the-Electronic-Invoicing-System.pdf",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-28"
       }
     ],
-    "source_url": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Ministerial%20Decision%20No.%20244%20of%202025%20on%20The%20Implementation%20of%20the%20Electronic%20Invoicing%20System%20-%20publishing%20-%2007%202026.pdf",
-    "source_checked_at": "2026-12-02",
+    "source_url": "https://mof.gov.ae/wp-content/uploads/2025/10/Ministerial-Decision-No.-244-of-2025-on-the-Implementation-of-the-Electronic-Invoicing-System.pdf",
+    "source_checked_at": "2026-12-28",
     "r18": false
   },
   {
@@ -1814,20 +1850,14 @@
     "trust_label": "Official",
     "sources": [
       {
-        "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-7295",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": null
-      },
-      {
         "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20587",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-10-08"
+        "checked_at": "2026-12-28"
       }
     ],
     "source_url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20587",
-    "source_checked_at": "2026-10-08",
+    "source_checked_at": "2026-12-28",
     "r18": true
   },
   {
@@ -1888,21 +1918,21 @@
     "flow": "b2g",
     "date": "2027-10-01",
     "date_precision": "day",
-    "date_label": "Government entity implementation 1 October 2027; ASP by 31 March 2027 per MD 244 phase summaries",
+    "date_label": "1 October 2027",
     "status": "announced",
     "requirement": "einvoicing",
     "jurisdiction_code": null,
     "trust_label": "Official",
     "sources": [
       {
-        "url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/einvoicing-accredited-service-providers-asps/",
+        "url": "https://mof.gov.ae/wp-content/uploads/2025/10/Ministerial-Decision-No.-244-of-2025-on-the-Implementation-of-the-Electronic-Invoicing-System.pdf",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-28"
       }
     ],
-    "source_url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/einvoicing-accredited-service-providers-asps/",
-    "source_checked_at": "2026-12-02",
+    "source_url": "https://mof.gov.ae/wp-content/uploads/2025/10/Ministerial-Decision-No.-244-of-2025-on-the-Implementation-of-the-Electronic-Invoicing-System.pdf",
+    "source_checked_at": "2026-12-28",
     "r18": false
   },
   {
@@ -1927,24 +1957,6 @@
     "country": "spain",
     "name": "Spain",
     "slug": "spain",
-    "scope": "digital-reporting",
-    "flow": "b2b",
-    "date": "2027-10-06",
-    "date_precision": "day",
-    "date_label": "6 October 2027",
-    "status": "announced",
-    "requirement": "ereporting",
-    "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
-    "r18": false
-  },
-  {
-    "country": "spain",
-    "name": "Spain",
-    "slug": "spain",
     "scope": "e-invoicing",
     "flow": "b2b",
     "date": "2027-10-06",
@@ -1953,10 +1965,42 @@
     "status": "announced",
     "requirement": "einvoicing",
     "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://sede.agenciatributaria.gob.es/Sede/iva/factura-electronica/calendario-implantacion.html",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "source_url": "https://sede.agenciatributaria.gob.es/Sede/iva/factura-electronica/calendario-implantacion.html",
+    "source_checked_at": "2026-12-28",
+    "r18": false
+  },
+  {
+    "country": "spain",
+    "name": "Spain",
+    "slug": "spain",
+    "scope": "digital-reporting",
+    "flow": "b2b",
+    "date": "2027-10-06",
+    "date_precision": "day",
+    "date_label": "6 October 2027",
+    "status": "announced",
+    "requirement": "ereporting",
+    "jurisdiction_code": null,
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://sede.agenciatributaria.gob.es/Sede/iva/factura-electronica/calendario-implantacion.html",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "source_url": "https://sede.agenciatributaria.gob.es/Sede/iva/factura-electronica/calendario-implantacion.html",
+    "source_checked_at": "2026-12-28",
     "r18": false
   },
   {
@@ -2316,28 +2360,28 @@
     "r18": false
   },
   {
-    "country": "latvia",
-    "name": "Latvia",
-    "slug": "latvia",
-    "scope": "digital-reporting",
+    "country": "greece",
+    "name": "Greece",
+    "slug": "greece",
+    "scope": "other",
     "flow": "b2b",
     "date": "2028-01-01",
     "date_precision": "day",
-    "date_label": "1 January 2028",
+    "date_label": "Digital transport documents Phase B2 from 1 January 2028",
     "status": "announced",
-    "requirement": "ereporting",
+    "requirement": "other",
     "jurisdiction_code": null,
     "trust_label": "Official",
     "sources": [
       {
-        "url": "https://www.vid.gov.lv/lv/e-rekini",
+        "url": "https://www.aade.gr/sites/default/files/2026-10/A1198_2026_fek.pdf",
         "tier": 1,
         "source_date": null,
-        "checked_at": "2026-12-27"
+        "checked_at": "2026-12-28"
       }
     ],
-    "source_url": "https://www.vid.gov.lv/lv/e-rekini",
-    "source_checked_at": "2026-12-27",
+    "source_url": "https://www.aade.gr/sites/default/files/2026-10/A1198_2026_fek.pdf",
+    "source_checked_at": "2026-12-28",
     "r18": false
   },
   {
@@ -2364,6 +2408,31 @@
     "source_url": "https://www.vid.gov.lv/lv/e-rekini",
     "source_checked_at": "2026-12-27",
     "r18": true
+  },
+  {
+    "country": "latvia",
+    "name": "Latvia",
+    "slug": "latvia",
+    "scope": "digital-reporting",
+    "flow": "b2b",
+    "date": "2028-01-01",
+    "date_precision": "day",
+    "date_label": "1 January 2028",
+    "status": "announced",
+    "requirement": "ereporting",
+    "jurisdiction_code": null,
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://www.vid.gov.lv/lv/e-rekini",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-27"
+      }
+    ],
+    "source_url": "https://www.vid.gov.lv/lv/e-rekini",
+    "source_checked_at": "2026-12-27",
+    "r18": false
   },
   {
     "country": "luxembourg",
@@ -2523,18 +2592,25 @@
     "country": "spain",
     "name": "Spain",
     "slug": "spain",
-    "scope": "other",
+    "scope": "digital-reporting",
     "flow": "b2b",
     "date": "2028-10-06",
     "date_precision": "day",
-    "date_label": "Before 6 October 2028",
+    "date_label": "6 October 2028",
     "status": "announced",
-    "requirement": "other",
+    "requirement": "ereporting",
     "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://sede.agenciatributaria.gob.es/Sede/iva/factura-electronica/calendario-implantacion.html",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "source_url": "https://sede.agenciatributaria.gob.es/Sede/iva/factura-electronica/calendario-implantacion.html",
+    "source_checked_at": "2026-12-28",
     "r18": false
   },
   {
@@ -2549,28 +2625,42 @@
     "status": "announced",
     "requirement": "einvoicing",
     "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://sede.agenciatributaria.gob.es/Sede/iva/factura-electronica/calendario-implantacion.html",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "source_url": "https://sede.agenciatributaria.gob.es/Sede/iva/factura-electronica/calendario-implantacion.html",
+    "source_checked_at": "2026-12-28",
     "r18": false
   },
   {
     "country": "spain",
     "name": "Spain",
     "slug": "spain",
-    "scope": "digital-reporting",
+    "scope": "other",
     "flow": "b2b",
     "date": "2028-10-06",
     "date_precision": "day",
-    "date_label": "6 October 2028",
+    "date_label": "Before 6 October 2028",
     "status": "announced",
-    "requirement": "ereporting",
+    "requirement": "other",
     "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24701",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "source_url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24701",
+    "source_checked_at": "2026-12-28",
     "r18": false
   },
   {
@@ -2779,7 +2869,7 @@
     ],
     "source_url": "https://www.gov.uk/government/publications/e-invoicing-implementation-roadmap/roadmap-for-e-invoicing-implementation",
     "source_checked_at": "2026-12-27",
-    "r18": false
+    "r18": true
   },
   {
     "country": "united-kingdom",
@@ -2804,7 +2894,7 @@
     ],
     "source_url": "https://www.gov.uk/government/publications/e-invoicing-implementation-roadmap/roadmap-for-e-invoicing-implementation",
     "source_checked_at": "2026-12-27",
-    "r18": true
+    "r18": false
   },
   {
     "country": "bosnia-and-herzegovina",
@@ -2836,10 +2926,17 @@
     "status": "announced",
     "requirement": "ereporting",
     "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://sede.agenciatributaria.gob.es/Sede/iva/factura-electronica/calendario-implantacion.html",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "source_url": "https://sede.agenciatributaria.gob.es/Sede/iva/factura-electronica/calendario-implantacion.html",
+    "source_checked_at": "2026-12-28",
     "r18": false
   },
   {
