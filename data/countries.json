@@ -270,8 +270,8 @@
     "labels": null,
     "statusLabel": "Rollout underway",
     "keyDate": "B2B since 1 January 2026",
-    "model": "Post-clearance — invoices generated via AGT-certified software, transmitted to AGT for registration then content validation; rejected/invalid invoices are treated as not issued",
-    "format": "JSON (for AGT data exchange); human-readable versions (e.g. PDF) must include a specified QR code",
+    "model": "Post-clearance via AGT-certified software",
+    "format": "JSON (AGT) + QR on human-readable copy",
     "authority": "Administração Geral Tributária (AGT) — General Tax Administration",
     "summary": "Angola is implementing a phased mandatory e-invoicing system under Presidential Decree No. 71/25 (20 March 2025), with detailed technical rules set out in Executive Decree 683/25. The Decree became effective mid-September 2025 (six months after publication), followed by a \"soft landing\" transition period (1 October-31 December 2025) during which businesses could use old invoice formats without penalty while the General Tax Administration (AGT) finalised software certification. Phase 1 became mandatory from 1 January 2026, applying to large taxpayers (annual turnover ≥ Kz 350 million), government suppliers (B2G), and any invoice of very high value (≥ Kz 25 million) regardless of issuer size. Phase 2 runs September 2026-January 2027, extending the mandate to all remaining VAT-registered businesses under the General or Simplified VAT regimes by 1 January 2027. The system operates a post-clearance model: invoices are generated via AGT-certified software in JSON format, transmitted to AGT for registration and then content validation, with rejected or invalid invoices treated as not issued at all.",
     "hasDossier": true,
@@ -545,15 +545,22 @@
     "status_scope": null,
     "labels": null,
     "statusLabel": "Voluntary / partial",
-    "keyDate": "1 July 2022",
-    "model": "Peppol",
+    "keyDate": "eInvoicing default for Commonwealth procurement from 1 January 2027",
+    "model": "Peppol exchange; no tax-authority clearance",
     "format": "Peppol PINT A-NZ",
-    "authority": "ATO",
-    "summary": "Private B2B e-invoicing in Australia remains voluntary (Peppol PINT A-NZ). From 1 January 2027, Finance RMG 417 / ATO policy makes eInvoicing the default invoicing method for Australian Government procurement alongside 10 business-day payment terms. NCE transitional targets include 30% by 1 July 2026 and automated processing/sending by December 2026. There is no legislated private B2B mandate.",
+    "authority": "ATO (Australian Peppol Authority)",
+    "summary": "Australia has no private B2B e-invoicing mandate. Businesses exchange Peppol eInvoices voluntarily. Non-corporate Commonwealth entities have had to be able to receive eInvoices since 2022. From 1 January 2027, RMG 417 sets 10 business-day payment terms and eInvoicing is the default method for Australian Government procurement, while suppliers may still agree another method. The ATO does not receive copies of eInvoices.",
     "hasDossier": true,
     "flows": {
       "b2b": {
-        "einvoicing": null,
+        "einvoicing": {
+          "status": "voluntary",
+          "next_date": null,
+          "since_date": null,
+          "date_precision": null,
+          "since_precision": null,
+          "trust": null
+        },
         "digital_reporting": null
       },
       "b2g": {
@@ -1839,7 +1846,7 @@
     "statusLabel": "Mandate live",
     "keyDate": "B2B since February 2018",
     "model": "Clearance (SII)",
-    "format": "DTE XML, digitally signed, CAF stamped",
+    "format": "DTE XML, digitally signed, SII CAF-stamped",
     "authority": "SII (Servicio de Impuestos Internos)",
     "summary": "Chile’s universal DTE clearance remains. Res. Ex. 53/2025 boleta/voucher delivery rules still govern. Res. Ex. 144/2026 (23 Oct 2026) replaces Res 154/2025 goods-movement rules from 1 Nov 2026, with GDT/ATT interoperability grace to 1 May 2027.",
     "hasDossier": true,
@@ -1860,8 +1867,8 @@
           "status": "live",
           "next_date": null,
           "since_date": "2018-02-01",
-          "date_precision": "month",
-          "since_precision": "month",
+          "date_precision": "day",
+          "since_precision": "day",
           "trust": null
         },
         "digital_reporting": null
@@ -2192,7 +2199,7 @@
     "statusLabel": "Mandate live",
     "keyDate": "B2B issue since 1 September 2025",
     "model": "Clearance",
-    "format": "National FNE XML",
+    "format": "National FNE/RNE",
     "authority": "DGI",
     "summary": "Côte d'Ivoire launched the Facture Normalisée Électronique (FNE) clearance platform on 21 July 2025, with nationwide mandatory use for VAT registered taxpayers from 1 September 2025. Invoices (FNE) and retail receipts (RNE) must be prevalidated by the Direction Générale des Impôts before delivery to the customer. By February 2026 more than 52,000 businesses were registered on the platform.",
     "hasDossier": true,
@@ -2913,13 +2920,15 @@
     "region": "Europe",
     "status": "live",
     "status_scope": null,
-    "labels": null,
-    "statusLabel": "Mandate live",
+    "labels": [
+      "E-reporting live"
+    ],
+    "statusLabel": "Mandate live · E-reporting live",
     "keyDate": "B2B issue since 1 July 2025",
-    "model": "Decentralised operator/Peppol",
-    "format": "EN 16931 (UBL 2.1 / UN/CEFACT CII); national XML EVS 923:2014 permitted",
-    "authority": "Ministry of Finance / MTA (Estonian Tax and Customs Board)",
-    "summary": "Estonia has mandated B2G e-invoicing since 2019 and, from 1 July 2025, any buyer registered as an e-invoice recipient in the commercial register may require structured e-invoices from suppliers under an amended Accounting Act. A blanket B2B mandate for all VAT-registered transactions remains concept only: it was set out in the Ministry of Finance VTK (file 24-1237, December 2024) and no bill has been introduced, so there is no start date. The April 2027 change described by the Tax and Customs Board is data-based VAT-return filing, not an e-invoice issuance duty.",
+    "model": "Buyer-choice exchange via operators and Peppol",
+    "format": "EN 16931-1 (EVS-EN 16931-1:2017+A1:2019+AC:2020)",
+    "authority": "EMTA / Ministry of Finance",
+    "summary": "Since 1 July 2025 a buyer registered as an e-invoice recipient in Estonia may require the supplier to issue an EN 16931-1 e-invoice, unless the parties agree another standard. Public sector entities have had to receive standard e-invoices since 1 March 2017. There is still no duty for every business to issue e-invoices to every other business. MTA keeps the EUR 1,000 KMD INF threshold and, in its handbook, links mandatory e-invoices to the EU change from 1 July 2030.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -2931,13 +2940,20 @@
           "since_precision": "day",
           "trust": null
         },
-        "digital_reporting": null
+        "digital_reporting": {
+          "status": "live",
+          "next_date": null,
+          "since_date": null,
+          "date_precision": null,
+          "since_precision": null,
+          "trust": null
+        }
       },
       "b2g": {
         "einvoicing": {
           "status": "live",
           "next_date": null,
-          "since_date": "2019-07-01",
+          "since_date": "2017-03-01",
           "date_precision": "day",
           "since_precision": "day",
           "trust": null
@@ -2950,7 +2966,8 @@
       }
     },
     "scope_tags": [
-      "e-invoicing"
+      "e-invoicing",
+      "digital-reporting"
     ]
   },
   {
@@ -4314,13 +4331,15 @@
     "region": "Asia-Pacific",
     "status": "live",
     "status_scope": null,
-    "labels": null,
-    "statusLabel": "Mandate live",
+    "labels": [
+      "E-reporting live"
+    ],
+    "statusLabel": "Mandate live · E-reporting live",
     "keyDate": "B2C issue since 1 July 2016",
     "model": "Clearance (e-Faktur / Coretax)",
-    "format": "National XML (e-Faktur format)",
-    "authority": "Direktorat Jenderal Pajak (DJP)",
-    "summary": "Indonesia e-Faktur continues via Coretax (live from 1 Jan 2025 under KMK 456/2024) / Client Desktop / PJAP. PER-12/PJ/2026 (eff. 1 Oct 2026) changes Coretax SPT correction from delta to replace — adjacent filing admin, not a new e-invoice mandate wave.",
+    "format": "e-Faktur electronic tax invoice in Coretax",
+    "authority": "DJP",
+    "summary": "Indonesia has required Pengusaha Kena Pajak to issue electronic tax invoices nationwide since 1 July 2016. Under PER-11/PJ/2025 the invoice is made in the Coretax e-Faktur module, uploaded to DJP, and must obtain DJP approval by the 20th of the following month. An e-Faktur that is not approved is not a tax invoice. PER-12/PJ/2026, in force from 1 October 2026, changes SPT correction rules and does not add a new e-invoice wave.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -4332,7 +4351,14 @@
           "since_precision": "day",
           "trust": null
         },
-        "digital_reporting": null
+        "digital_reporting": {
+          "status": "live",
+          "next_date": null,
+          "since_date": "2026-10-01",
+          "date_precision": "day",
+          "since_precision": "day",
+          "trust": null
+        }
       },
       "b2g": {
         "einvoicing": {
@@ -4358,7 +4384,8 @@
       }
     },
     "scope_tags": [
-      "e-invoicing"
+      "e-invoicing",
+      "digital-reporting"
     ]
   },
   {
@@ -5495,9 +5522,9 @@
     "statusLabel": "Rollout underway",
     "keyDate": "B2B issue since 1 August 2024",
     "model": "Clearance (MyInvois CTC)",
-    "format": "UBL 2.1 XML/JSON",
+    "format": "UBL 2.1 XML or JSON",
     "authority": "LHDN (IRBM)",
-    "summary": "MyInvois phasing holds: >RM100m 1 Aug 2024 → >RM25–100m 1 Jan 2025 → >RM5–25m 1 Jul 2025 → ≤RM5m 1 Jan 2026; taxpayers below RM3m exempt from 1 Sep 2026. No December 2026 HASiL threshold change. Foreign e-commerce platform bill language reported 1 Dec 2026 is held until Hansard/Act primary.",
+    "summary": "Malaysia clears e-invoices through MyInvois. The duty started on 1 August 2024 for taxpayers with annual turnover or revenue above RM100 million and reached remaining in-scope taxpayers in later waves, including a concessionary date of 1 July 2026. From 1 September 2026, taxpayers with annual turnover or revenue below RM3 million are exempt if they also meet the HASiL exemption tests. From 1 January 2027, foreign e-commerce platform providers must implement e-Invoice for in-scope Malaysian transactions. The e-Invoice Special Voluntary Disclosure Programme runs from 7 July 2026 to 31 December 2027.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -6188,28 +6215,33 @@
     "region": "Africa",
     "status": "voluntary",
     "status_scope": null,
-    "labels": [
-      "Live (B2G only)"
-    ],
-    "statusLabel": "Voluntary / partial · Live (B2G only)",
-    "keyDate": "B2G since 1 October 2024",
-    "model": "Clearance — invoices must be pre-validated (cleared) by the DGI before being legally valid",
-    "format": "UBL 2.1",
-    "authority": "Direction Générale des Impôts (DGI) — General Directorate of Taxes",
-    "summary": "Morocco's e-invoicing mandate is built on Article 145-9 of the General Tax Code (Code Général des Impôts, CGI), introduced via the 2018 Loi de Finances, which provided for electronic handling of invoices and accounting records. The DGI relaunched the initiative with a public consultation in October 2024, ran a pilot phase from October 2025, and mandatory implementation begins in early 2026, per the 2026 Finance Bill (PLF 2026). The first phase covers approximately 1,655 large companies with turnover above MAD 200 million; a gradual extension to SMEs and micro-businesses is planned for 2027-2028. Under the clearance model, every business must issue invoices electronically in UBL 2.1 format and obtain DGI clearance before the invoice is legally valid. xHub, a Moroccan software engineering firm, has been selected as the technology partner developing the national e-invoicing platform. As of the sources reviewed, the government has not yet published a comprehensive implementing decree covering every technical detail (format specifics, electronic signatures, full scope) — these remain subject to further decrees and technical regulations still to be released.",
+    "labels": null,
+    "statusLabel": "Voluntary / partial",
+    "keyDate": "Voluntary DGI e-invoicing system under the 2027 finance law; mandatory waves await a regulation",
+    "model": "Voluntary DGI e-invoicing system; progressive application later",
+    "format": "DGI technical criteria, to be set by regulation",
+    "authority": "DGI",
+    "summary": "Morocco does not yet have a dated mandatory e-invoicing wave. Finance Law 60-26, published on 11 December 2026, rewrites CGI Article 145-IX so taxpayers subject to corporate tax, professional income tax under the real or simplified net-result regimes, and VAT, as suppliers or customers, may use an e-invoicing system that meets technical criteria set by the administration. The system will apply progressively above a turnover amount to be set by regulation. Public-procurement suppliers are outside that turnover test and may issue invoices in the system before sending them. No implementing decree was found on 29 December 2026.",
     "hasDossier": true,
     "flows": {
       "b2b": {
-        "einvoicing": null,
+        "einvoicing": {
+          "status": "voluntary",
+          "next_date": null,
+          "since_date": null,
+          "date_precision": null,
+          "since_precision": null,
+          "trust": null
+        },
         "digital_reporting": null
       },
       "b2g": {
         "einvoicing": {
-          "status": "phasing",
+          "status": "voluntary",
           "next_date": null,
-          "since_date": "2024-10-01",
-          "date_precision": "day",
-          "since_precision": "day",
+          "since_date": null,
+          "date_precision": null,
+          "since_precision": null,
           "trust": null
         },
         "digital_reporting": null
@@ -6940,8 +6972,8 @@
     "labels": null,
     "statusLabel": "Announced — dated",
     "keyDate": "B2B issue from 1 April 2027",
-    "model": "5-corner via accredited service providers",
-    "format": "XML (approved secure electronic format)",
+    "model": "5-corner (Peppol)",
+    "format": "XML (Peppol PINT OM)",
     "authority": "Oman Tax Authority",
     "summary": "The Fawtara programme is the Oman Tax Authority VAT e-invoicing regime. Decision No. 189/2026 sets mandatory electronic tax invoices from 1 April 2027 for VAT taxable persons with annual supplies above OMR 5 million, and from 1 October 2027 for those at or below that threshold, after a voluntary pilot. Threshold is assessed as of 31 March 2027 on trailing or expected annual supplies.",
     "hasDossier": true,
@@ -8478,8 +8510,8 @@
     ],
     "statusLabel": "Announced — dated · Live (B2G only)",
     "keyDate": "B2B from 1 January 2028",
-    "model": "Budget users may only receive via the PPA/UJP single entry point",
-    "format": "EN 16931 via e-SLOG 2.0",
+    "model": "Central PPA/UJP gateway (banks, distribution providers, or UJPeRačun)",
+    "format": "e-SLOG 2.0 (EN 16931); UBL/Peppol syntaxes accepted where the PPA channel supports them",
     "authority": "Ministry of Finance / FURS (B2G operational)",
     "summary": "Slovenia B2B from 1 January 2028 under ZIERDED remains. Format e-SLOG (+ EN 16931 / Peppol / agreed standards). Decentralised model with no invoice reporting to FURS. The B2B calendar primary is MoF / National Assembly (ZIERDED), not FURS as calendar publisher. B2G remains live since 2015.",
     "hasDossier": true,
@@ -9986,7 +10018,7 @@
     "statusLabel": "Mandate live",
     "keyDate": "B2C issue since 1 January 2025",
     "model": "Clearance (DGI)",
-    "format": "e-CFE XML (e-Ticket and related CFE types)",
+    "format": "e-CFE XML (Comprobante Fiscal Electrónico)",
     "authority": "DGI (Dirección General Impositiva)",
     "summary": "Uruguay’s universal e-CFE for IVA (including IVA mínimo) from 1 January 2025 remains confirmed on the DGI e-Factura portal. Format CFE 25.2 production validations from 30 June 2026 are a technical update, not a mandate-scope change.",
     "hasDossier": true,
@@ -10446,8 +10478,8 @@
     "labels": null,
     "statusLabel": "Mandate live",
     "keyDate": "B2B issue since 2022",
-    "model": "Fiscalisation clearance (real-time transmission to ZIMRA FDMS at point of sale)",
-    "format": "No prescribed inter-party format; FDMS clearance via hardware device or API; QR code required on output invoice",
+    "model": "Fiscalisation clearance",
+    "format": "FDMS clearance via approved fiscal device or API",
     "authority": "ZIMRA",
     "summary": "Zimbabwe operates a mandatory fiscalisation regime under which all VAT-registered operators and, more broadly, all taxpayers must transmit invoice data to ZIMRA's Fiscalisation Data Management System in real time via approved hardware devices or a virtual API. Invoices are cleared through the FDMS portal and must carry a verifiable QR code; only fiscalised invoices that comply with Section 20(4) of the VAT Act are accepted for input tax claims. A May 2025 directive extended the obligation to include mandatory transmission of buyer details such as name, address, TIN and VAT registration number.",
     "hasDossier": true,
