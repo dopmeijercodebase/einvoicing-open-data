@@ -2,13 +2,13 @@
   "total": 241,
   "counts": {
     "none": 95,
-    "announced": 25,
+    "announced": 24,
     "live": 67,
     "proposed": 11,
     "voluntary": 28,
-    "phasing": 15
+    "phasing": 16
   },
-  "updated": "2026-12-30T04:00:02.643Z",
-  "exported_at": "2026-12-30T04:00:03.174Z",
+  "updated": "2027-01-01T04:00:02.499Z",
+  "exported_at": "2027-01-01T04:00:03.068Z",
   "source": "https://e-invoicing.org"
 }

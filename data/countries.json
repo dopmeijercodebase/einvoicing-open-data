@@ -387,54 +387,51 @@
     "region": "Americas",
     "status": "live",
     "status_scope": null,
-    "labels": [
-      "E-reporting live"
-    ],
-    "statusLabel": "Mandate live · E-reporting live",
+    "labels": null,
+    "statusLabel": "Mandate live",
     "keyDate": "B2B since 1 April 2019",
     "model": "Authorisation (CAE)",
-    "format": "AFIP web services / ARCA XML (Comprobante Electrónico)",
+    "format": "ARCA electronic voucher (CAE); web service or Comprobantes en linea",
     "authority": "ARCA (ex-AFIP)",
-    "summary": "Argentina electronic comprobantes with CAE via ARCA remain. RG 5866/2026 (BO 29 Jun 2026; vig. 1 Jul 2026) abrogates RG 5824/2026, with staged emission dates through 1 Mar 2027 for finance/insurance/cards and expanded optional monthly electronic settlement (including PSAV).",
+    "summary": "Argentina requires electronic vouchers with a CAE for VAT registered taxpayers, VAT exempt taxpayers and ordinary monotributo. RG 4290 completed the simplified-regime rollout on 1 April 2019. RG 5866, in force from 1 July 2026, added banks, insurers, private schools, prepaid health plans and related sectors, with later dates through 1 March 2027. RG 5893 required electronic vouchers from social and promoted monotributo from 1 November 2026. Persons not subject to VAT must issue electronic vouchers from 1 March 2027.",
     "hasDossier": true,
     "flows": {
       "b2b": {
         "einvoicing": {
           "status": "live",
-          "next_date": "2027-07-01",
+          "next_date": "2027-03-01",
           "since_date": "2019-04-01",
-          "date_precision": "month",
-          "since_precision": "day",
-          "trust": null
-        },
-        "digital_reporting": {
-          "status": "live",
-          "next_date": null,
-          "since_date": "2026-07-01",
           "date_precision": "day",
           "since_precision": "day",
           "trust": null
-        }
+        },
+        "digital_reporting": null
       },
       "b2g": {
         "einvoicing": {
           "status": "live",
           "next_date": null,
-          "since_date": null,
-          "date_precision": null,
-          "since_precision": null,
+          "since_date": "2019-04-01",
+          "date_precision": "day",
+          "since_precision": "day",
           "trust": null
         },
         "digital_reporting": null
       },
       "b2c": {
-        "einvoicing": null,
+        "einvoicing": {
+          "status": "live",
+          "next_date": null,
+          "since_date": "2019-04-01",
+          "date_precision": "day",
+          "since_precision": "day",
+          "trust": null
+        },
         "digital_reporting": null
       }
     },
     "scope_tags": [
-      "e-invoicing",
-      "digital-reporting"
+      "e-invoicing"
     ]
   },
   {
@@ -1844,11 +1841,11 @@
     "status_scope": null,
     "labels": null,
     "statusLabel": "Mandate live",
-    "keyDate": "B2B since February 2018",
+    "keyDate": "B2B since 1 February 2018",
     "model": "Clearance (SII)",
-    "format": "DTE XML, digitally signed, SII CAF-stamped",
-    "authority": "SII (Servicio de Impuestos Internos)",
-    "summary": "Chile’s universal DTE clearance remains. Res. Ex. 53/2025 boleta/voucher delivery rules still govern. Res. Ex. 144/2026 (23 Oct 2026) replaces Res 154/2025 goods-movement rules from 1 Nov 2026, with GDT/ATT interoperability grace to 1 May 2027.",
+    "format": "DTE XML, digitally signed, with SII folio authorisation",
+    "authority": "SII",
+    "summary": "Chile has required electronic invoices and related DTEs for all businesses since 1 February 2018, under Law 20.727. SII Exempt Resolution 144 of 23 October 2026 replaces Resolution 154 of 2025 and adds transport data on invoices and dispatch guides that cover movement of goods. Those duties apply from 1 November 2026. Taxpayers who use a third-party dispatch guide or SII interoperability have until 1 May 2027 to implement those channels. Each taxpayer must report its transport model to the SII by 31 January 2027.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -1856,8 +1853,8 @@
           "status": "live",
           "next_date": null,
           "since_date": "2018-02-01",
-          "date_precision": "month",
-          "since_precision": "month",
+          "date_precision": "day",
+          "since_precision": "day",
           "trust": null
         },
         "digital_reporting": null
@@ -1874,14 +1871,7 @@
         "digital_reporting": null
       },
       "b2c": {
-        "einvoicing": {
-          "status": "live",
-          "next_date": null,
-          "since_date": "2021-01-01",
-          "date_precision": "month",
-          "since_precision": "month",
-          "trust": null
-        },
+        "einvoicing": null,
         "digital_reporting": null
       }
     },
@@ -2197,18 +2187,18 @@
     "status_scope": null,
     "labels": null,
     "statusLabel": "Mandate live",
-    "keyDate": "B2B issue since 1 September 2025",
-    "model": "Clearance",
-    "format": "National FNE/RNE",
+    "keyDate": "B2B issue since 1 June 2025",
+    "model": "Certified e-invoice (FNE)",
+    "format": "FNE platform PDF with electronic sticker; API JSON for interfaced issuers",
     "authority": "DGI",
-    "summary": "Côte d'Ivoire launched the Facture Normalisée Électronique (FNE) clearance platform on 21 July 2025, with nationwide mandatory use for VAT registered taxpayers from 1 September 2025. Invoices (FNE) and retail receipts (RNE) must be prevalidated by the Direction Générale des Impôts before delivery to the customer. By February 2026 more than 52,000 businesses were registered on the platform.",
+    "summary": "Côte d'Ivoire requires the certified electronic standardised invoice (FNE) for businesses in activity, with listed exemptions. Arrete 0337 set last-start dates of 1 June 2025 for the normal real regime, 1 July 2025 for the simplified real regime, 1 August 2025 for micro-enterprises and 1 September 2025 for entreprenant taxpayers. Paper standardised invoices ended on 1 December 2025 for the real regimes, 11 December 2025 for micro-enterprises and 13 February 2026 for State entreprenant tax in B2B and B2G. Only an FNE now supports expense and input-VAT deduction. Nationwide FNE controls started on 1 September 2026.",
     "hasDossier": true,
     "flows": {
       "b2b": {
         "einvoicing": {
           "status": "live",
           "next_date": null,
-          "since_date": "2025-09-01",
+          "since_date": "2025-06-01",
           "date_precision": "day",
           "since_precision": "day",
           "trust": null
@@ -2219,7 +2209,7 @@
         "einvoicing": {
           "status": "live",
           "next_date": null,
-          "since_date": "2025-09-01",
+          "since_date": "2025-06-01",
           "date_precision": "day",
           "since_precision": "day",
           "trust": null
@@ -2230,7 +2220,7 @@
         "einvoicing": {
           "status": "live",
           "next_date": null,
-          "since_date": "2025-09-01",
+          "since_date": "2025-06-01",
           "date_precision": "day",
           "since_precision": "day",
           "trust": null
@@ -2796,7 +2786,7 @@
     "labels": null,
     "statusLabel": "Mandate live",
     "keyDate": "B2B issue since 1 July 2023",
-    "model": "Clearance (Reception Seal); no separate B2G channel",
+    "model": "Clearance (Reception Seal; prior or deferred transmission)",
     "format": "JSON, JWS signed",
     "authority": "Ministerio de Hacienda (Ministry of Finance)",
     "summary": "El Salvador's e-invoicing mandate originates from Decree 487/2022, approved by the Asamblea Legislativa on 30 August 2022, reforming the tax code to make Documento Tributario Electrónico (DTE) mandatory, explicitly inspired by e-invoicing regimes already in place in Colombia, Argentina, Peru, and Mexico. The Ministry of Finance estimated approximately 18 months for all sectors to be brought into the mandate following the decree, with waves from 1 July 2023 for large taxpayers and full rollout completed across taxpayer groups in 2024 to 2025. Current technical requirements are governed by the DTE Compliance Regulation (version 1.1, June 2024), which defines ten distinct DTE document types (electronic invoice, tax credit voucher, export invoice, excluded-subject invoice, delivery note, credit note, debit note, settlement voucher, donation voucher, and accounting settlement document); companies may use either prior transmission (document sent to the Tax Authority first, must obtain the Reception Seal before delivery to the customer) or deferred transmission (signed document delivered to the customer first, then sent for validation); electronic signatures must comply with the JWS (JSON Web Signature) standard, and a graphical representation (PDF or similar) must accompany every DTE.",
@@ -6925,7 +6915,7 @@
       "Live (B2G only)"
     ],
     "statusLabel": "Announced — dated · Live (B2G only)",
-    "keyDate": "B2B issue from 1 January 2027",
+    "keyDate": "B2B receive from 1 January 2030",
     "model": "Peppol four-corner",
     "format": "EHF / Peppol BIS 3.0+",
     "authority": "Skatteetaten",
@@ -6972,8 +6962,8 @@
     "labels": null,
     "statusLabel": "Announced — dated",
     "keyDate": "B2B issue from 1 April 2027",
-    "model": "5-corner (Peppol)",
-    "format": "XML (Peppol PINT OM)",
+    "model": "5-corner via accredited service providers",
+    "format": "XML (approved secure electronic format)",
     "authority": "Oman Tax Authority",
     "summary": "The Fawtara programme is the Oman Tax Authority VAT e-invoicing regime. Decision No. 189/2026 sets mandatory electronic tax invoices from 1 April 2027 for VAT taxable persons with annual supplies above OMR 5 million, and from 1 October 2027 for those at or below that threshold, after a voluntary pilot. Threshold is assessed as of 31 March 2027 on trailing or expected annual supplies.",
     "hasDossier": true,
@@ -7578,7 +7568,7 @@
     "model": "TBC",
     "format": "TBC",
     "authority": "GTA",
-    "summary": "On 6 May 2026 Qatar's Cabinet approved a draft e-invoicing law and executive regulations prepared by the Ministry of Finance and the General Tax Authority (GTA). E-invoicing is part of tax digitalisation and is expected to follow GCC peers, but there is still no published mandate and GTA has not issued a model, format, scope or official go-live date. The draft must complete the legislative process; treat implementation as forthcoming and unconfirmed.",
+    "summary": "Qatar has no enacted e-invoicing mandate. On 6 May 2026 the Cabinet approved a draft law on e-invoicing and its executive regulations, prepared by the Ministry of Finance with the General Tax Authority. As of 31 December 2026 the GTA laws page listed no e-invoicing law, GTA news published no go-live date or technical specification, and the Cabinet readout of 30 December 2026 did not mention e-invoicing. Adviser dates such as 1 January 2027 are not official.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -8453,7 +8443,7 @@
       "Live (B2G only)"
     ],
     "statusLabel": "Announced — dated · Live (B2G only)",
-    "keyDate": "B2B receive from 1 January 2027",
+    "keyDate": "B2B since April 2026",
     "model": "Central guaranteed e-invoicing (IS EFA / successor Peppol national solution)",
     "format": "EN 16931 (guaranteed e-invoice via the invoicing system; Peppol transition planned)",
     "authority": "Financial Administration (Finančná správa)",
@@ -8673,13 +8663,15 @@
     "region": "Asia-Pacific",
     "status": "live",
     "status_scope": null,
-    "labels": null,
-    "statusLabel": "Mandate live",
-    "keyDate": "B2B issue since 1 January 2011",
-    "model": "CTC post-issuance reporting",
-    "format": "e-Tax Invoice XML with PKI digital signature",
-    "authority": "NTS (National Tax Service)",
-    "summary": "South Korea’s e-Tax Invoice mandate for corporations remains since 2011. The individual-entrepreneur threshold remains ₩80 million prior-year taxable and exempt supplies from July 2024 continuing. No 2025–2027 further NTS threshold cut was found — drop any summary wording that implies a July 2025 further reduction.",
+    "labels": [
+      "E-reporting live"
+    ],
+    "statusLabel": "Mandate live · E-reporting live",
+    "keyDate": "B2B issue since January 2011",
+    "model": "E-tax invoice issued to the buyer and transmitted to the NTS",
+    "format": "NTS e-tax invoice XML",
+    "authority": "NTS",
+    "summary": "South Korea requires corporate taxpayers to issue electronic tax invoices and transmit them to the NTS. The corporate duty has applied since January 2011. Individual entrepreneurs must issue electronically from 1 July of the year after a workplace reaches KRW 80 million of prior-year taxable and exempt supply, and the duty then continues. Law No. 22149, promulgated on 22 December 2026, uses the National Tax Framework Act closed-day rule for the next-month 10th deadline from 1 January 2027, and renames the tax-invoice date field from date of preparation to date of supply from 1 July 2027.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -8687,19 +8679,26 @@
           "status": "live",
           "next_date": null,
           "since_date": "2011-01-01",
-          "date_precision": "day",
-          "since_precision": "day",
+          "date_precision": "month",
+          "since_precision": "month",
           "trust": null
         },
-        "digital_reporting": null
+        "digital_reporting": {
+          "status": "live",
+          "next_date": null,
+          "since_date": "2011-01-01",
+          "date_precision": "month",
+          "since_precision": "month",
+          "trust": null
+        }
       },
       "b2g": {
         "einvoicing": {
           "status": "live",
           "next_date": null,
           "since_date": "2011-01-01",
-          "date_precision": "year",
-          "since_precision": "year",
+          "date_precision": "month",
+          "since_precision": "month",
           "trust": null
         },
         "digital_reporting": null
@@ -8710,7 +8709,8 @@
       }
     },
     "scope_tags": [
-      "e-invoicing"
+      "e-invoicing",
+      "digital-reporting"
     ]
   },
   {
@@ -9872,11 +9872,11 @@
     "slug": "uae",
     "name": "United Arab Emirates",
     "region": "Middle East",
-    "status": "announced",
+    "status": "phasing",
     "status_scope": null,
     "labels": null,
-    "statusLabel": "Announced — dated",
-    "keyDate": "B2B from 1 January 2027",
+    "statusLabel": "Rollout underway",
+    "keyDate": "B2B from 1 July 2027",
     "model": "Peppol via Accredited Service Providers; reporting to FTA",
     "format": "PINT AE (UBL 2.1 XML)",
     "authority": "Ministry of Finance / Federal Tax Authority",
@@ -10018,7 +10018,7 @@
     "statusLabel": "Mandate live",
     "keyDate": "B2C issue since 1 January 2025",
     "model": "Clearance (DGI)",
-    "format": "e-CFE XML (Comprobante Fiscal Electrónico)",
+    "format": "e-CFE XML (e-Ticket and related CFE types)",
     "authority": "DGI (Dirección General Impositiva)",
     "summary": "Uruguay’s universal e-CFE for IVA (including IVA mínimo) from 1 January 2025 remains confirmed on the DGI e-Factura portal. Format CFE 25.2 production validations from 30 June 2026 are a technical update, not a mandate-scope change.",
     "hasDossier": true,
@@ -10478,8 +10478,8 @@
     "labels": null,
     "statusLabel": "Mandate live",
     "keyDate": "B2B issue since 2022",
-    "model": "Fiscalisation clearance",
-    "format": "FDMS clearance via approved fiscal device or API",
+    "model": "Fiscalisation clearance (real-time transmission to ZIMRA FDMS)",
+    "format": "FDMS clearance via hardware device or API; QR code required",
     "authority": "ZIMRA",
     "summary": "Zimbabwe operates a mandatory fiscalisation regime under which all VAT-registered operators and, more broadly, all taxpayers must transmit invoice data to ZIMRA's Fiscalisation Data Management System in real time via approved hardware devices or a virtual API. Invoices are cleared through the FDMS portal and must carry a verifiable QR code; only fiscalised invoices that comply with Section 20(4) of the VAT Act are accepted for input tax claims. A May 2025 directive extended the obligation to include mandatory transmission of buyer details such as name, address, TIN and VAT registration number.",
     "hasDossier": true,
