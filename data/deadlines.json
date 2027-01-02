@@ -1,562 +1,14 @@
 [
   {
-    "country": "angola",
-    "name": "Angola",
-    "slug": "angola",
+    "country": "andorra",
+    "name": "Andorra",
+    "slug": "andorra",
     "scope": null,
     "flow": null,
     "date": "2027-01-01",
-    "date_precision": "day",
-    "date_label": "1 January 2027",
-    "status": "phasing",
-    "requirement": null,
-    "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
-    "r18": false
-  },
-  {
-    "country": "australia",
-    "name": "Australia",
-    "slug": "australia",
-    "scope": null,
-    "flow": null,
-    "date": "2027-01-01",
-    "date_precision": "day",
-    "date_label": "1 January 2027",
+    "date_precision": "month",
+    "date_label": "January 2027",
     "status": "voluntary",
-    "requirement": null,
-    "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
-    "r18": false
-  },
-  {
-    "country": "brazil",
-    "name": "Brazil",
-    "slug": "brazil",
-    "scope": null,
-    "flow": null,
-    "date": "2027-01-01",
-    "date_precision": "day",
-    "date_label": "1 January 2027",
-    "status": "live",
-    "requirement": null,
-    "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
-    "r18": false
-  },
-  {
-    "country": "bulgaria",
-    "name": "Bulgaria",
-    "slug": "bulgaria",
-    "scope": null,
-    "flow": null,
-    "date": "2027-01-01",
-    "date_precision": "day",
-    "date_label": "1 January 2027",
-    "status": "announced",
-    "requirement": null,
-    "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
-    "r18": false
-  },
-  {
-    "country": "china",
-    "name": "China",
-    "slug": "china",
-    "scope": null,
-    "flow": null,
-    "date": "2027-01-01",
-    "date_precision": "day",
-    "date_label": "1 January 2027",
-    "status": "live",
-    "requirement": null,
-    "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
-    "r18": false
-  },
-  {
-    "country": "croatia",
-    "name": "Croatia",
-    "slug": "croatia",
-    "scope": "e-invoicing",
-    "flow": "b2b",
-    "date": "2027-01-01",
-    "date_precision": "day",
-    "date_label": "1 January 2027",
-    "status": "phasing",
-    "requirement": "einvoicing",
-    "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://porezna.gov.hr/fiskalizacija/bezgotovinski-racuni/eracun",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-27"
-      }
-    ],
-    "source_url": "https://porezna.gov.hr/fiskalizacija/bezgotovinski-racuni/eracun",
-    "source_checked_at": "2026-12-27",
-    "r18": true
-  },
-  {
-    "country": "czechia",
-    "name": "Czechia",
-    "slug": "czechia",
-    "scope": "digital-reporting",
-    "flow": "b2c",
-    "date": "2027-01-01",
-    "date_precision": "day",
-    "date_label": "1 January 2027",
-    "status": "announced",
-    "requirement": "ereporting",
-    "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://eet.gov.cz/cs/informacni-servis",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-27"
-      }
-    ],
-    "source_url": "https://eet.gov.cz/cs/informacni-servis",
-    "source_checked_at": "2026-12-27",
-    "r18": false
-  },
-  {
-    "country": "germany",
-    "name": "Germany",
-    "slug": "germany",
-    "scope": "e-invoicing",
-    "flow": "b2b",
-    "date": "2027-01-01",
-    "date_precision": "day",
-    "date_label": "1 January 2027",
-    "status": "announced",
-    "requirement": "einvoicing",
-    "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-26"
-      }
-    ],
-    "source_url": "https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html",
-    "source_checked_at": "2026-12-26",
-    "r18": true
-  },
-  {
-    "country": "greece",
-    "name": "Greece",
-    "slug": "greece",
-    "scope": "other",
-    "flow": "b2b",
-    "date": "2027-01-01",
-    "date_precision": "day",
-    "date_label": "Digital transport documents Phase B1 from 1 January 2027",
-    "status": "announced",
-    "requirement": "other",
-    "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://www.aade.gr/sites/default/files/2026-10/A1198_2026_fek.pdf",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-28"
-      }
-    ],
-    "source_url": "https://www.aade.gr/sites/default/files/2026-10/A1198_2026_fek.pdf",
-    "source_checked_at": "2026-12-28",
-    "r18": true
-  },
-  {
-    "country": "hungary",
-    "name": "Hungary",
-    "slug": "hungary",
-    "scope": null,
-    "flow": null,
-    "date": "2027-01-01",
-    "date_precision": "day",
-    "date_label": "1 January 2027",
-    "status": "voluntary",
-    "requirement": null,
-    "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
-    "r18": false
-  },
-  {
-    "country": "india",
-    "name": "India",
-    "slug": "india",
-    "scope": "other",
-    "flow": "b2b",
-    "date": "2027-01-01",
-    "date_precision": "day",
-    "date_label": "E-invoicing of reverse-charge and import-of-services self-invoices from 1 January 2027",
-    "status": "announced",
-    "requirement": "other",
-    "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://tutorial.gst.gov.in/einvoice/files/Notification_No._04_2026.pdf",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-28"
-      }
-    ],
-    "source_url": "https://tutorial.gst.gov.in/einvoice/files/Notification_No._04_2026.pdf",
-    "source_checked_at": "2026-12-28",
-    "r18": true
-  },
-  {
-    "country": "italy",
-    "name": "Italy",
-    "slug": "italy",
-    "scope": null,
-    "flow": null,
-    "date": "2027-01-01",
-    "date_precision": "day",
-    "date_label": "1 January 2027",
-    "status": "live",
-    "requirement": null,
-    "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
-    "r18": false
-  },
-  {
-    "country": "malaysia",
-    "name": "Malaysia",
-    "slug": "malaysia",
-    "scope": "other",
-    "flow": "b2b",
-    "date": "2027-01-01",
-    "date_precision": "day",
-    "date_label": "1 January 2027",
-    "status": "announced",
-    "requirement": "other",
-    "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://www.hasil.gov.my/wp-content/uploads/IRBM-e-Invoice-Specific-Guideline.pdf",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-29"
-      }
-    ],
-    "source_url": "https://www.hasil.gov.my/wp-content/uploads/IRBM-e-Invoice-Specific-Guideline.pdf",
-    "source_checked_at": "2026-12-29",
-    "r18": true
-  },
-  {
-    "country": "new-zealand",
-    "name": "New Zealand",
-    "slug": "new-zealand",
-    "scope": "e-invoicing",
-    "flow": "b2g",
-    "date": "2027-01-01",
-    "date_precision": "day",
-    "date_label": "1 January 2027",
-    "status": "announced",
-    "requirement": "einvoicing",
-    "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://www.procurement.govt.nz/government-procurement-framework/government-procurement-rules/procurement-system-requirements/einvoicing-capability/",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-02"
-      }
-    ],
-    "source_url": "https://www.procurement.govt.nz/government-procurement-framework/government-procurement-rules/procurement-system-requirements/einvoicing-capability/",
-    "source_checked_at": "2026-12-02",
-    "r18": true
-  },
-  {
-    "country": "poland",
-    "name": "Poland",
-    "slug": "poland",
-    "scope": "e-invoicing",
-    "flow": "b2b",
-    "date": "2027-01-01",
-    "date_precision": "day",
-    "date_label": "1 January 2027",
-    "status": "phasing",
-    "requirement": "einvoicing",
-    "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": "2026-12-24",
-    "r18": true
-  },
-  {
-    "country": "poland",
-    "name": "Poland",
-    "slug": "poland",
-    "scope": "other",
-    "flow": "b2b",
-    "date": "2027-01-01",
-    "date_precision": "day",
-    "date_label": "1 January 2027 — KSeF number on payments",
-    "status": "announced",
-    "requirement": "other",
-    "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": "2026-12-24",
-    "r18": false
-  },
-  {
-    "country": "portugal",
-    "name": "Portugal",
-    "slug": "portugal",
-    "scope": null,
-    "flow": null,
-    "date": "2027-01-01",
-    "date_precision": "day",
-    "date_label": "1 January 2027",
-    "status": "voluntary",
-    "requirement": null,
-    "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
-    "r18": false
-  },
-  {
-    "country": "serbia",
-    "name": "Serbia",
-    "slug": "serbia",
-    "scope": "digital-reporting",
-    "flow": "b2b",
-    "date": "2027-01-01",
-    "date_precision": "day",
-    "date_label": "January 2027 tax period (quarterly filers: January to March 2027)",
-    "status": "announced",
-    "requirement": "ereporting",
-    "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://www.efaktura.gov.rs/tekst/11500/preliminarna-poreska-prijava-pdv.php",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-27"
-      }
-    ],
-    "source_url": "https://www.efaktura.gov.rs/tekst/11500/preliminarna-poreska-prijava-pdv.php",
-    "source_checked_at": "2026-12-27",
-    "r18": false
-  },
-  {
-    "country": "slovakia",
-    "name": "Slovakia",
-    "slug": "slovakia",
-    "scope": "e-invoicing",
-    "flow": "b2b",
-    "date": "2027-01-01",
-    "date_precision": "day",
-    "date_label": "1 January 2027",
-    "status": "announced",
-    "requirement": "einvoicing",
-    "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://www.financnasprava.sk/_img/pfsedit/Dokumenty_PFS/Zverejnovanie_dok/Dane/Novinky_leg/Nepriame_dane/2026/2026.03.25_001_DPH_2026_I.pdf",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-26"
-      }
-    ],
-    "source_url": "https://www.financnasprava.sk/_img/pfsedit/Dokumenty_PFS/Zverejnovanie_dok/Dane/Novinky_leg/Nepriame_dane/2026/2026.03.25_001_DPH_2026_I.pdf",
-    "source_checked_at": "2026-12-26",
-    "r18": false
-  },
-  {
-    "country": "slovakia",
-    "name": "Slovakia",
-    "slug": "slovakia",
-    "scope": "digital-reporting",
-    "flow": "b2b",
-    "date": "2027-01-01",
-    "date_precision": "day",
-    "date_label": "1 January 2027",
-    "status": "announced",
-    "requirement": "ereporting",
-    "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://www.financnasprava.sk/_img/pfsedit/Dokumenty_PFS/Zverejnovanie_dok/Dane/Novinky_leg/Nepriame_dane/2026/2026.03.25_001_DPH_2026_I.pdf",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-26"
-      }
-    ],
-    "source_url": "https://www.financnasprava.sk/_img/pfsedit/Dokumenty_PFS/Zverejnovanie_dok/Dane/Novinky_leg/Nepriame_dane/2026/2026.03.25_001_DPH_2026_I.pdf",
-    "source_checked_at": "2026-12-26",
-    "r18": false
-  },
-  {
-    "country": "slovakia",
-    "name": "Slovakia",
-    "slug": "slovakia",
-    "scope": "e-invoicing",
-    "flow": "b2g",
-    "date": "2027-01-01",
-    "date_precision": "day",
-    "date_label": "1 January 2027",
-    "status": "announced",
-    "requirement": "einvoicing",
-    "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://www.financnasprava.sk/_img/pfsedit/Dokumenty_PFS/Zverejnovanie_dok/Dane/Novinky_leg/Nepriame_dane/2026/2026.03.25_001_DPH_2026_I.pdf",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-26"
-      }
-    ],
-    "source_url": "https://www.financnasprava.sk/_img/pfsedit/Dokumenty_PFS/Zverejnovanie_dok/Dane/Novinky_leg/Nepriame_dane/2026/2026.03.25_001_DPH_2026_I.pdf",
-    "source_checked_at": "2026-12-26",
-    "r18": true
-  },
-  {
-    "country": "turkey",
-    "name": "Türkiye",
-    "slug": "turkey",
-    "scope": "digital-reporting",
-    "flow": "b2b",
-    "date": "2027-01-01",
-    "date_precision": "day",
-    "date_label": "all invoices from 1 January 2027 (above TRY 3,000 until 31 December 2026)",
-    "status": "announced",
-    "requirement": "ereporting",
-    "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=MEVZUAT_TEBLIGLER%2FUNIVERSAL%2F2026%2FMEVZUAT_TEBLIGLER_2026_VukTeb509_Guncel.pdf",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-27"
-      }
-    ],
-    "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=MEVZUAT_TEBLIGLER%2FUNIVERSAL%2F2026%2FMEVZUAT_TEBLIGLER_2026_VukTeb509_Guncel.pdf",
-    "source_checked_at": "2026-12-27",
-    "r18": false
-  },
-  {
-    "country": "ukraine",
-    "name": "Ukraine",
-    "slug": "ukraine",
-    "scope": null,
-    "flow": null,
-    "date": "2027-01-01",
-    "date_precision": "day",
-    "date_label": "1 January 2027",
-    "status": "live",
-    "requirement": null,
-    "jurisdiction_code": null,
-    "trust_label": "unclassified",
-    "sources": [],
-    "source_url": null,
-    "source_checked_at": null,
-    "r18": false
-  },
-  {
-    "country": "uae",
-    "name": "United Arab Emirates",
-    "slug": "uae",
-    "scope": "e-invoicing",
-    "flow": "b2b",
-    "date": "2027-01-01",
-    "date_precision": "day",
-    "date_label": "1 January 2027",
-    "status": "phasing",
-    "requirement": "einvoicing",
-    "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://mof.gov.ae/wp-content/uploads/2026/05/Ministerial-Resolution-No.-66-of-2026-Amending-Certain-Provisions-of-Ministerial-Resolution-No.-244-of-2025-Regarding-the-Implementation-of-the-Electronic-Invoicing-System-En-20260514.pdf",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-28"
-      }
-    ],
-    "source_url": "https://mof.gov.ae/wp-content/uploads/2026/05/Ministerial-Resolution-No.-66-of-2026-Amending-Certain-Provisions-of-Ministerial-Resolution-No.-244-of-2025-Regarding-the-Implementation-of-the-Electronic-Invoicing-System-En-20260514.pdf",
-    "source_checked_at": "2026-12-28",
-    "r18": true
-  },
-  {
-    "country": "uae",
-    "name": "United Arab Emirates",
-    "slug": "uae",
-    "scope": "e-invoicing",
-    "flow": "b2g",
-    "date": "2027-01-01",
-    "date_precision": "day",
-    "date_label": "1 January 2027",
-    "status": "phasing",
-    "requirement": "einvoicing",
-    "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://mof.gov.ae/wp-content/uploads/2026/05/Ministerial-Resolution-No.-66-of-2026-Amending-Certain-Provisions-of-Ministerial-Resolution-No.-244-of-2025-Regarding-the-Implementation-of-the-Electronic-Invoicing-System-En-20260514.pdf",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-28"
-      }
-    ],
-    "source_url": "https://mof.gov.ae/wp-content/uploads/2026/05/Ministerial-Resolution-No.-66-of-2026-Amending-Certain-Provisions-of-Ministerial-Resolution-No.-244-of-2025-Regarding-the-Implementation-of-the-Electronic-Invoicing-System-En-20260514.pdf",
-    "source_checked_at": "2026-12-28",
-    "r18": false
-  },
-  {
-    "country": "vietnam",
-    "name": "Vietnam",
-    "slug": "vietnam",
-    "scope": null,
-    "flow": null,
-    "date": "2027-01-01",
-    "date_precision": "day",
-    "date_label": "1 January 2027",
-    "status": "live",
     "requirement": null,
     "jurisdiction_code": null,
     "trust_label": "unclassified",
@@ -792,6 +244,24 @@
     "r18": false
   },
   {
+    "country": "kyrgyzstan",
+    "name": "Kyrgyzstan",
+    "slug": "kyrgyzstan",
+    "scope": null,
+    "flow": null,
+    "date": "2027-03-01",
+    "date_precision": "day",
+    "date_label": "1 March 2027",
+    "status": "live",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
+    "r18": false
+  },
+  {
     "country": "italy",
     "name": "Italy",
     "slug": "italy",
@@ -857,7 +327,7 @@
     ],
     "source_url": "https://mof.gov.ae/wp-content/uploads/2025/10/Ministerial-Decision-No.-244-of-2025-on-the-Implementation-of-the-Electronic-Invoicing-System.pdf",
     "source_checked_at": "2026-12-28",
-    "r18": false
+    "r18": true
   },
   {
     "country": "botswana",
@@ -924,7 +394,7 @@
     ],
     "source_url": "https://dailynews.gov.bw/news-detail/77665",
     "source_checked_at": null,
-    "r18": true
+    "r18": false
   },
   {
     "country": "botswana",
@@ -991,7 +461,7 @@
     ],
     "source_url": "https://dailynews.gov.bw/news-detail/77665",
     "source_checked_at": null,
-    "r18": false
+    "r18": true
   },
   {
     "country": "estonia",
@@ -1077,6 +547,24 @@
     ],
     "source_url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso144.pdf",
     "source_checked_at": "2026-12-31",
+    "r18": false
+  },
+  {
+    "country": "kazakhstan",
+    "name": "Kazakhstan",
+    "slug": "kazakhstan",
+    "scope": null,
+    "flow": null,
+    "date": "2027-06-01",
+    "date_precision": "day",
+    "date_label": "1 June 2027",
+    "status": "live",
+    "requirement": null,
+    "jurisdiction_code": null,
+    "trust_label": "unclassified",
+    "sources": [],
+    "source_url": null,
+    "source_checked_at": null,
     "r18": false
   },
   {
@@ -1784,7 +1272,7 @@
     ],
     "source_url": "https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html",
     "source_checked_at": "2026-12-26",
-    "r18": false
+    "r18": true
   },
   {
     "country": "greece",
@@ -1809,7 +1297,7 @@
     ],
     "source_url": "https://www.aade.gr/sites/default/files/2026-10/A1198_2026_fek.pdf",
     "source_checked_at": "2026-12-28",
-    "r18": false
+    "r18": true
   },
   {
     "country": "latvia",
@@ -2044,31 +1532,6 @@
     "country": "spain",
     "name": "Spain",
     "slug": "spain",
-    "scope": "other",
-    "flow": "b2b",
-    "date": "2028-10-06",
-    "date_precision": "day",
-    "date_label": "Before 6 October 2028",
-    "status": "announced",
-    "requirement": "other",
-    "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24701",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-28"
-      }
-    ],
-    "source_url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24701",
-    "source_checked_at": "2026-12-28",
-    "r18": false
-  },
-  {
-    "country": "spain",
-    "name": "Spain",
-    "slug": "spain",
     "scope": "e-invoicing",
     "flow": "b2b",
     "date": "2028-10-06",
@@ -2087,6 +1550,31 @@
       }
     ],
     "source_url": "https://sede.agenciatributaria.gob.es/Sede/iva/factura-electronica/calendario-implantacion.html",
+    "source_checked_at": "2026-12-28",
+    "r18": false
+  },
+  {
+    "country": "spain",
+    "name": "Spain",
+    "slug": "spain",
+    "scope": "other",
+    "flow": "b2b",
+    "date": "2028-10-06",
+    "date_precision": "day",
+    "date_label": "Before 6 October 2028",
+    "status": "announced",
+    "requirement": "other",
+    "jurisdiction_code": null,
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24701",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "source_url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24701",
     "source_checked_at": "2026-12-28",
     "r18": false
   },
@@ -2589,31 +2077,6 @@
     "country": "finland",
     "name": "Finland",
     "slug": "finland",
-    "scope": "e-invoicing",
-    "flow": "b2b",
-    "date": "2030-07-01",
-    "date_precision": "day",
-    "date_label": "1 July 2030",
-    "status": "announced",
-    "requirement": "einvoicing",
-    "jurisdiction_code": null,
-    "trust_label": "Official",
-    "sources": [
-      {
-        "url": "https://www.vero.fi/en/businesses-and-corporations/taxes-and-charges/vat/vat-in-the-digital-age/",
-        "tier": 1,
-        "source_date": null,
-        "checked_at": "2026-12-02"
-      }
-    ],
-    "source_url": "https://www.vero.fi/en/businesses-and-corporations/taxes-and-charges/vat/vat-in-the-digital-age/",
-    "source_checked_at": "2026-12-02",
-    "r18": true
-  },
-  {
-    "country": "finland",
-    "name": "Finland",
-    "slug": "finland",
     "scope": "digital-reporting",
     "flow": "b2b",
     "date": "2030-07-01",
@@ -2634,6 +2097,31 @@
     "source_url": "https://www.vero.fi/en/businesses-and-corporations/taxes-and-charges/vat/vat-in-the-digital-age/",
     "source_checked_at": "2026-12-02",
     "r18": false
+  },
+  {
+    "country": "finland",
+    "name": "Finland",
+    "slug": "finland",
+    "scope": "e-invoicing",
+    "flow": "b2b",
+    "date": "2030-07-01",
+    "date_precision": "day",
+    "date_label": "1 July 2030",
+    "status": "announced",
+    "requirement": "einvoicing",
+    "jurisdiction_code": null,
+    "trust_label": "Official",
+    "sources": [
+      {
+        "url": "https://www.vero.fi/en/businesses-and-corporations/taxes-and-charges/vat/vat-in-the-digital-age/",
+        "tier": 1,
+        "source_date": null,
+        "checked_at": "2026-12-02"
+      }
+    ],
+    "source_url": "https://www.vero.fi/en/businesses-and-corporations/taxes-and-charges/vat/vat-in-the-digital-age/",
+    "source_checked_at": "2026-12-02",
+    "r18": true
   },
   {
     "country": "germany",

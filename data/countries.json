@@ -244,7 +244,7 @@
       "b2g": {
         "einvoicing": {
           "status": "live",
-          "next_date": "2027-01-01",
+          "next_date": null,
           "since_date": "2025-01-01",
           "date_precision": "day",
           "since_precision": "day",
@@ -2252,7 +2252,7 @@
       "b2b": {
         "einvoicing": {
           "status": "live",
-          "next_date": "2027-01-01",
+          "next_date": null,
           "since_date": "2026-01-01",
           "date_precision": "day",
           "since_precision": "day",
@@ -2458,10 +2458,10 @@
         "einvoicing": null,
         "digital_reporting": {
           "status": "announced",
-          "next_date": "2027-01-01",
-          "since_date": null,
+          "next_date": null,
+          "since_date": "2027-01-01",
           "date_precision": "day",
-          "since_precision": null,
+          "since_precision": "day",
           "trust": null
         }
       }
@@ -3486,7 +3486,7 @@
       "b2b": {
         "einvoicing": {
           "status": "live",
-          "next_date": "2027-01-01",
+          "next_date": "2028-01-01",
           "since_date": "2025-01-01",
           "date_precision": "day",
           "since_precision": "day",
@@ -4426,10 +4426,10 @@
     "labels": null,
     "statusLabel": "Voluntary / partial",
     "keyDate": "No mandate published",
-    "model": "Unspecified",
-    "format": "Unspecified",
-    "authority": "GCT",
-    "summary": "Iraq has no national tax e-invoicing mandate. The General Commission for Taxes (GCT) administers income tax and related filings, and businesses may issue invoices electronically if counterparties agree. Paper, PDF and other formats remain accepted. Customs digitisation under ASYCUDA requires electronic verification of commercial invoices and certificates of origin for imports from 10 July 2026; that is a border documentation control, not a GCT invoice clearance regime.",
+    "model": "No national tax e-invoice model published",
+    "format": "No national e-invoice format published",
+    "authority": "General Commission for Taxes",
+    "summary": "Iraq has no published national tax e-invoicing mandate. On 1 January 2027 the General Commission for Taxes site and the Ministry of Finance pages checked showed no e-invoice schema, clearance platform or mandatory start. The Ministry said on 28 December 2026 that 2027 is a year of automation and that an electronic tax assessment platform is in use. Customs ASYCUDA work is a border and declaration system. The Ministry ASYCUDA page lists National Data Center linkage for certificates of origin and invoices, and does not mark that linkage as completed.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -4444,11 +4444,25 @@
         "digital_reporting": null
       },
       "b2g": {
-        "einvoicing": null,
+        "einvoicing": {
+          "status": "voluntary",
+          "next_date": null,
+          "since_date": null,
+          "date_precision": null,
+          "since_precision": null,
+          "trust": null
+        },
         "digital_reporting": null
       },
       "b2c": {
-        "einvoicing": null,
+        "einvoicing": {
+          "status": "voluntary",
+          "next_date": null,
+          "since_date": null,
+          "date_precision": null,
+          "since_precision": null,
+          "trust": null
+        },
         "digital_reporting": null
       }
     },
@@ -4769,18 +4783,18 @@
     "status_scope": null,
     "labels": null,
     "statusLabel": "Mandate live",
-    "keyDate": "B2B since 1 January 2014",
-    "model": "Centralised clearance platform (EIIS / IS ESF)",
-    "format": "National XML, GOST-compliant digital signature",
-    "authority": "State Revenue Committee (Ministry of Finance)",
-    "summary": "Kazakhstan's Electronic Invoicing Information System (EIIS, also called IS ESF) is a centralised, government-run clearance platform for VAT invoices; direct exchange outside the platform is not permitted. Mandatory for domestic B2B since January 2019 (following a voluntary phase from 2014 and mandatory rollout for early taxpayer categories from 2017), e-invoices are the only valid basis for VAT deduction — paper invoices are not accepted for VAT credit. From 1 January 2026, the mandate expands to cover additional non-VAT-registered sectors, including international couriers, importers, forwarding agents, customs service providers, legal professionals and medical services.",
+    "keyDate": "B2B since 1 January 2019",
+    "model": "Centralised ESF system of the State Revenue Committee",
+    "format": "ESF form under Order 629, as restated by Order 646; electronic digital signature",
+    "authority": "State Revenue Committee (KGD)",
+    "summary": "Kazakhstan requires VAT payers to issue invoices in electronic form, generally in the ESF system, under the Tax Code in force from 1 January 2026. Law No. 121-VI allowed paper or electronic invoices for general VAT payers until 1 January 2019. Order No. 370 applies to relations from 1 January 2019. From 1 January 2026 the duty also covers listed non-VAT taxpayers, including simplified-declaration taxpayers, medical suppliers, law firms, importers and customs actors. Order No. 646 restated the invoice rules after official publication on 2 October 2026. KGD said those changes do not alter the established ESF issue procedure.",
     "hasDossier": true,
     "flows": {
       "b2b": {
         "einvoicing": {
           "status": "live",
           "next_date": null,
-          "since_date": "2014-01-01",
+          "since_date": "2019-01-01",
           "date_precision": "day",
           "since_precision": "day",
           "trust": null
@@ -4788,11 +4802,25 @@
         "digital_reporting": null
       },
       "b2g": {
-        "einvoicing": null,
+        "einvoicing": {
+          "status": "live",
+          "next_date": null,
+          "since_date": "2019-01-01",
+          "date_precision": "day",
+          "since_precision": "day",
+          "trust": null
+        },
         "digital_reporting": null
       },
       "b2c": {
-        "einvoicing": null,
+        "einvoicing": {
+          "status": "live",
+          "next_date": null,
+          "since_date": "2019-01-01",
+          "date_precision": "day",
+          "since_precision": "day",
+          "trust": null
+        },
         "digital_reporting": null
       }
     },
@@ -4935,30 +4963,44 @@
     "status_scope": null,
     "labels": null,
     "statusLabel": "Mandate live",
-    "keyDate": "B2B since May 2023",
-    "model": "Clearance (centralised CTC via ETTN)",
-    "format": "TBC",
-    "authority": "STS",
-    "summary": "Kyrgyzstan requires sales invoices to be registered, issued and received on the State Tax Service ETTN platform. The duty was phased in from May 2022 and, according to STS cited reports, covers all taxpayers from May 2023, with limited patent and single tax exceptions. A commercial guide reviewed in June 2026 said it could not identify a universal B2B mandate, so current STS rules should be reconfirmed.",
+    "keyDate": "B2B since 1 July 2020",
+    "model": "State Tax Service ESF system",
+    "format": "Electronic invoice in the STI ESF system, under Tax Code electronic-signature rules",
+    "authority": "State Tax Service (STS)",
+    "summary": "Kyrgyzstan requires invoices in electronic form, with listed substitute documents and paper cases. VAT taxpayers and importers or exporters had to issue electronic invoices from 1 July 2020. Resolution No. 194 later made registration and issue the default for taxpayers, with listed exceptions. The current exceptions include zero-rate unified-tax taxpayers with 12-month revenue up to 15,000,000 som. The tax-effective system is still the existing ESF. The ESF 2.0 pilot from 1 September 2026 does not create tax obligations.",
     "hasDossier": true,
     "flows": {
       "b2b": {
         "einvoicing": {
           "status": "live",
           "next_date": null,
-          "since_date": "2023-05-01",
-          "date_precision": "month",
-          "since_precision": "month",
+          "since_date": "2020-07-01",
+          "date_precision": "day",
+          "since_precision": "day",
           "trust": null
         },
         "digital_reporting": null
       },
       "b2g": {
-        "einvoicing": null,
+        "einvoicing": {
+          "status": "live",
+          "next_date": null,
+          "since_date": "2020-07-01",
+          "date_precision": "day",
+          "since_precision": "day",
+          "trust": null
+        },
         "digital_reporting": null
       },
       "b2c": {
-        "einvoicing": null,
+        "einvoicing": {
+          "status": "live",
+          "next_date": null,
+          "since_date": "2020-07-01",
+          "date_precision": "day",
+          "since_precision": "day",
+          "trust": null
+        },
         "digital_reporting": null
       }
     },
@@ -4970,15 +5012,17 @@
     "slug": "laos",
     "name": "Laos",
     "region": "Asia-Pacific",
-    "status": "live",
+    "status": "voluntary",
     "status_scope": null,
-    "labels": null,
-    "statusLabel": "Mandate live",
+    "labels": [
+      "Live (sector only)"
+    ],
+    "statusLabel": "Voluntary / partial · Live (sector only)",
     "keyDate": "B2B issue since 1 August 2024",
-    "model": "Not specified in the sources",
-    "format": "Supplier's own template (no mandated structured format confirmed in the sources)",
-    "authority": "Tax Department, Ministry of Finance (Lao PDR)",
-    "summary": "Laos introduced VAT and e-invoicing obligations for non-resident digital service and e-commerce providers under Ministry of Finance Instruction 0558/MOF issued in February 2024, effective for transactions from 1 August 2024. Non-resident suppliers must register with the Tax Department, obtain a TIN, and issue e-invoices to B2B customers using their own template, with no mandated structured format specified in the sources. There is no broader domestic B2B or B2G e-invoicing mandate evident from the available sources.",
+    "model": "Supplier-issued VAT e-invoice, with invoice data reported in the periodic VAT filing",
+    "format": "Supplier VAT e-invoice with the Instruction 0558 minimum fields; form may be approved by the Tax Department",
+    "authority": "Tax Department, Ministry of Finance",
+    "summary": "Laos has no published domestic B2B e-invoicing mandate. Instruction 0558/MOF, effective 1 August 2024, requires non-resident suppliers of digital goods and services to issue VAT e-invoices on B2B supplies to VAT-registered legal persons in Lao PDR. B2C supplies under that instruction do not require a VAT e-invoice. Ministry of Finance news in 2026 describes an E-Tax Invoice rollout, provincial launches and provider certification. Those pages do not state a mandatory domestic start date.",
     "hasDossier": true,
     "flows": {
       "b2b": {
@@ -4993,11 +5037,25 @@
         "digital_reporting": null
       },
       "b2g": {
-        "einvoicing": null,
+        "einvoicing": {
+          "status": "voluntary",
+          "next_date": null,
+          "since_date": null,
+          "date_precision": null,
+          "since_precision": null,
+          "trust": null
+        },
         "digital_reporting": null
       },
       "b2c": {
-        "einvoicing": null,
+        "einvoicing": {
+          "status": "voluntary",
+          "next_date": null,
+          "since_date": null,
+          "date_precision": null,
+          "since_precision": null,
+          "trust": null
+        },
         "digital_reporting": null
       }
     },
@@ -5073,20 +5131,20 @@
     "slug": "lebanon",
     "name": "Lebanon",
     "region": "Middle East",
-    "status": "none",
+    "status": "voluntary",
     "status_scope": null,
     "labels": null,
-    "statusLabel": "No mandate",
+    "statusLabel": "Voluntary / partial",
     "keyDate": "No mandate announced",
-    "model": "TBC",
-    "format": "TBC",
-    "authority": "MoF",
-    "summary": "Lebanon has no national electronic invoicing mandate. The Ministry of Finance operates electronic declaration and electronic payment services and continues fiscal modernisation projects, but official MoF materials reviewed do not legislate or announce a clearance or interoperability electronic invoicing regime. Paper invoices remain in use, including stamp duty rules on cash invoices and receipts.",
+    "model": "No national e-invoice model published",
+    "format": "No national e-invoice format published",
+    "authority": "Ministry of Finance",
+    "summary": "Lebanon has no published decision requiring electronic invoices. Law 44 article 30 lets accounting records be kept for 10 years and allows electronic storage under a ministerial decision. The 2027 budget proposal describes a possible invoice lottery. A Ministry note says an e-invoicing platform is under development. The Council of Ministers approved that proposal on 1 October 2026 and referred it to Parliament. It was not treated as enacted law on 1 January 2027.",
     "hasDossier": true,
     "flows": {
       "b2b": {
         "einvoicing": {
-          "status": "none",
+          "status": "voluntary",
           "next_date": null,
           "since_date": null,
           "date_precision": null,
@@ -5096,15 +5154,31 @@
         "digital_reporting": null
       },
       "b2g": {
-        "einvoicing": null,
+        "einvoicing": {
+          "status": "voluntary",
+          "next_date": null,
+          "since_date": null,
+          "date_precision": null,
+          "since_precision": null,
+          "trust": null
+        },
         "digital_reporting": null
       },
       "b2c": {
-        "einvoicing": null,
+        "einvoicing": {
+          "status": "voluntary",
+          "next_date": null,
+          "since_date": null,
+          "date_precision": null,
+          "since_precision": null,
+          "trust": null
+        },
         "digital_reporting": null
       }
     },
-    "scope_tags": []
+    "scope_tags": [
+      "e-invoicing"
+    ]
   },
   {
     "slug": "lesotho",
@@ -6553,7 +6627,7 @@
       "b2g": {
         "einvoicing": {
           "status": "live",
-          "next_date": "2027-01-01",
+          "next_date": null,
           "since_date": "2026-01-01",
           "date_precision": "day",
           "since_precision": "day",
@@ -6925,10 +6999,10 @@
       "b2b": {
         "einvoicing": {
           "status": "announced",
-          "next_date": "2027-01-01",
-          "since_date": null,
+          "next_date": "2030-01-01",
+          "since_date": "2027-01-01",
           "date_precision": "day",
-          "since_precision": null,
+          "since_precision": "day",
           "trust": null
         },
         "digital_reporting": null
@@ -6962,8 +7036,8 @@
     "labels": null,
     "statusLabel": "Announced — dated",
     "keyDate": "B2B issue from 1 April 2027",
-    "model": "5-corner via accredited service providers",
-    "format": "XML (approved secure electronic format)",
+    "model": "5-corner (Peppol)",
+    "format": "XML (Peppol PINT OM)",
     "authority": "Oman Tax Authority",
     "summary": "The Fawtara programme is the Oman Tax Authority VAT e-invoicing regime. Decision No. 189/2026 sets mandatory electronic tax invoices from 1 April 2027 for VAT taxable persons with annual supplies above OMR 5 million, and from 1 October 2027 for those at or below that threshold, after a voluntary pilot. Threshold is assessed as of 31 March 2027 on trailing or expected annual supplies.",
     "hasDossier": true,
@@ -7434,7 +7508,7 @@
       "b2b": {
         "einvoicing": {
           "status": "live",
-          "next_date": "2027-01-01",
+          "next_date": null,
           "since_date": "2026-02-01",
           "date_precision": "day",
           "since_precision": "day",
@@ -8123,7 +8197,7 @@
     ],
     "statusLabel": "Mandate live · E-reporting live",
     "keyDate": "B2C issue since 4 December 2021",
-    "model": "Generation of simplified tax invoices with TLV QR",
+    "model": "Generation (structured e-invoice; no Fatoora clearance in Phase 1)",
     "format": "UBL 2.1 XML with ZATCA-specific extensions",
     "authority": "Zakat, Tax and Customs Authority (ZATCA)",
     "summary": "Phase 1 (generation) has applied to all resident VAT-registered taxpayers since 4 December 2021, covering standard (B2B/B2G) and simplified (B2C) tax invoices. Phase 2 (integration with FATOORA) has rolled out in revenue-based waves since 1 January 2023. Wave 25, published on 24 July 2026, covers taxpayers whose VAT-subject revenue exceeded SAR 187,500 in any of 2022 to 2025, with integration due by 1 February 2027. As of 27 December 2026 ZATCA had not announced a Wave 26; it gives each wave at least six months of notice.",
@@ -8242,7 +8316,7 @@
         },
         "digital_reporting": {
           "status": "live",
-          "next_date": "2027-01-01",
+          "next_date": null,
           "since_date": "2024-01-01",
           "date_precision": "day",
           "since_precision": "day",
@@ -8452,26 +8526,26 @@
     "flows": {
       "b2b": {
         "einvoicing": {
-          "status": "voluntary",
-          "next_date": "2027-01-01",
-          "since_date": "2026-04-01",
+          "status": "announced",
+          "next_date": null,
+          "since_date": "2027-01-01",
           "date_precision": "day",
-          "since_precision": "month",
+          "since_precision": "day",
           "trust": null
         },
         "digital_reporting": {
           "status": "announced",
-          "next_date": "2027-01-01",
-          "since_date": null,
+          "next_date": "2030-07-01",
+          "since_date": "2027-01-01",
           "date_precision": "day",
-          "since_precision": null,
+          "since_precision": "day",
           "trust": null
         }
       },
       "b2g": {
         "einvoicing": {
           "status": "live",
-          "next_date": "2027-01-01",
+          "next_date": null,
           "since_date": "2019-08-01",
           "date_precision": "day",
           "since_precision": "day",
@@ -8621,7 +8695,7 @@
     "statusLabel": "Proposed",
     "keyDate": "B2B from 2030",
     "model": "Proposed 5-corner DCTCE via accredited access points",
-    "format": "To be prescribed by regulation (EN 16931 CIUS, UN/CEFACT CII or Peppol PINT BIS cited as examples)",
+    "format": "To be prescribed by regulation",
     "authority": "South African Revenue Service (SARS); National Treasury",
     "summary": "South Africa has no e-invoicing mandate yet. The Tax Administration Laws Amendment Act 4 of 2026 inserted definitions of e-invoice, e-reporting and interoperability framework into the VAT Act from 1 April 2026 and lets the Minister make regulations for a voluntary e-reporting system. SARS's August 2026 consultation paper proposes a 5-corner Digital VAT Model with a voluntary pilot in 2029/30 and phased implementation expected to start during calendar 2030 and run for about 36 months, large businesses first, then government, MSMEs and B2C. Comments closed on 16 October 2026 and SARS is reviewing them; the roadmap is indicative and mandatory dates still need regulations.",
     "hasDossier": true,
@@ -9157,7 +9231,7 @@
       "b2g": {
         "einvoicing": {
           "status": "live",
-          "next_date": "2027-01-01",
+          "next_date": null,
           "since_date": "2016-01-01",
           "date_precision": "day",
           "since_precision": "day",
@@ -9644,9 +9718,9 @@
         },
         "digital_reporting": {
           "status": "live",
-          "next_date": "2027-01-01",
+          "next_date": null,
           "since_date": "2013-01-01",
-          "date_precision": "day",
+          "date_precision": "year",
           "since_precision": "year",
           "trust": null
         }
@@ -9885,9 +9959,9 @@
     "flows": {
       "b2b": {
         "einvoicing": {
-          "status": "voluntary",
-          "next_date": "2027-01-01",
-          "since_date": "2026-07-01",
+          "status": "phasing",
+          "next_date": "2027-07-01",
+          "since_date": "2027-01-01",
           "date_precision": "day",
           "since_precision": "day",
           "trust": null
@@ -9897,10 +9971,10 @@
       "b2g": {
         "einvoicing": {
           "status": "phasing",
-          "next_date": "2027-01-01",
-          "since_date": null,
+          "next_date": "2027-07-01",
+          "since_date": "2027-01-01",
           "date_precision": "day",
-          "since_precision": null,
+          "since_precision": "day",
           "trust": null
         },
         "digital_reporting": null
@@ -9971,8 +10045,8 @@
     ],
     "statusLabel": "Voluntary / partial · Live (B2G only)",
     "keyDate": "B2G issue since 3 March 2008",
-    "model": "Agency platforms (IPP or FSSP)",
-    "format": "Various (no single federal format)",
+    "model": "Four-corner (DBNAlliance)",
+    "format": "UBL 2.3",
     "authority": "None",
     "summary": "No federal e-invoicing mandate exists (no VAT). The Digital Business Networks Alliance operates a voluntary market exchange framework, and e-invoicing developments in the US are tracked at the state level. Federal agencies were directed to electronic invoicing for appropriate procurements by the end of FY 2018 under OMB Memorandum M-15-19, with supplier channels set by contract rather than a single national format.",
     "hasDossier": true,
